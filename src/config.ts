@@ -3,7 +3,7 @@
 export const site = {
   name: 'Readycheck',
   /** Shown as the addon's full name, e.g. in the page title. */
-  fullName: 'Readycheck – Quality of Life for WoW: Forever',
+  fullName: 'Readycheck – Quality of Life Tools',
   /** Name the addon had before; users still find it under it on CurseForge. */
   formerName: 'Forever QoL Panel',
   domain: 'readycheck.org',

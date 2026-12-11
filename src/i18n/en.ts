@@ -4,7 +4,7 @@
 
 export const en = {
   meta: {
-    title: 'Readycheck – Quality of Life for WoW: Forever',
+    title: 'Readycheck – Quality of Life Tools for WoW: Forever',
     description:
       'Readycheck is the all-in-one addon for WoW: Forever: an info panel with XP bar, questing together, enemy radar, warnings, a loot optimizer and more, in the look of the game. Free, in 6 languages.',
   },
@@ -58,6 +58,7 @@ export const en = {
     lead: 'From the info panel to the enemy radar. All screenshots are taken in the game.',
     shotsNote: 'The screenshots show the German game client; in yours, the addon speaks your language.',
     newBadge: 'New',
+    soonBadge: 'Coming in {version}',
     items: [
       {
         id: 'panel',
@@ -105,6 +106,21 @@ export const en = {
         shots: ['togetherTurnIn', 'together'],
       },
       {
+        id: 'compare',
+        kicker: 'Quest comparison',
+        title: 'Who in the group lacks which quest',
+        soon: true,
+        text:
+          'A new window lines up the group’s quests: one row per quest, one column per member using Readycheck, sorted by zone. Each cell shows the progress, “Done”, “Turned in already”, a red cross when the quest is missing, or a question mark while there is no answer.',
+        bullets: [
+          'Quests someone lacks come first; switch between “Only differences” and “All quests”',
+          'A click on a row shares the quest with everyone who lacks it',
+          'On the world map the group’s quests get a pulsing golden ring (can be switched off)',
+          'Open it from the group window’s title bar, the panel element’s menu or with /fqp compare',
+        ],
+        shots: ['questCompare', 'questMapRing'],
+      },
+      {
         id: 'radar',
         kicker: 'Enemy radar',
         title: 'See enemies before they see you',
@@ -125,7 +141,7 @@ export const en = {
         text:
           'Missing class buffs, buffs about to run out, food, flasks, weapon buffs, the sleeping bag and ammunition. Each kind has its own sound, stays quiet in cities if you like, and shows up where and how you want.',
         bullets: [
-          'Coming in 1.8.9: warnings as a panel element with a list that opens below',
+          'Coming in 1.9.0: a panel element with an icon and a red count, and below it a list of what is missing; warnings then show in the middle of the screen, in the panel or both',
           'A hunter in your group low on ammo? Everyone gets a note',
           'A reminder before the sleeping bag’s buff runs out',
         ],
@@ -152,6 +168,12 @@ export const en = {
           title: 'Quests & gameplay',
           text: 'Accept and turn in quests automatically, the most valuable reward marked, grey items sold, gear repaired, fast loot. Quest markers on nameplates show your progress.',
           shot: 'questMarkers',
+        },
+        {
+          title: 'Quest log',
+          soon: true,
+          text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window, everyone else suggests it. Share with the quest log’s own “Share” button, and the others’ addon accepts the quest for them.',
+          shot: 'questLogTrack',
         },
         {
           title: 'Action bars & buttons',
@@ -222,6 +244,7 @@ export const en = {
       items: [
         { cmd: '/fqp', text: 'open the options' },
         { cmd: '/fqp setup', text: 'setup wizard' },
+        { cmd: '/fqp compare', text: 'quest comparison' },
         { cmd: '/fqp help', text: 'all commands' },
       ],
     },
@@ -240,7 +263,7 @@ export const en = {
       },
       {
         q: 'Did the addon have another name?',
-        a: 'Yes, until now it was called “Forever QoL Panel”. Folder and settings stay the same, so an update keeps everything you have set up.',
+        a: 'Yes, until now it was called “Forever QoL Panel”. From 1.9.0 its name is “Readycheck – Quality of Life Tools”, Readycheck for short in the chat. Folder, settings and the /fqp command stay the same, so an update keeps everything you have set up.',
       },
       {
         q: 'Do I have to use every feature?',
@@ -307,6 +330,9 @@ export const en = {
       minimap: 'Minimap options: shape, the game’s elements around it and the collected addon buttons',
       options: 'Readycheck options window, “General” page, with the list of all sections on the left',
       moveMode: 'Move mode in Stormwind: a grid and the frames you can drag',
+      questCompare: 'Quest comparison window: a row per quest, a column per group member, with progress, “Done” and red crosses for missing quests',
+      questMapRing: 'World map with a pulsing golden ring around one of the group’s quests',
+      questLogTrack: 'Quest details in the quest log with the “Track for the group” button',
     },
   },
 }

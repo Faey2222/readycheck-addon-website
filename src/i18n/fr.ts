@@ -3,7 +3,7 @@ import type { Dict } from './en'
 
 export const fr: Dict = {
   meta: {
-    title: 'Readycheck – Quality of Life pour WoW: Forever',
+    title: 'Readycheck – Quality of Life Tools pour WoW: Forever',
     description:
       'Readycheck est l’addon tout-en-un pour WoW: Forever : un panneau d’infos avec barre d’XP, les quêtes en groupe, un radar ennemi, des alertes, un optimiseur de butin et plus encore, dans le style du jeu. Gratuit, en 6 langues.',
   },
@@ -57,6 +57,7 @@ export const fr: Dict = {
     lead: 'Du panneau d’infos au radar ennemi. Toutes les captures viennent du jeu.',
     shotsNote: 'Les captures montrent le client allemand ; dans le vôtre, l’addon parle votre langue.',
     newBadge: 'Nouveau',
+    soonBadge: 'Avec la {version}',
     items: [
       {
         id: 'panel',
@@ -104,6 +105,21 @@ export const fr: Dict = {
         shots: ['togetherTurnIn', 'together'],
       },
       {
+        id: 'compare',
+        kicker: 'Comparaison des quêtes',
+        title: 'À qui manque quelle quête dans le groupe',
+        soon: true,
+        text:
+          'Une nouvelle fenêtre aligne les quêtes du groupe : une ligne par quête, une colonne par membre qui utilise Readycheck, triées par zone. Chaque case indique la progression, « Finie », « Déjà rendue », une croix rouge si la quête manque ou un point d’interrogation tant qu’il n’y a pas de réponse.',
+        bullets: [
+          'Les quêtes qui manquent à quelqu’un viennent en premier ; au choix « Différences seulement » ou « Toutes les quêtes »',
+          'Un clic sur une ligne partage la quête avec tous ceux à qui elle manque',
+          'Sur la carte du monde, les quêtes du groupe reçoivent un anneau doré pulsant (désactivable)',
+          'À ouvrir depuis la barre de titre de la fenêtre du groupe, le menu de l’élément du panneau ou avec /fqp compare',
+        ],
+        shots: ['questCompare', 'questMapRing'],
+      },
+      {
         id: 'radar',
         kicker: 'Radar ennemi',
         title: 'Voir les ennemis avant qu’ils vous voient',
@@ -124,7 +140,7 @@ export const fr: Dict = {
         text:
           'Buffs de classe manquants, buffs sur le point d’expirer, nourriture, flacons, buffs d’arme, sac de couchage et munitions. Chaque type a son propre son, se tait en ville si vous voulez, et s’affiche où et comme vous le souhaitez.',
         bullets: [
-          'Avec la 1.8.9 : les alertes comme élément du panneau, avec une liste qui s’ouvre en dessous',
+          'Avec la 1.9.0 : un élément du panneau avec une icône et un nombre rouge, et en dessous la liste de ce qui manque ; les alertes au centre de l’écran, dans le panneau ou aux deux endroits',
           'Un chasseur du groupe à court de munitions ? Tout le monde est prévenu',
           'Un rappel avant la fin du buff du sac de couchage',
         ],
@@ -151,6 +167,12 @@ export const fr: Dict = {
           title: 'Quêtes et jeu',
           text: 'Accepter et rendre les quêtes automatiquement, la récompense la plus chère marquée, objets gris vendus, équipement réparé, butin rapide. Des marqueurs de quête sur les barres de nom montrent votre progression.',
           shot: 'questMarkers',
+        },
+        {
+          title: 'Journal de quêtes',
+          soon: true,
+          text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe, les autres la proposent. Partagez avec le bouton « Partager » du journal, et l’addon des autres accepte la quête pour eux.',
+          shot: 'questLogTrack',
         },
         {
           title: 'Barres et boutons d’action',
@@ -221,6 +243,7 @@ export const fr: Dict = {
       items: [
         { cmd: '/fqp', text: 'ouvrir les options' },
         { cmd: '/fqp setup', text: 'assistant de configuration' },
+        { cmd: '/fqp compare', text: 'comparaison des quêtes' },
         { cmd: '/fqp help', text: 'toutes les commandes' },
       ],
     },
@@ -239,7 +262,7 @@ export const fr: Dict = {
       },
       {
         q: 'L’addon avait-il un autre nom ?',
-        a: 'Oui, il s’appelait jusqu’ici « Forever QoL Panel ». Le dossier et les réglages restent les mêmes : une mise à jour conserve tout ce que vous avez configuré.',
+        a: 'Oui, il s’appelait jusqu’ici « Forever QoL Panel ». À partir de la 1.9.0, il s’appelle « Readycheck – Quality of Life Tools », Readycheck tout court dans le chat. Le dossier, les réglages et la commande /fqp restent les mêmes : une mise à jour conserve tout ce que vous avez configuré.',
       },
       {
         q: 'Dois-je utiliser toutes les fonctions ?',
@@ -306,6 +329,9 @@ export const fr: Dict = {
       minimap: 'Options de la minicarte : forme, éléments du jeu autour et boutons d’addons regroupés',
       options: 'Fenêtre d’options de Readycheck, page « Général », avec la liste de toutes les sections à gauche',
       moveMode: 'Mode déplacement à Hurlevent : une grille et les cadres que l’on peut faire glisser',
+      questCompare: 'Fenêtre « Comparaison des quêtes » : une ligne par quête, une colonne par membre du groupe, avec la progression, « Finie » et des croix rouges pour les quêtes manquantes',
+      questMapRing: 'Carte du monde avec un anneau doré pulsant autour d’une quête du groupe',
+      questLogTrack: 'Détails de quête dans le journal avec le bouton « Suivre pour le groupe »',
     },
   },
 }

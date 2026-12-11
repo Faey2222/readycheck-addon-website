@@ -25,6 +25,10 @@ export const shotIds = [
   'minimap',
   'options',
   'moveMode',
+  // Coming with 1.9.0; no screenshot yet (see SCREENSHOTS.md). Ratios are guesses until the images exist.
+  'questCompare',
+  'questMapRing',
+  'questLogTrack',
 ] as const
 
 export type ShotId = (typeof shotIds)[number]
@@ -49,6 +53,9 @@ export const shotRatio: Record<ShotId, number> = {
   minimap: optionsWindow,
   options: optionsWindow,
   moveMode: 1280 / 772,
+  questCompare: 4 / 3,
+  questMapRing: 16 / 10,
+  questLogTrack: 4 / 3,
 }
 
 // Images in src/assets/screenshots/, found at build time.

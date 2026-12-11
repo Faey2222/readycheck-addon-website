@@ -4,7 +4,7 @@ import type { Dict } from './en'
 
 export const de: Dict = {
   meta: {
-    title: 'Readycheck – Quality of Life für WoW: Forever',
+    title: 'Readycheck – Quality of Life Tools für WoW: Forever',
     description:
       'Readycheck ist das All-in-one-Addon für WoW: Forever: Info-Leiste mit EP-Leiste, Zusammen questen, Feindradar, Warnungen, Loot-Optimierer und mehr, im Look des Spiels. Kostenlos, in 6 Sprachen.',
   },
@@ -58,6 +58,7 @@ export const de: Dict = {
     lead: 'Von der Info-Leiste bis zum Feindradar. Alle Screenshots stammen aus dem Spiel.',
     shotsNote: '',
     newBadge: 'Neu',
+    soonBadge: 'Kommt mit {version}',
     items: [
       {
         id: 'panel',
@@ -105,6 +106,21 @@ export const de: Dict = {
         shots: ['togetherTurnIn', 'together'],
       },
       {
+        id: 'compare',
+        kicker: 'Quest-Abgleich',
+        title: 'Wem in der Gruppe welche Quest fehlt',
+        soon: true,
+        text:
+          'Ein neues Fenster stellt die Quests der Gruppe nebeneinander: eine Zeile pro Quest, eine Spalte pro Mitspieler mit Readycheck, sortiert nach Zonen. Jede Zelle zeigt den Fortschritt, „Fertig“, „Schon abgegeben“, ein rotes Kreuz, wenn die Quest fehlt, oder ein Fragezeichen, solange keine Antwort da ist.',
+        bullets: [
+          'Quests, die jemandem fehlen, stehen oben; umschaltbar zwischen „Nur Unterschiede“ und „Alle Quests“',
+          'Ein Klick auf eine Zeile teilt die Quest mit allen, denen sie fehlt',
+          'Auf der Weltkarte bekommen die Gruppen-Quests einen pulsierenden goldenen Ring (abschaltbar)',
+          'Öffnen über die Titelleiste des Gruppenfensters, das Menü des Leisten-Elements oder /fqp compare',
+        ],
+        shots: ['questCompare', 'questMapRing'],
+      },
+      {
         id: 'radar',
         kicker: 'Feindradar',
         title: 'Gegner sehen, bevor sie dich sehen',
@@ -125,7 +141,7 @@ export const de: Dict = {
         text:
           'Fehlende Klassenbuffs, auslaufende Buffs, Essen, Fläschchen, Waffenbuffs, Schlafsack und Munition. Jede Art hat ihren eigenen Ton, schweigt in Städten auf Wunsch und erscheint, wo und wie du willst.',
         bullets: [
-          'Kommt mit 1.8.9: Warnungen als Element in der Leiste, mit aufklappender Liste',
+          'Kommt mit 1.9.0: ein Leisten-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, in der Leiste oder an beiden Orten',
           'Jäger in der Gruppe knapp an Munition? Alle bekommen einen Hinweis',
           'Erinnerung, bevor der Buff des Schlafsacks ausläuft',
         ],
@@ -152,6 +168,12 @@ export const de: Dict = {
           title: 'Quests & Gameplay',
           text: 'Quests automatisch annehmen und abgeben, wertvollste Belohnung markiert, Graues verkauft, Ausrüstung repariert, schnelles Looten. Questmarker an Namensplaketten zeigen deinen Fortschritt.',
           shot: 'questMarkers',
+        },
+        {
+          title: 'Questlog',
+          soon: true,
+          text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf, alle anderen schlagen sie vor. Teilst du über den „Teilen“-Knopf des Questlogs, nimmt das Addon der anderen die Quest automatisch an.',
+          shot: 'questLogTrack',
         },
         {
           title: 'Aktionsleisten & -knöpfe',
@@ -222,6 +244,7 @@ export const de: Dict = {
       items: [
         { cmd: '/fqp', text: 'Optionen öffnen' },
         { cmd: '/fqp setup', text: 'Einrichtungs-Assistent' },
+        { cmd: '/fqp compare', text: 'Quest-Abgleich' },
         { cmd: '/fqp help', text: 'alle Befehle' },
       ],
     },
@@ -240,7 +263,7 @@ export const de: Dict = {
       },
       {
         q: 'Hieß das Addon früher anders?',
-        a: 'Ja, bisher hieß es „Forever QoL Panel“. Ordner und Einstellungen bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
+        a: 'Ja, bisher hieß es „Forever QoL Panel“. Ab 1.9.0 heißt es „Readycheck – Quality of Life Tools“, im Chat kurz Readycheck. Ordner, Einstellungen und der Befehl /fqp bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
       },
       {
         q: 'Muss ich alle Funktionen nutzen?',
@@ -307,6 +330,9 @@ export const de: Dict = {
       minimap: 'Optionen der Minimap: Form, die Spielelemente an der Karte und die gesammelten Addon-Buttons',
       options: 'Optionsfenster von Readycheck, Seite „Allgemein“, links die Liste aller Bereiche',
       moveMode: 'Verschieben-Modus in Sturmwind: Raster und die Rahmen, die du ziehen kannst',
+      questCompare: 'Fenster „Quest-Abgleich“: eine Zeile pro Quest, eine Spalte pro Mitspieler, mit Fortschritt, „Fertig“ und roten Kreuzen für fehlende Quests',
+      questMapRing: 'Weltkarte mit einem pulsierenden goldenen Ring um eine Quest der Gruppe',
+      questLogTrack: 'Questdetails im Questlog mit dem Knopf „Für die Gruppe verfolgen“',
     },
   },
 }

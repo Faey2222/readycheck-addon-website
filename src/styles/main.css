@@ -1410,6 +1410,10 @@ main:focus {
 }
 
 .more-card h4 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
   margin: 0 0 0.35rem;
   color: var(--gold-1);
 }

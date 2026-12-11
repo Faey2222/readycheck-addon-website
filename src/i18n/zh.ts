@@ -3,7 +3,7 @@ import type { Dict } from './en'
 
 export const zh: Dict = {
   meta: {
-    title: 'Readycheck – WoW: Forever 便利插件',
+    title: 'Readycheck – Quality of Life Tools · WoW: Forever 便利插件',
     description:
       'Readycheck 是 WoW: Forever 的一体化插件：带经验条的信息面板、组队任务、敌人雷达、提醒、拾取优化等，与游戏风格一致。免费，支持 6 种语言。',
   },
@@ -51,6 +51,7 @@ export const zh: Dict = {
     lead: '从信息面板到敌人雷达。所有截图均来自游戏内。',
     shotsNote: '截图使用的是德语客户端；在你的客户端中，插件会显示你的语言。',
     newBadge: '新',
+    soonBadge: '{version} 版本推出',
     items: [
       {
         id: 'panel',
@@ -95,6 +96,21 @@ export const zh: Dict = {
         shots: ['togetherTurnIn', 'together'],
       },
       {
+        id: 'compare',
+        kicker: '任务对比',
+        title: '队伍中谁缺少哪个任务',
+        soon: true,
+        text:
+          '新窗口将队伍的任务排列在一起：每个任务一行，每个使用 Readycheck 的队友一列，按区域排序。每个格子显示进度、“完成”、“已交付”，缺少时显示红叉，尚无应答时显示问号。',
+        bullets: [
+          '有人缺少的任务排在最前；可在“仅显示差异”和“全部任务”之间切换',
+          '点击某一行即可将任务共享给所有缺少的人',
+          '世界地图上的队伍任务会显示脉动的金色光环（可关闭）',
+          '通过队伍窗口标题栏、信息栏元素的菜单或 /fqp compare 打开',
+        ],
+        shots: ['questCompare', 'questMapRing'],
+      },
+      {
         id: 'radar',
         kicker: '敌人雷达',
         title: '在敌人发现你之前发现他们',
@@ -113,7 +129,7 @@ export const zh: Dict = {
         title: '再也不会忘带增益就开怪',
         text: '缺少的职业增益、即将结束的增益、食物、合剂、武器增益、睡袋和弹药。每种提醒都有自己的提示音，可在城市中静音，并按你的意愿显示在你想要的位置。',
         bullets: [
-          '1.8.9 版本即将推出：提醒作为面板元素，下方展开列表',
+          '1.9.0 版本即将推出：带图标和红色数字的面板元素，下方列出缺少的内容；提醒可显示在屏幕中央、面板中或两处',
           '队伍中的猎人弹药不足？所有人都会收到提示',
           '睡袋增益结束前提醒你',
         ],
@@ -139,6 +155,12 @@ export const zh: Dict = {
           title: '任务与玩法',
           text: '自动接受和交付任务，标记最有价值的奖励，自动出售灰色物品、修理装备、快速拾取。姓名板旁的任务标记显示你的进度。',
           shot: 'questMarkers',
+        },
+        {
+          title: '任务日志',
+          soon: true,
+          text: '任务详情中的“为队伍追踪”按钮：队长将任务加入队伍窗口，其他人进行推荐。使用任务日志自带的“共享”按钮时，其他人的插件会自动替他们接受任务。',
+          shot: 'questLogTrack',
         },
         {
           title: '动作条与动作按钮',
@@ -209,6 +231,7 @@ export const zh: Dict = {
       items: [
         { cmd: '/fqp', text: '打开设置' },
         { cmd: '/fqp setup', text: '设置向导' },
+        { cmd: '/fqp compare', text: '任务对比' },
         { cmd: '/fqp help', text: '所有命令' },
       ],
     },
@@ -227,7 +250,7 @@ export const zh: Dict = {
       },
       {
         q: '这个插件以前叫别的名字吗？',
-        a: '是的，之前叫“Forever QoL Panel”。文件夹和设置保持不变，更新后你的所有设置都会保留。',
+        a: '是的，之前叫“Forever QoL Panel”。从 1.9.0 起改名为“Readycheck – Quality of Life Tools”，聊天中简称 Readycheck。文件夹、设置和 /fqp 命令保持不变，更新后你的所有设置都会保留。',
       },
       {
         q: '我必须使用所有功能吗？',
@@ -294,6 +317,9 @@ export const zh: Dict = {
       minimap: '小地图设置：形状、周围的游戏元素以及收纳的插件按钮',
       options: 'Readycheck 设置窗口“常规”页，左侧是所有分区的列表',
       moveMode: '暴风城中的移动模式：网格和可拖动的框体',
+      questCompare: '“任务对比”窗口：每个任务一行，每个队友一列，显示进度、“完成”以及缺少任务的红叉',
+      questMapRing: '世界地图上队伍任务周围的脉动金色光环',
+      questLogTrack: '任务日志的任务详情，带有“为队伍追踪”按钮',
     },
   },
 }

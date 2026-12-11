@@ -34,6 +34,24 @@ Braucht Python mit Pillow (`pip install pillow`). Das Skript liest aus
 | `minimap` | 14 | Kachel „Minimap“ |
 | `options` | 02 | Kachel „Optionen & Assistent“ |
 | `moveMode` | 40 | Kachel „Verschiebemodus“ |
+| `questCompare` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
+| `questMapRing` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
+| `questLogTrack` | **fehlt noch** (ab 1.9.0) | Kachel „Questlog“ |
+
+## Noch gebraucht: Bilder für 1.9.0
+
+Für die neuen Funktionen gibt es noch keine Aufnahmen. Bis sie da sind, zeigt die Seite an diesen Stellen den gelb
+gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspieler, der das Addon auch hat:
+
+1. **`questCompare`: das Fenster „Quest-Abgleich“** (`/fqp compare`). Schön wäre eine Gruppe mit ein paar
+   Unterschieden: Fortschritt wie „3/8“, ein „Fertig“, ein rotes Kreuz für eine fehlende Quest. Nur das Fenster
+   genügt, die Namen der Mitspieler stehen dort als Spaltenköpfe und werden beim Aufbereiten unkenntlich gemacht.
+2. **`questMapRing`: die Weltkarte mit dem pulsierenden goldenen Ring** um eine Quest aus dem Gruppenfenster.
+   Ein Ausschnitt der Karte mit dem Ring und ein wenig Umgebung reicht.
+3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.**
+
+Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10, 4:3) und werden mit
+den echten Bildern angepasst.
 
 Für das Startbild (`src/assets/ingame/screen-top.webp`): der obere Bildschirmrand aus
 `WoWScrnShot_112726_195649.jpg` (Sturmwind), mittig auf die Info-Leiste zugeschnitten. Die Leiste bleibt scharf, die
@@ -53,7 +71,7 @@ Die Optionsfenster zeigen den deutschen Client; die Seite weist in allen anderen
 irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 
 - **Englischer Client** für die Optionsfenster (Englisch ist die Hauptsprache der Seite).
-- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 1.8.9) die aufgeklappte Liste an der
+- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 1.9.0) die aufgeklappte Liste an der
   Leiste, statt der Optionsseite.
 - **Loot-Fenster** „Besseres Teil gefunden“ mit Begründung.
 - **Tooltip im Spiel** mit Verkaufspreis, Anzahl über alle Charaktere und Entzauberungs-Info.

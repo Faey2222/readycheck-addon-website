@@ -61,6 +61,29 @@ function FeatureMedia({ shots }: { shots: ShotId[] }) {
   )
 }
 
+/** Version in progress, if the page shows it; features marked `soon` arrive with it. */
+const upcomingVersion = site.showUpcoming ? changelog.find((e) => e.upcoming)?.version : undefined
+
+/** "New" for features of recent versions, "Coming in x.y.z" for those of the version in progress. */
+function NewBadge({ isNew, soon }: { isNew: boolean; soon: boolean }) {
+  const { t, fmt } = useI18n()
+  if (soon && upcomingVersion) {
+    return (
+      <span className="badge badge--new">
+        <Gem />
+        {fmt(t.features.soonBadge, { version: upcomingVersion })}
+      </span>
+    )
+  }
+  if (!isNew && !soon) return null
+  return (
+    <span className="badge badge--new">
+      <Gem />
+      {t.features.newBadge}
+    </span>
+  )
+}
+
 export function Features() {
   const { t } = useI18n()
   return (
@@ -79,12 +102,7 @@ export function Features() {
               <Reveal className="feature__copy">
                 <p className="kicker">
                   {f.kicker}
-                  {'isNew' in f && f.isNew && (
-                    <span className="badge badge--new">
-                      <Gem />
-                      {t.features.newBadge}
-                    </span>
-                  )}
+                  <NewBadge isNew={'isNew' in f && !!f.isNew} soon={'soon' in f && !!f.soon} />
                 </p>
                 <h3 id={`feature-${f.id}-title`}>{f.title}</h3>
                 <p className="feature__text">{f.text}</p>
@@ -106,7 +124,10 @@ export function Features() {
           {t.features.more.items.map((m, i) => (
             <Reveal as="li" key={m.title} delay={(i % 3) * 90} className="more-card">
               <Shot id={m.shot as ShotId} />
-              <h4>{m.title}</h4>
+              <h4>
+                {m.title}
+                <NewBadge isNew={false} soon={'soon' in m && !!m.soon} />
+              </h4>
               <p>{m.text}</p>
             </Reveal>
           ))}

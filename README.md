@@ -49,7 +49,11 @@ und ohne Treffer Englisch.
   `upcoming: true` und erscheint als „In Arbeit“ (ausschaltbar mit `showUpcoming` in `src/config.ts`).
 - **FAQ:** in den Sprachdateien unter `faq.items`.
 - **Funktionen:** in den Sprachdateien unter `features.items` (große Abschnitte mit Bildern) und
-  `features.more.items` (Kacheln). `isNew: true` setzt das türkise „Neu“-Abzeichen.
+  `features.more.items` (Kacheln). `isNew: true` setzt das türkise „Neu“-Abzeichen, `soon: true` das Abzeichen
+  „Kommt mit x.y.z“ mit der Version aus dem `upcoming`-Eintrag im Changelog. Erscheint die Version, `soon` durch
+  `isNew` ersetzen und beim Changelog-Eintrag `upcoming` entfernen.
+- **Jede Addon-Änderung landet auf der Seite** (Wunsch von Ben): Changelog-Eintrag, betroffene Funktionstexte in
+  allen sechs Sprachen und fehlende Screenshots in `SCREENSHOTS.md` vermerken.
 - **Weitere Sprache:** `src/i18n/<code>.ts` nach dem Muster von `en.ts` anlegen, in `src/i18n/index.tsx` bei
   `dicts` eintragen und in `src/config.ts` unter `languages`, `langNames` und `langLocale` ergänzen.
 
