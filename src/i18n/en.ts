@@ -117,7 +117,6 @@ export const en = {
           'Quests someone lacks come first; switch between “Only differences” and “All quests”',
           'A click on a row shares the quest with everyone who lacks it',
           'On the world map the group’s quests get a pulsing golden ring; with a quest’s details open, only that one glows',
-          'On the minimap the addon draws their quest area in gold, next to the game’s blue one, with the group icon at the quest (a round golden field where the client cannot draw it); a golden dot at the edge points the way to quests further off (can be switched off)',
           'Open it from the group window’s title bar, the panel element’s menu or with /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],

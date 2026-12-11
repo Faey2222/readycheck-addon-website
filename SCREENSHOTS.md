@@ -54,10 +54,6 @@ gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspi
 3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.** Der Knopf sitzt
    oben rechts neben „Zurück“, die Kopfzeile der Questdetails mit etwas Text darunter genügt.
 
-Gern dazu, falls es sich ergibt: **`questMinimapGlow`, die Minimap mit dem goldenen Questgebiet einer Gruppen-Quest**
-(neben dem blauen des Spiels, mit dem Gruppen-Symbol am Questort). Erst aufnehmen, wenn die Form im Spiel feststeht. Dafür gibt es noch keinen Platz auf der Seite; mit dem Bild würde ich
-ihn im Abschnitt Quest-Abgleich oder als Kachel einrichten.
-
 Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10, 4:3) und werden mit
 den echten Bildern angepasst.
 

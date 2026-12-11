@@ -116,7 +116,6 @@ export const es: Dict = {
           'Las misiones que le faltan a alguien van primero; a elegir «Solo diferencias» o «Todas las misiones»',
           'Un clic en una fila comparte la misión con todos los que no la tienen',
           'En el mapa del mundo, las misiones del grupo reciben un anillo dorado pulsante; con los detalles de una misión abiertos, solo brilla esa',
-          'En el minimapa, el addon dibuja su área de misión en dorado, junto a la azul del juego, con el icono del grupo en la misión (un círculo dorado donde el cliente no puede dibujarla); un punto dorado en el borde indica la dirección de las misiones más lejanas (se puede desactivar)',
           'Se abre desde la barra de título de la ventana del grupo, el menú del elemento de la barra o con /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],
