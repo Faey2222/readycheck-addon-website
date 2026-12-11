@@ -69,9 +69,18 @@ In `src/config.ts`:
   Cookies, nutzt kein Tracking und lädt keine Schriften oder Skripte von fremden Servern; GitHub Pages protokolliert
   aber IP-Adressen. Link (eigene Seite oder externe URL) eintragen, dann erscheint er im Footer.
 
-## Schriftlizenz: geprüft am 11.12.2026 – Ersatzschrift empfohlen
+## Schrift
 
-Die Headline-Schrift ist **„NCAA UTSA Roadrunners“** – dieselbe wie im Logo, von Fonts2u.
+Überschriften und Logo nutzen **Ysabeau Office Black** von Christian Thalmann (The Ysabeau Project Authors),
+lizenziert unter der **SIL Open Font License 1.1**. Die Lizenz erlaubt Webfont-Einbettung und Logo-Nutzung, auch
+kommerziell. Der Lizenztext liegt unter `src/assets/fonts/OFL-Ysabeau.txt`. Ausgeliefert werden nur die Teile für
+lateinische Schrift (`latin` und `latin-ext`, je etwa 15 kB).
+
+Ohne Webfont: in `src/config.ts` `headlineFont: 'fallback'` setzen, dann nimmt die Seite eine fette Systemschrift.
+
+### Warum nicht die alte Logo-Schrift? (geprüft am 11.12.2026)
+
+Das erste Logo nutzte **„NCAA UTSA Roadrunners“** von Fonts2u. Sie ist für die Website und das Logo nicht nutzbar.
 
 **Befund:**
 
@@ -95,14 +104,8 @@ Die Headline-Schrift ist **„NCAA UTSA Roadrunners“** – dieselbe wie im Log
   Roadrunners“. Den Namen zeigt die Seite nirgends. Die Buchstabenformen gehören aber vermutlich zur Identität einer
   Universität und nicht dem Uploader.
 
-**Empfehlung:**
-
-- **Website:** Ersatzschrift verwenden und die Datei nicht ausliefern. Dazu in `src/config.ts`
-  `headlineFont: 'fallback'` setzen, `src/styles/fonts.css` leeren und `src/assets/fonts/roadrunners.woff2` löschen.
-  Passend zum neuen Logo ist *Ysabeau Office* (Black) vorgesehen. Sie steht unter der SIL Open Font License und
-  darf ausdrücklich als Webfont eingebettet werden.
-- **Logo:** Erledigt am 11.12.2026. Ben hat den Schriftzug mit *Ysabeau Office* Black (SIL Open Font License,
-  Christian Thalmann) neu gesetzt. Das alte Logo mit der Roadrunners-Schrift wird nicht mehr verwendet.
+**Ergebnis:** Website und Logo wurden am 11.12.2026 auf Ysabeau Office Black umgestellt. Die Roadrunners-Datei ist
+aus dem Projekt entfernt.
 
 Das ist eine Recherche, keine Rechtsberatung.
 

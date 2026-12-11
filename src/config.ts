@@ -27,10 +27,10 @@ export const site = {
 
   /**
    * Headline font.
-   * 'roadrunners' – the logo's font (NCAA UTSA Roadrunners). LICENCE NOT CLEARED, see README before publishing.
-   * 'fallback'    – a serif from the system, no font file needed.
+   * 'ysabeau'  – Ysabeau Office Black, the logo's font (SIL Open Font License).
+   * 'fallback' – a heavy sans from the system, no font file needed.
    */
-  headlineFont: 'roadrunners' as 'roadrunners' | 'fallback',
+  headlineFont: 'ysabeau' as 'ysabeau' | 'fallback',
 
   /** Show the version in progress (src/content/changelog.ts, `upcoming: true`) in "What's new". */
   showUpcoming: true,

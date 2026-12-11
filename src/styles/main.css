@@ -31,7 +31,7 @@
   --red: #ff6b5e;
   --green: #5fe08a;
 
-  --font-display: 'Readycheck Display', 'Bookman Old Style', 'Bookman', 'URW Bookman', Georgia, 'Times New Roman', serif;
+  --font-display: 'Readycheck Display', 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
   --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --font-mono: ui-monospace, 'Cascadia Mono', Consolas, 'SFMono-Regular', Menlo, monospace;
 
@@ -42,13 +42,13 @@
   --header-h: 68px;
 }
 
-/* Without the licensed logo font: a heavy serif from the system. Switch in src/config.ts. */
+/* Without the webfont: a heavy sans from the system. Switch in src/config.ts. */
 :root[data-headline='fallback'] {
-  --font-display: 'Bookman Old Style', 'Bookman', 'URW Bookman', Georgia, 'Times New Roman', serif;
+  --font-display: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
 }
 
 :root[data-headline='fallback'] :is(h1, h2, h3, h4, .stat__value, .download__version strong) {
-  font-weight: 700;
+  font-weight: 800;
 }
 
 /* ---------- base ---------- */
