@@ -172,7 +172,7 @@ export const en = {
         {
           title: 'Quest log',
           soon: true,
-          text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window, everyone else suggests it. Share with the quest log’s own “Share” button, and the others’ addon accepts the quest for them.',
+          text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window and takes it out again with “Stop group tracking”, everyone else suggests it. Share with the quest log’s own “Share” button, and the others’ addon accepts the quest for them.',
           shot: 'questLogTrack',
         },
         {

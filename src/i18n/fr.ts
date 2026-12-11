@@ -171,7 +171,7 @@ export const fr: Dict = {
         {
           title: 'Journal de quêtes',
           soon: true,
-          text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe, les autres la proposent. Partagez avec le bouton « Partager » du journal, et l’addon des autres accepte la quête pour eux.',
+          text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe et la retire avec « Ne plus suivre », les autres la proposent. Partagez avec le bouton « Partager » du journal, et l’addon des autres accepte la quête pour eux.',
           shot: 'questLogTrack',
         },
         {

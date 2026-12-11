@@ -172,7 +172,7 @@ export const de: Dict = {
         {
           title: 'Questlog',
           soon: true,
-          text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf, alle anderen schlagen sie vor. Teilst du über den „Teilen“-Knopf des Questlogs, nimmt das Addon der anderen die Quest automatisch an.',
+          text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf und mit „Nicht mehr verfolgen“ wieder heraus, alle anderen schlagen sie vor. Teilst du über den „Teilen“-Knopf des Questlogs, nimmt das Addon der anderen die Quest automatisch an.',
           shot: 'questLogTrack',
         },
         {

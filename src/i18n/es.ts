@@ -171,7 +171,7 @@ export const es: Dict = {
         {
           title: 'Registro de misiones',
           soon: true,
-          text: 'Un botón «Seguir para el grupo» en los detalles de misión: el líder añade la misión a la ventana del grupo, los demás la proponen. Comparte con el botón «Compartir» del registro y el addon de los demás acepta la misión por ellos.',
+          text: 'Un botón «Seguir para el grupo» en los detalles de misión: el líder añade la misión a la ventana del grupo y la quita con «Dejar de seguir», los demás la proponen. Comparte con el botón «Compartir» del registro y el addon de los demás acepta la misión por ellos.',
           shot: 'questLogTrack',
         },
         {
