@@ -1,13 +1,22 @@
-// "What's new" on the page: highlights per version, newest first, in German and English.
-// The full release notes stay on GitHub; keep these short (3–5 points per version).
+// "What's new" on the page: highlights per version, newest first, in all six languages.
+// The full release notes stay on GitHub; keep these short (2–4 points per version).
 // `upcoming: true` marks a version in progress; it shows only while site.showUpcoming is on.
+// A language left out falls back to English.
+
+import type { Lang } from '../config'
+
+type PerLang<T> = { en: T } & Partial<Record<Exclude<Lang, 'en'>, T>>
 
 export type ChangelogEntry = {
   version: string
   date: string // YYYY-MM-DD
   upcoming?: boolean
-  title: { de: string; en: string }
-  items: { de: string[]; en: string[] }
+  title: PerLang<string>
+  items: PerLang<string[]>
+}
+
+export function inLang<T>(v: PerLang<T>, lang: Lang): T {
+  return v[lang] ?? v.en
 }
 
 export const changelog: ChangelogEntry[] = [
@@ -15,149 +24,348 @@ export const changelog: ChangelogEntry[] = [
     version: '1.8.9',
     date: '2026-12-12',
     upcoming: true,
-    title: { de: 'Warnungen im Panel', en: 'Warnings in the panel' },
+    title: {
+      en: 'Warnings in the panel',
+      de: 'Warnungen in der Leiste',
+      fr: 'Alertes dans la barre',
+      es: 'Avisos en la barra',
+      ru: 'Предупреждения на панели',
+      zh: '面板中的提醒',
+    },
     items: {
-      de: [
-        'Neues Element „Warnungen“: zeigt, wie viele Warnungen anstehen – oder „Alles bereit“',
-        'Darunter klappt eine Liste mit jeder Warnung und ihrem Symbol auf: Essen, Fläschchen, Buffs, Munition und mehr',
-        'Wählbar: Warnungen in der Bildschirmmitte, im Panel oder an beiden Stellen',
-      ],
       en: [
-        'New “Warnings” element: shows how many warnings there are – or “All set”',
+        'New “Warnings” element: shows how many warnings there are, or “All set” when there are none',
         'A list opens below it with each warning and its icon: food, flask, buffs, ammunition and more',
         'Your choice: warnings in the middle of the screen, in the panel or in both places',
+      ],
+      de: [
+        'Neues Element „Warnungen“: zeigt, wie viele Warnungen anstehen, oder „Alles da“, wenn keine anstehen',
+        'Darunter klappt eine Liste mit jeder Warnung und ihrem Symbol auf: Essen, Fläschchen, Buffs, Munition und mehr',
+        'Wählbar: Warnungen in der Bildschirmmitte, in der Leiste oder an beiden Stellen',
+      ],
+      fr: [
+        'Nouvel élément « Alertes » : indique combien d’alertes sont en attente, ou « Tout est prêt » s’il n’y en a aucune',
+        'Une liste s’ouvre en dessous avec chaque alerte et son icône : nourriture, flacon, buffs, munitions et plus',
+        'Au choix : les alertes au centre de l’écran, dans la barre ou aux deux endroits',
+      ],
+      es: [
+        'Nuevo elemento «Avisos»: muestra cuántos avisos hay, o «Todo listo» si no hay ninguno',
+        'Debajo se abre una lista con cada aviso y su icono: comida, frasco, beneficios, munición y más',
+        'A elegir: avisos en el centro de la pantalla, en la barra o en ambos sitios',
+      ],
+      ru: [
+        'Новый элемент «Предупреждения»: показывает, сколько их сейчас, или «Всё готово», если их нет',
+        'Под ним раскрывается список с каждым предупреждением и его значком: еда, настойка, баффы, боеприпасы и другое',
+        'На выбор: предупреждения в центре экрана, на панели или там и там',
+      ],
+      zh: [
+        '新增“提醒”元素：显示当前有多少条提醒，没有提醒时显示“一切就绪”',
+        '下方展开列表，列出每条提醒及其图标：食物、合剂、增益、弹药等',
+        '可选：提醒显示在屏幕中央、面板中或两处同时显示',
       ],
     },
   },
   {
     version: '1.8.8',
     date: '2026-12-05',
-    title: { de: 'Kartenfix', en: 'Map fix' },
+    title: { en: 'Map fix', de: 'Kartenfix', fr: 'Correctif de la carte', es: 'Arreglo del mapa', ru: 'Исправление карты', zh: '地图修复' },
     items: {
-      de: [
-        'Die Weltkarte bleibt nach dem Öffnen aus dem Panel oder aus „Zusammen questen“ voll bedienbar',
-        'Ein Klick auf einen Questtitel öffnet das Questlog mit dieser Quest',
-      ],
       en: [
         'The world map stays fully usable after opening it from the panel or from “Questing together”',
         'A click on a quest title opens the quest log with that quest selected',
       ],
+      de: [
+        'Die Weltkarte bleibt voll bedienbar, wenn du sie aus der Leiste oder aus „Zusammen questen“ öffnest',
+        'Ein Klick auf einen Questtitel öffnet das Questlog mit dieser Quest',
+      ],
+      fr: [
+        'La carte du monde reste pleinement utilisable après l’avoir ouverte depuis la barre ou les « Quêtes en groupe »',
+        'Un clic sur le titre d’une quête ouvre le journal des quêtes sur celle-ci',
+      ],
+      es: [
+        'El mapa del mundo sigue funcionando por completo al abrirlo desde la barra o desde «Misiones en grupo»',
+        'Un clic en el título de una misión abre el registro de misiones con ella seleccionada',
+      ],
+      ru: [
+        'Карта мира полностью работает после открытия с панели или из «Заданий вместе»',
+        'Клик по названию задания открывает журнал заданий на этом задании',
+      ],
+      zh: ['从面板或“组队任务”打开世界地图后，地图可以正常使用', '点击任务标题会打开任务日志并选中该任务'],
     },
   },
   {
     version: '1.8.7',
     date: '2026-12-05',
-    title: { de: 'Questvorschläge, Schlafsack- und Munitionswarnung', en: 'Quest suggestions, sleeping bag and ammo warnings' },
+    title: {
+      en: 'Quest suggestions, sleeping bag and ammo warnings',
+      de: 'Questvorschläge, Schlafsack- und Munitionswarnung',
+      fr: 'Suggestions de quêtes, alertes de sac de couchage et de munitions',
+      es: 'Sugerencias de misiones, avisos de saco de dormir y munición',
+      ru: 'Предложения заданий, предупреждения о спальнике и боеприпасах',
+      zh: '任务建议、睡袋和弹药提醒',
+    },
     items: {
+      en: [
+        '“Questing together” can now sit in place of the game’s quest objectives, in their look',
+        'Everyone in the group can suggest quests; the leader accepts or declines them',
+        'A warning when the sleeping bag’s buff is missing or about to run out',
+        'A hunter in your group low on ammo? Everyone hears a sound and sees a note',
+      ],
       de: [
-        '„Zusammen questen“ wahlweise an der Stelle der Questziele des Spiels – in dessen Look',
+        '„Zusammen questen“ kann jetzt an der Stelle der Questziele des Spiels stehen, in deren Look',
         'Alle in der Gruppe können Quests vorschlagen, die Gruppenleitung nimmt sie an oder lehnt ab',
         'Warnung, wenn der Buff des Schlafsacks fehlt oder bald ausläuft',
         'Jäger in der Gruppe knapp an Munition? Alle hören einen Ton und sehen einen Hinweis',
       ],
-      en: [
-        '“Questing together” can now sit in place of the game’s quest objectives – in their look',
-        'Everyone in the group can suggest quests; the leader accepts or declines them',
-        'A warning when the sleeping bag’s buff is missing or about to run out',
-        'A hunter in your group low on ammo? Everyone hears a sound and sees a note',
+      fr: [
+        'Les « Quêtes en groupe » peuvent désormais remplacer les objectifs de quête du jeu, dans leur style',
+        'Tout le groupe peut proposer des quêtes ; le chef les accepte ou les refuse',
+        'Une alerte quand le buff du sac de couchage manque ou va expirer',
+        'Un chasseur du groupe à court de munitions ? Tout le monde entend un son et voit une note',
+      ],
+      es: [
+        '«Misiones en grupo» puede ocupar ahora el lugar de los objetivos de misión del juego, con su estilo',
+        'Todo el grupo puede sugerir misiones; el líder las acepta o las rechaza',
+        'Un aviso cuando falta el beneficio del saco de dormir o está a punto de acabar',
+        '¿Un cazador del grupo con poca munición? Todos oyen un sonido y ven una nota',
+      ],
+      ru: [
+        '«Задания вместе» теперь могут стоять на месте целей заданий игры, в их стиле',
+        'Любой в группе может предложить задание; лидер принимает или отклоняет его',
+        'Предупреждение, если баффа спального мешка нет или он скоро закончится',
+        'У охотника в группе кончаются боеприпасы? Все услышат звук и увидят заметку',
+      ],
+      zh: [
+        '“组队任务”现在可以替代游戏的任务目标，并采用其外观',
+        '队伍中的每个人都可以建议任务，由队长接受或拒绝',
+        '睡袋增益缺失或即将结束时发出提醒',
+        '队伍中的猎人弹药不足？所有人都会听到提示音并看到提示',
       ],
     },
   },
   {
     version: '1.8.6',
     date: '2026-12-03',
-    title: { de: 'Fertige Quests klappen weg', en: 'Finished quests fold away' },
+    title: {
+      en: 'Finished quests fold away',
+      de: 'Fertige Quests klappen weg',
+      fr: 'Les quêtes terminées se replient',
+      es: 'Las misiones terminadas se pliegan',
+      ru: 'Выполненные задания сворачиваются',
+      zh: '已完成的任务会自动收起',
+    },
     items: {
-      de: [
-        'Eine Quest, die alle erledigt haben, leuchtet golden und klappt kurz darauf aus dem Fenster',
-        'Ein Klick auf den Questtitel öffnet die Details der Quest',
-      ],
       en: [
         'A quest everyone has done glows golden and folds out of the window a few seconds later',
         'A click on the quest title opens the quest’s details',
       ],
+      de: [
+        'Eine Quest, die alle erledigt haben, leuchtet golden und klappt kurz darauf aus dem Fenster',
+        'Ein Klick auf den Questtitel öffnet die Details der Quest',
+      ],
+      fr: [
+        'Une quête terminée par tous brille d’un éclat doré puis disparaît de la fenêtre quelques secondes plus tard',
+        'Un clic sur le titre de la quête ouvre ses détails',
+      ],
+      es: [
+        'Una misión que todos han completado brilla dorada y desaparece de la ventana unos segundos después',
+        'Un clic en el título de la misión abre sus detalles',
+      ],
+      ru: [
+        'Задание, выполненное всеми, светится золотом и через несколько секунд исчезает из окна',
+        'Клик по названию задания открывает его подробности',
+      ],
+      zh: ['所有人都完成的任务会发出金色光芒，几秒后从窗口中收起', '点击任务标题可打开任务详情'],
     },
   },
   {
     version: '1.8.5',
     date: '2026-11-29',
-    title: { de: 'Zusammen questen: verlässlicher Fortschritt', en: 'Questing together: reliable progress' },
+    title: {
+      en: 'Questing together: reliable progress',
+      de: 'Zusammen questen: verlässlicher Fortschritt',
+      fr: 'Quêtes en groupe : progression fiable',
+      es: 'Misiones en grupo: progreso fiable',
+      ru: 'Задания вместе: надёжный прогресс',
+      zh: '组队任务：可靠的进度',
+    },
     items: {
-      de: [
-        'Der Fortschritt aller wird jede Minute abgeglichen – verlorene Nachrichten holt das Addon nach',
-        'Mitglieder, die offline sind oder nicht antworten, werden ausgegraut',
-        'Weniger Ruckler in der Gruppe: Fenster und Listen zeichnen nur neu, wenn sich etwas ändert',
-      ],
       en: [
-        'Everyone’s progress is checked every minute – lost messages are fetched again',
+        'Everyone’s progress is checked every minute, and lost messages are fetched again',
         'Members who are offline or don’t answer are greyed out',
         'Fewer stutters in a group: windows and lists only redraw when something changed',
       ],
+      de: [
+        'Der Fortschritt aller wird jede Minute abgeglichen, verlorene Nachrichten holt das Addon nach',
+        'Mitglieder, die offline sind oder nicht antworten, werden ausgegraut',
+        'Weniger Ruckler in der Gruppe: Fenster und Listen zeichnen nur neu, wenn sich etwas ändert',
+      ],
+      fr: [
+        'La progression de chacun est vérifiée chaque minute, et les messages perdus sont redemandés',
+        'Les membres hors ligne ou qui ne répondent pas sont grisés',
+        'Moins de saccades en groupe : fenêtres et listes ne se redessinent que si quelque chose change',
+      ],
+      es: [
+        'El progreso de todos se comprueba cada minuto y los mensajes perdidos se vuelven a pedir',
+        'Los miembros desconectados o que no responden aparecen en gris',
+        'Menos tirones en grupo: ventanas y listas solo se redibujan cuando algo cambia',
+      ],
+      ru: [
+        'Прогресс всех проверяется каждую минуту, потерянные сообщения запрашиваются снова',
+        'Участники не в сети или не отвечающие выделяются серым',
+        'Меньше подтормаживаний в группе: окна и списки перерисовываются только при изменениях',
+      ],
+      zh: ['每分钟核对一次所有人的进度，丢失的消息会重新获取', '离线或无响应的成员会显示为灰色', '组队时更流畅：窗口和列表只在有变化时重绘'],
     },
   },
   {
     version: '1.8.0',
     date: '2026-11-27',
-    title: { de: 'Zusammen questen, Gegner-Radar und Begleiter-EP', en: 'Questing together, enemy radar and pet XP' },
+    title: {
+      en: 'Questing together, enemy radar and pet XP',
+      de: 'Zusammen questen, Feindradar und Begleiter-EP',
+      fr: 'Quêtes en groupe, radar ennemi et XP du familier',
+      es: 'Misiones en grupo, radar de enemigos y PE de mascota',
+      ru: 'Задания вместе, радар врагов и опыт питомца',
+      zh: '组队任务、敌人雷达和宠物经验',
+    },
     items: {
-      de: [
-        'Zusammen questen: Quests und Fortschritt der ganzen Gruppe in einem Fenster, mit Gruppen-EP',
-        'Gegner-Radar mit Warnungen für Verstohlenheit und für Gegner, die dich anvisieren',
-        'Begleiter-EP-Leiste für Jäger und Entzauberungs-Info im Tooltip',
-        'Neues ist in den Optionen mit dem türkisen Diamanten markiert',
-      ],
       en: [
         'Questing together: the whole group’s quests and progress in one window, with group XP',
         'Enemy radar with warnings for stealth and for enemies targeting you',
         'Pet XP bar for hunters and disenchanting info in the tooltip',
         'New things are marked with the turquoise diamond in the options',
       ],
+      de: [
+        'Zusammen questen: Quests und Fortschritt der ganzen Gruppe in einem Fenster, mit EP der Gruppe',
+        'Feindradar mit Warnungen für Verstohlenheit und für Gegner, die dich anvisieren',
+        'Begleiter-Leiste für Jäger und Entzauberungs-Info im Tooltip',
+        'Neues ist in den Optionen mit dem türkisen Diamanten markiert',
+      ],
+      fr: [
+        'Quêtes en groupe : les quêtes et la progression de tout le groupe dans une fenêtre, avec l’XP du groupe',
+        'Radar ennemi avec alertes pour le camouflage et pour les ennemis qui vous ciblent',
+        'Barre du familier pour les chasseurs et infos de désenchantement dans l’infobulle',
+        'Les nouveautés sont marquées d’un diamant turquoise dans les options',
+      ],
+      es: [
+        'Misiones en grupo: las misiones y el progreso de todo el grupo en una ventana, con PE del grupo',
+        'Radar de enemigos con avisos de sigilo y de enemigos que te seleccionan',
+        'Barra de mascota para cazadores e información de desencantar en la descripción',
+        'Las novedades llevan un diamante turquesa en las opciones',
+      ],
+      ru: [
+        'Задания вместе: задания и прогресс всей группы в одном окне, с опытом группы',
+        'Радар врагов с предупреждениями о незаметности и о врагах, выбравших вас целью',
+        'Полоса питомца для охотников и сведения о распылении в подсказке',
+        'Новое в настройках отмечено бирюзовым ромбом',
+      ],
+      zh: [
+        '组队任务：全队的任务和进度集中在一个窗口，并显示队伍经验',
+        '敌人雷达，带潜行警告和被敌人选为目标的警告',
+        '猎人宠物经验条，鼠标提示中显示分解信息',
+        '设置中的新内容用青绿色菱形标记',
+      ],
     },
   },
   {
     version: '1.7.0',
     date: '2026-11-21',
-    title: { de: 'Ringe um die Minimap', en: 'Rings around the minimap' },
+    title: {
+      en: 'Rings around the minimap',
+      de: 'Ringe um die Minimap',
+      fr: 'Anneaux autour de la minicarte',
+      es: 'Anillos alrededor del minimapa',
+      ru: 'Кольца вокруг миникарты',
+      zh: '小地图周围的圆环',
+    },
     items: {
-      de: [
-        'EP und Ruf als Ringe um die Minimap',
-        'Quadratische Minimap mit Rahmen im Panel-Look',
-        'Neue Elemente: Aufspüren und WIM-Nachrichten',
-        'Optionsfenster mit Tabs',
-      ],
       en: [
         'XP and reputation as rings around the minimap',
         'Square minimap with a border in the panel’s look',
         'New elements: tracking and WIM whispers',
         'Options window with tabs',
       ],
+      de: ['EP und Ruf als Ringe um die Minimap', 'Quadratische Minimap mit Rahmen im Look der Leiste', 'Neue Elemente: Aufspüren und WIM-Nachrichten', 'Optionsfenster mit Tabs'],
+      fr: [
+        'XP et réputation en anneaux autour de la minicarte',
+        'Minicarte carrée avec une bordure dans le style du panneau',
+        'Nouveaux éléments : pistage et messages WIM',
+        'Fenêtre d’options avec onglets',
+      ],
+      es: [
+        'PE y reputación como anillos alrededor del minimapa',
+        'Minimapa cuadrado con borde al estilo del panel',
+        'Elementos nuevos: rastreo y mensajes de WIM',
+        'Ventana de opciones con pestañas',
+      ],
+      ru: [
+        'Опыт и репутация кольцами вокруг миникарты',
+        'Квадратная миникарта с рамкой в стиле панели',
+        'Новые элементы: отслеживание и сообщения WIM',
+        'Окно настроек с вкладками',
+      ],
+      zh: ['经验和声望作为小地图周围的圆环', '方形小地图，带面板风格的边框', '新元素：追踪和 WIM 消息', '带标签页的设置窗口'],
     },
   },
   {
     version: '1.6.0',
     date: '2026-11-21',
-    title: { de: 'Zauberleisten und Warntöne', en: 'Cast bars and warning sounds' },
+    title: {
+      en: 'Cast bars and warning sounds',
+      de: 'Zauberleisten und Warntöne',
+      fr: 'Barres d’incantation et sons d’alerte',
+      es: 'Barras de lanzamiento y sonidos de aviso',
+      ru: 'Полосы заклинаний и звуки предупреждений',
+      zh: '施法条和警告音',
+    },
     items: {
-      de: ['Zauberleisten von Ziel und Fokus verschieben oder ausblenden', 'Eigener Warnton für jede Art von Warnung'],
       en: ['Move or hide the cast bars of target and focus', 'Its own sound for each kind of warning'],
+      de: ['Zauberleisten von Ziel und Fokus verschieben oder ausblenden', 'Eigener Warnton für jede Art von Warnung'],
+      fr: ['Déplacer ou masquer les barres d’incantation de la cible et de la focalisation', 'Un son propre à chaque type d’alerte'],
+      es: ['Mover u ocultar las barras de lanzamiento del objetivo y del foco', 'Un sonido propio para cada tipo de aviso'],
+      ru: ['Перемещение и скрытие полос заклинаний цели и фокуса', 'Свой звук для каждого вида предупреждений'],
+      zh: ['移动或隐藏目标和焦点的施法条', '每种警告都有自己的提示音'],
     },
   },
   {
     version: '1.5.0',
     date: '2026-11-16',
-    title: { de: 'Farbige Aktionsbuttons', en: 'Coloured action buttons' },
+    title: {
+      en: 'Coloured action buttons',
+      de: 'Farbige Aktionsknöpfe',
+      fr: 'Boutons d’action colorés',
+      es: 'Botones de acción de colores',
+      ru: 'Цветные кнопки действий',
+      zh: '彩色动作按钮',
+    },
     items: {
-      de: ['Zustandsfarben und Abklingzahlen auf den Aktionsbuttons', 'Höhe, Schriftgröße und Hinweis-Effekt des Panels einstellbar'],
       en: ['State colours and cooldown numbers on the action buttons', 'Panel height, font size and notice effect adjustable'],
+      de: ['Zustandsfarben und Abklingzahlen auf den Aktionsknöpfen', 'Höhe, Schriftgröße und Hinweis-Effekt der Leiste einstellbar'],
+      fr: ['Couleurs d’état et chiffres de recharge sur les boutons d’action', 'Hauteur, taille de police et effet d’attention du panneau réglables'],
+      es: ['Colores de estado y cifras de reutilización en los botones de acción', 'Altura, tamaño de letra y efecto de aviso del panel ajustables'],
+      ru: ['Цвета состояния и цифры восстановления на кнопках действий', 'Настраиваемые высота, размер шрифта и эффект привлечения внимания панели'],
+      zh: ['动作按钮上的状态颜色和冷却数字', '可调整面板高度、字号和提示效果'],
     },
   },
   {
     version: '1.4.0',
     date: '2026-11-15',
-    title: { de: 'Loot-Optimierer', en: 'Loot optimizer' },
+    title: {
+      en: 'Loot optimizer',
+      de: 'Loot-Optimierer',
+      fr: 'Optimiseur de butin',
+      es: 'Optimizador de botín',
+      ru: 'Оптимизатор добычи',
+      zh: '拾取优化',
+    },
     items: {
+      en: ['Loot optimizer with the stat weights of Pawn Forever', 'Quest items keep their sparkle'],
       de: ['Loot-Optimierer mit den Wertgewichtungen von Pawn Forever', 'Funkeln auf Questgegenständen bleibt an'],
-      en: ['Loot optimizer with the stat weights of Pawn Forever', 'Quest item sparkles stay on'],
+      fr: ['Optimiseur de butin avec les pondérations de Pawn Forever', 'Les objets de quête gardent leur scintillement'],
+      es: ['Optimizador de botín con los pesos de Pawn Forever', 'Los objetos de misión siguen brillando'],
+      ru: ['Оптимизатор добычи с весами характеристик из Pawn Forever', 'Предметы для заданий снова мерцают'],
+      zh: ['使用 Pawn Forever 属性权重的拾取优化', '任务物品保持闪光效果'],
     },
   },
 ]

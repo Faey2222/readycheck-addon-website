@@ -1,33 +1,63 @@
-import { useState } from 'react'
+import { useState, type CSSProperties } from 'react'
 import { site } from '../config'
 import { useI18n } from '../i18n'
 import release from '../generated/release.json'
-import { changelog } from '../content/changelog'
-import { shotSpecs, type ShotId } from '../content/screenshots'
+import { changelog, inLang } from '../content/changelog'
+import { shotRatio, type ShotId } from '../content/screenshots'
 import logo from '../assets/brand/Readycheck.svg'
 import checkmark from '../assets/brand/Checkmark.svg'
-import { Icon, Ornament, Reveal, SectionHead } from './ui'
+import { Gem, Icon, Reveal, SectionHead } from './ui'
 import { Shot } from './Shot'
 
-export function Highlights() {
+export function Intro() {
   const { t } = useI18n()
   return (
     <section className="intro" aria-labelledby="intro-title">
-      <div className="container">
-        <Reveal className="intro__text">
+      <div className="container intro__grid">
+        <Reveal className="intro__head">
           <h2 id="intro-title">{t.intro.title}</h2>
-          <p>{t.intro.text}</p>
         </Reveal>
-        <ul className="stats">
-          {t.highlights.map((h, i) => (
-            <Reveal as="li" key={h.label} delay={i * 90} className="stat">
-              <span className="stat__value">{h.value}</span>
-              <span className="stat__label">{h.label}</span>
-            </Reveal>
-          ))}
-        </ul>
+        <Reveal delay={100} className="intro__body">
+          <p>{t.intro.text}</p>
+          <ul className="facts">
+            {t.intro.facts.map((f) => (
+              <li key={f}>
+                <Gem />
+                {f}
+              </li>
+            ))}
+          </ul>
+        </Reveal>
       </div>
     </section>
+  )
+}
+
+/** Two shots: side by side at equal height when the second is portrait, else the second overlaps the first. */
+function FeatureMedia({ shots }: { shots: ShotId[] }) {
+  if (shots.length === 1) {
+    return (
+      <Reveal delay={120} className="feature__media">
+        <Shot id={shots[0]} />
+      </Reveal>
+    )
+  }
+  const [a, b] = shots
+  if (shotRatio[b] < 1) {
+    // columns in proportion to the images' aspect ratios give both the same height
+    const style = { gridTemplateColumns: `${shotRatio[a]}fr ${shotRatio[b]}fr` } as CSSProperties
+    return (
+      <Reveal delay={120} className="feature__media feature__media--duo" style={style}>
+        <Shot id={a} />
+        <Shot id={b} />
+      </Reveal>
+    )
+  }
+  return (
+    <Reveal delay={120} className={`feature__media feature__media--stack ${shotRatio[b] <= 1.05 ? 'is-square' : ''}`}>
+      <Shot id={a} />
+      <Shot id={b} className="shot--secondary" />
+    </Reveal>
   )
 }
 
@@ -36,52 +66,45 @@ export function Features() {
   return (
     <section id="features" className="section features" aria-labelledby="features-title">
       <div className="container">
-        <SectionHead id="features-title" title={t.features.title} lead={t.features.lead} />
+        <SectionHead id="features-title" title={t.features.title} lead={t.features.lead} note={t.features.shotsNote} />
 
         <div className="feature-list">
-          {t.features.items.map((f, i) => {
-            const shots = f.shots as ShotId[]
-            const pair = shots.length > 1 && shots.every((s) => shotSpecs[s].ratio < 1)
-            return (
-              <article key={f.id} id={`feature-${f.id}`} className={`feature ${i % 2 ? 'feature--flip' : ''}`} aria-labelledby={`feature-${f.id}-title`}>
-                <Reveal className="feature__copy">
-                  <p className="kicker">
-                    {f.kicker}
-                    {'isNew' in f && f.isNew && (
-                      <span className="badge badge--new">
-                        <span className="badge__gem" aria-hidden="true" />
-                        {t.features.newBadge}
-                      </span>
-                    )}
-                  </p>
-                  <h3 id={`feature-${f.id}-title`}>{f.title}</h3>
-                  <p className="feature__text">{f.text}</p>
-                  <ul className="checklist">
-                    {f.bullets.map((b) => (
-                      <li key={b}>
-                        <Icon name="check" />
-                        <span>{b}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </Reveal>
-                <Reveal delay={120} className={`feature__media ${pair ? 'feature__media--pair' : ''}`}>
-                  {shots.map((s, k) => (
-                    <Shot key={s} id={s} className={!pair && k > 0 ? 'shot--secondary' : ''} />
+          {t.features.items.map((f, i) => (
+            <article
+              key={f.id}
+              id={`feature-${f.id}`}
+              className={`feature ${i % 2 ? 'feature--flip' : ''}`}
+              aria-labelledby={`feature-${f.id}-title`}
+            >
+              <Reveal className="feature__copy">
+                <p className="kicker">
+                  {f.kicker}
+                  {'isNew' in f && f.isNew && (
+                    <span className="badge badge--new">
+                      <Gem />
+                      {t.features.newBadge}
+                    </span>
+                  )}
+                </p>
+                <h3 id={`feature-${f.id}-title`}>{f.title}</h3>
+                <p className="feature__text">{f.text}</p>
+                <ul className="bullets">
+                  {f.bullets.map((b) => (
+                    <li key={b}>{b}</li>
                   ))}
-                </Reveal>
-              </article>
-            )
-          })}
+                </ul>
+              </Reveal>
+              <FeatureMedia shots={f.shots as ShotId[]} />
+            </article>
+          ))}
         </div>
 
         <Reveal className="more-head">
           <h3>{t.features.more.title}</h3>
-          <Ornament />
         </Reveal>
         <ul className="more-grid">
           {t.features.more.items.map((m, i) => (
-            <Reveal as="li" key={m.title} delay={(i % 3) * 90} className="card more-card">
+            <Reveal as="li" key={m.title} delay={(i % 3) * 90} className="more-card">
               <Shot id={m.shot as ShotId} />
               <h4>{m.title}</h4>
               <p>{m.text}</p>
@@ -107,28 +130,24 @@ export function Changelog() {
         <ol className="timeline" id="changelog-list">
           {shown.map((e, i) => (
             <Reveal as="li" key={e.version} delay={Math.min(i, 4) * 60} className={`timeline__item ${e.upcoming ? 'is-upcoming' : ''}`}>
-              <span className="timeline__node" aria-hidden="true" />
-              <div className="timeline__card card">
-                <header className="timeline__head">
-                  <h3>
-                    <span className="timeline__version">{e.version}</span> <span className="timeline__title">{e.title[lang]}</span>
-                  </h3>
-                  <p className="timeline__meta">
-                    {e.upcoming ? (
-                      <span className="badge badge--new">
-                        <span className="badge__gem" aria-hidden="true" />
-                        {t.changelog.upcoming}
-                      </span>
-                    ) : (
-                      <>
-                        {e.version === release.version && <span className="badge badge--version">{t.changelog.latest}</span>}
-                        <time dateTime={e.date}>{date(e.date)}</time>
-                      </>
-                    )}
-                  </p>
-                </header>
+              <div className="timeline__side">
+                <span className="timeline__version">{e.version}</span>
+                {e.upcoming ? (
+                  <span className="badge badge--new">
+                    <Gem />
+                    {t.changelog.upcoming}
+                  </span>
+                ) : (
+                  <>
+                    <time dateTime={e.date}>{date(e.date)}</time>
+                    {e.version === release.version && <span className="badge badge--latest">{t.changelog.latest}</span>}
+                  </>
+                )}
+              </div>
+              <div className="timeline__body">
+                <h3>{inLang(e.title, lang)}</h3>
                 <ul className="timeline__list">
-                  {e.items[lang].map((it) => (
+                  {inLang(e.items, lang).map((it) => (
                     <li key={it}>{it}</li>
                   ))}
                 </ul>
@@ -159,19 +178,20 @@ export function Download() {
   return (
     <section id="download" className="section download" aria-labelledby="download-title">
       <div className="container">
-        <SectionHead id="download-title" title={t.download.title} lead={t.download.lead} />
-
-        <Reveal className="download__version">
-          <img src={checkmark} alt="" width="44" height="40" />
-          <div>
-            <span className="download__version-label">{t.download.current}</span>
-            <strong>{release.version}</strong>
-            <span className="download__version-date">{date(release.publishedAt)}</span>
-          </div>
-        </Reveal>
+        <div className="download__top">
+          <SectionHead id="download-title" title={t.download.title} lead={t.download.lead} />
+          <Reveal className="download__version">
+            <img src={checkmark} alt="" width="52" height="47" />
+            <div>
+              <span className="download__version-label">{t.download.current}</span>
+              <strong>{release.version}</strong>
+              <span className="download__version-date">{date(release.publishedAt)}</span>
+            </div>
+          </Reveal>
+        </div>
 
         <div className="download__cards">
-          <Reveal className="card dl-card dl-card--primary">
+          <Reveal className="panel-card dl-card dl-card--primary">
             <span className="badge badge--gold">{t.download.curseforge.badge}</span>
             <h3>{t.download.curseforge.title}</h3>
             <p>{t.download.curseforge.text}</p>
@@ -180,7 +200,7 @@ export function Download() {
               {t.download.curseforge.cta}
             </a>
           </Reveal>
-          <Reveal delay={100} className="card dl-card">
+          <Reveal delay={100} className="panel-card dl-card">
             <h3>{t.download.github.title}</h3>
             <p>{t.download.github.text}</p>
             <div className="dl-card__actions">
@@ -198,7 +218,7 @@ export function Download() {
         </div>
 
         <div className="download__help">
-          <Reveal className="card install">
+          <Reveal className="install">
             <h3>{t.download.install.title}</h3>
             <ol className="steps">
               {t.download.install.steps.map((s, i) => (
@@ -211,7 +231,7 @@ export function Download() {
               ))}
             </ol>
           </Reveal>
-          <Reveal delay={100} className="card commands">
+          <Reveal delay={100} className="commands">
             <h3>{t.download.commands.title}</h3>
             <dl>
               {t.download.commands.items.map((c) => (
@@ -299,7 +319,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="container site-footer__grid">
         <div className="site-footer__brand">
-          <img src={logo} alt="Readycheck" width="180" height="36" />
+          <img src={logo} alt="Readycheck" width="170" height="40" />
           <p>{t.footer.tagline}</p>
         </div>
         <nav aria-label={t.footer.links} className="site-footer__nav">
@@ -340,4 +360,3 @@ export function Footer() {
     </footer>
   )
 }
-

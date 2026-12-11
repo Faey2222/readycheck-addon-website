@@ -1,16 +1,21 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
-import { site, type Lang } from '../config'
-import { de, type Dict } from './de'
-import { en } from './en'
+import { langLocale, site, type Lang } from '../config'
+import { de } from './de'
+import { en, type Dict } from './en'
+import { es } from './es'
+import { fr } from './fr'
+import { ru } from './ru'
+import { zh } from './zh'
 
-const dicts: Record<Lang, Dict> = { de, en }
+const dicts: Record<Lang, Dict> = { en, de, fr, es, ru, zh }
 const STORAGE_KEY = 'readycheck.lang'
 
 function isLang(v: unknown): v is Lang {
   return typeof v === 'string' && (site.languages as readonly string[]).includes(v)
 }
 
-// ?lang=en in the address wins, then the visitor's earlier choice, then the browser's language.
+// ?lang=de in the address wins, then the visitor's earlier choice, then the browser's languages in their order.
+// English when none of them is offered.
 function initialLang(): Lang {
   const fromUrl = new URLSearchParams(window.location.search).get('lang')
   if (isLang(fromUrl)) return fromUrl
@@ -27,7 +32,13 @@ function initialLang(): Lang {
   return 'en'
 }
 
-type Ctx = { lang: Lang; t: Dict; setLang: (l: Lang) => void; fmt: (s: string, vars: Record<string, string | number>) => string; date: (iso: string) => string }
+type Ctx = {
+  lang: Lang
+  t: Dict
+  setLang: (l: Lang) => void
+  fmt: (s: string, vars: Record<string, string | number>) => string
+  date: (iso: string) => string
+}
 const I18n = createContext<Ctx | null>(null)
 
 export function I18nProvider({ children }: { children: ReactNode }) {
@@ -48,7 +59,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   const t = dicts[lang]
 
   useEffect(() => {
-    document.documentElement.lang = lang
+    document.documentElement.lang = langLocale[lang]
     document.title = t.meta.title
     document.querySelector('meta[name="description"]')?.setAttribute('content', t.meta.description)
   }, [lang, t])
@@ -60,7 +71,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
       setLang,
       fmt: (s, vars) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? `{${k}}`)),
       date: (iso) =>
-        new Date(iso.length === 10 ? iso + 'T12:00:00Z' : iso).toLocaleDateString(lang === 'de' ? 'de-DE' : 'en-GB', {
+        new Date(iso.length === 10 ? iso + 'T12:00:00Z' : iso).toLocaleDateString(langLocale[lang], {
           day: 'numeric',
           month: 'long',
           year: 'numeric',

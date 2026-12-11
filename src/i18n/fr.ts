@@ -1,0 +1,311 @@
+// Textes français. Même forme que en.ts (TypeScript le vérifie au build).
+import type { Dict } from './en'
+
+export const fr: Dict = {
+  meta: {
+    title: 'Readycheck – Quality of Life pour WoW: Forever',
+    description:
+      'Readycheck est l’addon tout-en-un pour WoW: Forever : un panneau d’infos avec barre d’XP, les quêtes en groupe, un radar ennemi, des alertes, un optimiseur de butin et plus encore, dans le style du jeu. Gratuit, en 6 langues.',
+  },
+
+  nav: {
+    skip: 'Aller au contenu',
+    label: 'Navigation principale',
+    home: 'Readycheck, retour en haut',
+    features: 'Fonctions',
+    changelog: 'Nouveautés',
+    download: 'Télécharger',
+    faq: 'FAQ',
+    discord: 'Discord',
+    menuOpen: 'Ouvrir le menu',
+    menuClose: 'Fermer le menu',
+    language: 'Langue',
+  },
+
+  hero: {
+    eyebrow: 'Addon pour WoW: Forever',
+    titleA: 'Tout en un coup d’œil.',
+    titleB: 'Prêt pour chaque pull.',
+    lead:
+      'Un panneau discret avec tout ce que vous voulez voir, une barre d’XP qui connaît vos quêtes terminées et des dizaines d’aides pour les quêtes, le butin et le jeu en groupe. Pensé pour faire partie du jeu.',
+    ctaDownload: 'Sur CurseForge',
+    ctaGithub: 'GitHub Releases',
+    ctaDiscord: 'Rejoindre le Discord',
+    version: 'Version {version}',
+    released: 'publiée le {date}',
+    free: 'Gratuit et open source',
+    languages: '6 langues',
+    formerly: 'anciennement « {name} »',
+    strip: 'Vraie capture d’écran du jeu',
+    stripAlt:
+      'Le panneau d’infos de Readycheck en jeu : statut JcJ, pierre de foyer, honneur, durabilité, zone, coordonnées, or, emplacements de sac, fragments d’âme, horloge, courrier et menu des addons, avec la barre d’XP en dessous',
+  },
+
+  intro: {
+    title: 'Un addon au lieu d’une poignée',
+    text:
+      'Readycheck réunit les fonctions de confort que vous iriez sinon chercher dans de nombreux addons. Il est fait uniquement pour WoW: Forever et conçu pour s’intégrer à l’interface du jeu comme s’il y avait toujours été. À votre première connexion, un court assistant de configuration vous guide dans l’essentiel.',
+    facts: [
+      'Chaque fonction se désactive séparément',
+      'En anglais, allemand, français, espagnol, russe et chinois',
+      'Gratuit et open source sous licence MIT',
+    ],
+  },
+
+  features: {
+    title: 'Fonctions',
+    lead: 'Du panneau d’infos au radar ennemi. Toutes les captures viennent du jeu.',
+    shotsNote: 'Les captures montrent le client allemand ; dans le vôtre, l’addon parle votre langue.',
+    newBadge: 'Nouveau',
+    items: [
+      {
+        id: 'panel',
+        kicker: 'Panneau d’infos',
+        title: 'Tout ce qui compte dans une seule barre',
+        text:
+          'Une fine barre en haut ou en bas de l’écran, dans le style du jeu. Choisissez son style, la couleur de la bordure et les séparateurs, puis les éléments et leur ordre. Un clic droit donne accès à tout.',
+        bullets: [
+          'Or et or de la session, avec tous vos personnages dans l’infobulle',
+          'Emplacements de sac et de matériaux, munitions, fragments d’âme, durabilité',
+          'Zone et coordonnées, expérience par heure, horloge et heure du serveur',
+          'Pierre de foyer, pistage, courrier, WIM, latence, images par seconde, chronomètre',
+          'Un menu des addons qui regroupe tous les boutons de la minicarte',
+        ],
+        shots: ['panelOptions', 'panelElements'],
+      },
+      {
+        id: 'xp',
+        kicker: 'XP, réputation et familiers',
+        title: 'Une barre d’XP qui connaît vos quêtes',
+        text:
+          'La barre d’XP affiche l’XP de repos et, à l’avance, ce que vos quêtes terminées vont rapporter. Six apparences, des graduations et une infobulle détaillée. Avec une barre de réputation et, pour les chasseurs, une barre du familier.',
+        bullets: [
+          'Aperçu des quêtes : les quêtes terminées mais pas encore rendues, directement dans la barre',
+          'Barre de réputation pour la faction suivie',
+          'XP et réputation en anneaux autour de la minicarte, ronde ou carrée',
+          'XP du familier pour les chasseurs : sur le panneau, placée librement ou sous son portrait',
+        ],
+        shots: ['xpMinimap', 'xpRings'],
+      },
+      {
+        id: 'together',
+        kicker: 'Quêtes en groupe',
+        title: 'Les quêtes de tout le groupe dans une fenêtre',
+        isNew: true,
+        text:
+          'Vous jouez avec des amis qui utilisent aussi Readycheck ? Vous voyez alors la progression de chacun dans une seule fenêtre et savez tout de suite à qui il manque quelle quête.',
+        bullets: [
+          'La progression de chacun par quête, les titres colorés selon la difficulté',
+          'Les quêtes manquantes en haut, triées par zone, partagées d’un clic et acceptées automatiquement',
+          'Un son quand tout le monde a fini, et une note chez le donneur de quête quand quelqu’un l’a déjà rendue',
+          'XP du groupe : niveau, barre d’XP, places libres et munitions de chacun',
+          'Dans sa propre fenêtre ou à la place des objectifs de quête du jeu',
+        ],
+        shots: ['togetherTurnIn', 'together'],
+      },
+      {
+        id: 'radar',
+        kicker: 'Radar ennemi',
+        title: 'Voir les ennemis avant qu’ils vous voient',
+        isNew: true,
+        text:
+          'Les joueurs ennemis proches apparaissent dans une liste compacte avec leur niveau et la couleur de leur classe ; un clic les cible. Des alertes séparées, chacune avec son son et son raccourci, signalent les ennemis camouflés et ceux qui vous ciblent.',
+        bullets: [
+          'Les ennemis les plus proches en haut ; ceux déjà signalés pâlissent mais restent ciblables',
+          'Plus discret en champ de bataille, silencieux en ville et dans les auberges',
+          'Repérages partagés avec le groupe et la guilde, compatible avec Spy',
+        ],
+        shots: ['radar'],
+      },
+      {
+        id: 'warnings',
+        kicker: 'Alertes',
+        title: 'Ne plus jamais attaquer sans vos buffs',
+        text:
+          'Buffs de classe manquants, buffs sur le point d’expirer, nourriture, flacons, buffs d’arme, sac de couchage et munitions. Chaque type a son propre son, se tait en ville si vous voulez, et s’affiche où et comme vous le souhaitez.',
+        bullets: [
+          'Avec la 1.8.9 : les alertes comme élément du panneau, avec une liste qui s’ouvre en dessous',
+          'Un chasseur du groupe à court de munitions ? Tout le monde est prévenu',
+          'Un rappel avant la fin du buff du sac de couchage',
+        ],
+        shots: ['warningsBuffs', 'warningsConsumables'],
+      },
+      {
+        id: 'loot',
+        kicker: 'Optimiseur de butin',
+        title: 'Savoir ce qui est mieux avant de l’équiper',
+        text:
+          'Évalue l’équipement pour votre classe et votre arbre de talents avec les pondérations de Pawn Forever, montre la comparaison dans l’infobulle et signale les améliorations. Seul ce que votre classe peut porter compte.',
+        bullets: [
+          'Un meilleur objet ramassé ? Une fenêtre propose de l’équiper et explique pourquoi',
+          'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
+          'Profils, pondérations et plafond de toucher réglables, partageables par export',
+        ],
+        shots: ['lootWeights', 'lootOptimizer'],
+      },
+    ],
+    more: {
+      title: 'Et bien plus encore',
+      items: [
+        {
+          title: 'Quêtes et jeu',
+          text: 'Accepter et rendre les quêtes automatiquement, la récompense la plus chère marquée, objets gris vendus, équipement réparé, butin rapide. Des marqueurs de quête sur les barres de nom montrent votre progression.',
+          shot: 'questMarkers',
+        },
+        {
+          title: 'Barres et boutons d’action',
+          text: 'Les nouveaux sorts et rangs supérieurs arrivent seuls sur vos barres. Les boutons se teintent hors de portée ou sans mana et affichent leur recharge en chiffres.',
+          shot: 'actionButtons',
+        },
+        {
+          title: 'Infobulles',
+          text: 'Prix de vente, nombre sur tous vos personnages, compétence de récolte requise, résultat du désenchantement, et pour les chasseurs quelle bête enseigne quelle technique.',
+          shot: 'tooltip',
+        },
+        {
+          title: 'Minicarte',
+          text: 'Ronde ou carrée, avec une bordure dans le style du panneau. Masquez les éléments du jeu autour et regroupez tous les boutons dans un menu.',
+          shot: 'minimap',
+        },
+        {
+          title: 'Options et assistant',
+          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés.',
+          shot: 'options',
+        },
+        {
+          title: 'Mode déplacement',
+          text: 'Tout ce que Readycheck affiche se déplace dans un seul mode, avec une grille pour aimanter.',
+          shot: 'moveMode',
+        },
+      ],
+    },
+  },
+
+  changelog: {
+    title: 'Nouveautés',
+    lead: 'Readycheck ne cesse de grandir. Voici les derniers ajouts.',
+    upcoming: 'En cours',
+    latest: 'Actuelle',
+    showOlder: 'Voir les versions plus anciennes',
+    showLess: 'Voir moins',
+    allNotes: 'Toutes les notes de version sur GitHub',
+  },
+
+  download: {
+    title: 'Télécharger',
+    lead: 'Readycheck est gratuit. Installez-le via CurseForge, il se met alors à jour tout seul, ou directement depuis GitHub.',
+    current: 'Version actuelle',
+    curseforge: {
+      title: 'CurseForge',
+      text: 'Recommandé. Avec l’application CurseForge, Readycheck s’installe et se met à jour en un clic.',
+      cta: 'Aller sur CurseForge',
+      badge: 'Recommandé',
+    },
+    github: {
+      title: 'GitHub Releases',
+      text: 'Le fichier ZIP de chaque version, avec ses notes. Idéal pour une installation manuelle.',
+      cta: 'Télécharger le ZIP',
+      ctaAll: 'Toutes les versions',
+      size: '{size} Mo',
+    },
+    install: {
+      title: 'Installation manuelle',
+      steps: [
+        'Téléchargez le fichier ZIP et décompressez-le.',
+        'Copiez le dossier « ForeverQoLPanel » dans le dossier AddOns de votre client WoW: Forever (…\\Interface\\AddOns).',
+        'Lancez le jeu. L’assistant de configuration s’ouvre de lui-même à la première connexion.',
+      ],
+    },
+    commands: {
+      title: 'Commandes en jeu',
+      items: [
+        { cmd: '/fqp', text: 'ouvrir les options' },
+        { cmd: '/fqp setup', text: 'assistant de configuration' },
+        { cmd: '/fqp help', text: 'toutes les commandes' },
+      ],
+    },
+  },
+
+  faq: {
+    title: 'Questions fréquentes',
+    items: [
+      {
+        q: 'Combien coûte Readycheck ?',
+        a: 'Rien. Readycheck est gratuit et open source (licence MIT). Le code source est public sur GitHub.',
+      },
+      {
+        q: 'Pour quelle version de WoW est l’addon ?',
+        a: 'Pour WoW: Forever. Les autres versions du jeu ne sont ni testées ni prises en charge.',
+      },
+      {
+        q: 'L’addon avait-il un autre nom ?',
+        a: 'Oui, il s’appelait jusqu’ici « Forever QoL Panel ». Le dossier et les réglages restent les mêmes : une mise à jour conserve tout ce que vous avez configuré.',
+      },
+      {
+        q: 'Dois-je utiliser toutes les fonctions ?',
+        a: 'Non. Chaque fonction se désactive séparément. L’assistant de configuration, à la première connexion, vous aide à n’activer que ce que vous voulez.',
+      },
+      {
+        q: 'Mes amis ont-ils besoin de l’addon pour les « Quêtes en groupe » ?',
+        a: 'Oui. La progression, l’XP du groupe et les alertes de munitions ne sont partagées qu’entre membres qui utilisent Readycheck avec les « Quêtes en groupe » activées. Les autres ne sont pas concernés.',
+      },
+      {
+        q: 'Readycheck fonctionne-t-il avec d’autres addons ?',
+        a: 'En règle générale, oui. Le radar ennemi partage ses repérages d’une façon que Spy comprend, et l’élément WIM fonctionne avec WIM 3. Si quelque chose coince, dites-le-nous sur GitHub ou sur Discord.',
+      },
+      {
+        q: 'Quelles langues l’addon parle-t-il ?',
+        a: 'Anglais, allemand, français, espagnol, russe et chinois. Il suit votre client de jeu, et vous pouvez changer la langue dans les options.',
+      },
+      {
+        q: 'J’ai trouvé un bug ou j’ai une idée. Où m’adresser ?',
+        a: 'De préférence par une issue sur GitHub, ou directement sur Discord. Nous lisons aussi les commentaires sur CurseForge.',
+      },
+    ],
+  },
+
+  discord: {
+    title: 'Rejoignez-nous sur Discord',
+    text: 'Posez vos questions, proposez des idées, testez les nouvelles versions en avant-première et trouvez des compagnons de quête.',
+    cta: 'Rejoindre le Discord',
+    soon: 'Serveur Discord bientôt disponible',
+  },
+
+  footer: {
+    tagline: 'Quality of life pour WoW: Forever.',
+    disclaimer:
+      'World of Warcraft, Warcraft et Blizzard Entertainment sont des marques ou des marques déposées de Blizzard Entertainment, Inc. Readycheck est un projet de fans, sans lien avec Blizzard Entertainment ni approuvé par celle-ci.',
+    credits: 'Remerciements',
+    creditsText:
+      'Techniques des bêtes : Petopia (Warcraft Hunters Union) · Pondérations : Pawn Forever par turlockmike (MIT) · Sons : freesound.org (CC0) · Police : Ysabeau Office par Christian Thalmann (OFL)',
+    imprint: 'Mentions légales',
+    privacy: 'Confidentialité',
+    top: 'Retour en haut',
+    links: 'Liens',
+  },
+
+  shots: {
+    placeholder: 'Emplacement, capture à venir',
+    zoom: 'Agrandir l’image',
+    close: 'Fermer',
+    alt: {
+      panelOptions: 'Fenêtre d’options, page « Panneau » : position, style, couleur de bordure, séparateurs, hauteur et taille de police',
+      panelElements: 'Fenêtre d’options, page « Éléments » : les éléments pour l’or et les sacs, chacun avec une case à cocher',
+      xpMinimap: 'Options de la barre d’XP, placée en anneau autour de la minicarte visible en jeu à côté de la fenêtre',
+      xpRings: 'Anneau d’XP et anneau de réputation autour de la minicarte ronde',
+      together: 'Fenêtre « Quêtes en groupe » : XP du groupe de deux joueurs et leur progression dans chaque quête',
+      togetherTurnIn: 'Note chez le donneur de quête : qui a déjà rendu la quête et qui ne l’a pas fait, la quête marquée dans la fenêtre',
+      radar: 'Radar ennemi : les alertes « vous cible ! » et « Ennemi camouflé » au-dessus de la liste des ennemis proches avec leur niveau',
+      warningsBuffs: 'Options des alertes, onglet « Buffs » : buffs de classe manquants et buffs sur le point d’expirer',
+      warningsConsumables: 'Options des alertes, onglet « Consommables » : nourriture, flacons, buffs d’arme et munitions',
+      lootWeights: 'Options de l’optimiseur de butin : le poids de chaque caractéristique pour la classe choisie',
+      lootOptimizer: 'Options de l’optimiseur de butin : comparaison dans l’infobulle, fenêtre pour un meilleur butin, aide quand les sacs sont pleins',
+      questMarkers: 'Options des marqueurs de quête : une icône avec votre progression près des barres de nom des créatures qu’il vous faut encore',
+      actionButtons: 'Options des boutons d’action : couleurs hors de portée, pas assez de mana et inutilisable, et chiffres de recharge',
+      tooltip: 'Options de l’infobulle : prix de vente, nombre par personnage, compétence de récolte et désenchantement',
+      minimap: 'Options de la minicarte : forme, éléments du jeu autour et boutons d’addons regroupés',
+      options: 'Fenêtre d’options de Readycheck, page « Général », avec la liste de toutes les sections à gauche',
+      moveMode: 'Mode déplacement à Hurlevent : une grille et les cadres que l’on peut faire glisser',
+    },
+  },
+}

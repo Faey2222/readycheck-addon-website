@@ -35,8 +35,31 @@ export const site = {
   /** Show the version in progress (src/content/changelog.ts, `upcoming: true`) in "What's new". */
   showUpcoming: true,
 
-  /** Languages the site offers, in this order in the switcher. */
-  languages: ['de', 'en'] as const,
+  /**
+   * Languages the site offers, the same six as the addon, in this order in the switcher.
+   * English is the default; a visitor whose browser asks for one of the others gets that one.
+   */
+  languages: ['en', 'de', 'fr', 'es', 'ru', 'zh'] as const,
 }
 
 export type Lang = (typeof site.languages)[number]
+
+/** Name of each language in itself, for the switcher. */
+export const langNames: Record<Lang, string> = {
+  en: 'English',
+  de: 'Deutsch',
+  fr: 'Français',
+  es: 'Español',
+  ru: 'Русский',
+  zh: '简体中文',
+}
+
+/** Locale for dates and numbers, and the value of <html lang>. */
+export const langLocale: Record<Lang, string> = {
+  en: 'en-GB',
+  de: 'de-DE',
+  fr: 'fr-FR',
+  es: 'es-ES',
+  ru: 'ru-RU',
+  zh: 'zh-CN',
+}

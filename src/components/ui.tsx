@@ -43,31 +43,23 @@ export function Reveal({
   )
 }
 
-/** Small diamond ornament between a section title and its line, in the spirit of the addon's "new" marker. */
-export function Ornament() {
-  return (
-    <span className="ornament" aria-hidden="true">
-      <span className="ornament__line" />
-      <svg viewBox="0 0 20 20" className="ornament__gem">
-        <path d="M10 1 19 10 10 19 1 10Z" />
-        <path d="M10 5.5 14.5 10 10 14.5 5.5 10Z" className="ornament__core" />
-      </svg>
-      <span className="ornament__line" />
-    </span>
-  )
+/** Small diamond in the spirit of the addon's turquoise "new" marker. */
+export function Gem({ className = '' }: { className?: string }) {
+  return <span className={`gem ${className}`} aria-hidden="true" />
 }
 
-export function SectionHead({ id, title, lead }: { id: string; title: string; lead?: string }) {
+/** Section title, left-aligned, with an optional short lead. */
+export function SectionHead({ id, title, lead, note }: { id: string; title: string; lead?: string; note?: string }) {
   return (
     <Reveal className="section-head">
       <h2 id={id}>{title}</h2>
-      <Ornament />
       {lead && <p className="section-head__lead">{lead}</p>}
+      {note && <p className="section-head__note">{note}</p>}
     </Reveal>
   )
 }
 
-type IconName = 'download' | 'code' | 'chat' | 'menu' | 'close' | 'chevron' | 'external' | 'check' | 'zoom' | 'arrowUp' | 'image'
+type IconName = 'download' | 'code' | 'chat' | 'menu' | 'close' | 'chevron' | 'external' | 'check' | 'zoom' | 'arrowUp' | 'image' | 'globe'
 
 const paths: Record<IconName, ReactNode> = {
   download: <path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" />,
@@ -83,6 +75,7 @@ const paths: Record<IconName, ReactNode> = {
   zoom: <path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4-4M11 8v6M8 11h6" />,
   arrowUp: <path d="M12 19V5m0 0-6 6m6-6 6 6" />,
   image: <path d="M4 5h16v14H4zM4 15l4-4 4 4 3-3 5 5M15 9h.01" />,
+  globe: <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm-9 9h18M12 3c2.5 2.5 3.8 5.5 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-5.5-3.8-9S9.5 5.5 12 3Z" />,
 }
 
 export function Icon({ name, className = '' }: { name: IconName; className?: string }) {

@@ -1,17 +1,18 @@
-// English texts. Same shape as de.ts – TypeScript checks it on build.
-import type { Dict } from './de'
+// English texts: the site's main language. Every other language file must have the same shape
+// (TypeScript checks it on build). Words in braces, e.g. {version}, are filled in when shown.
+// Terms follow the addon's own translations in ForeverQoLPanel/Locale.lua.
 
-export const en: Dict = {
+export const en = {
   meta: {
     title: 'Readycheck – Quality of Life for WoW: Forever',
     description:
-      'Readycheck is the all-in-one addon for WoW: Forever: an info panel with XP bar, questing together, enemy radar, warnings, a loot optimizer and more – in the look of the game. Free, in 6 languages.',
+      'Readycheck is the all-in-one addon for WoW: Forever: an info panel with XP bar, questing together, enemy radar, warnings, a loot optimizer and more, in the look of the game. Free, in 6 languages.',
   },
 
   nav: {
     skip: 'Skip to content',
     label: 'Main navigation',
-    home: 'Readycheck – back to top',
+    home: 'Readycheck, back to top',
     features: 'Features',
     changelog: "What's new",
     download: 'Download',
@@ -27,7 +28,7 @@ export const en: Dict = {
     titleA: 'Everything at a glance.',
     titleB: 'Ready for every pull.',
     lead:
-      'One slim panel with everything you want to see, an XP bar that knows your finished quests, and dozens of helpers for questing, looting and group play – built to look like part of the game.',
+      'One slim panel with everything you want to see, an XP bar that knows your finished quests, and dozens of helpers for questing, looting and group play. Built to look like part of the game.',
     ctaDownload: 'Get it on CurseForge',
     ctaGithub: 'GitHub Releases',
     ctaDiscord: 'Join the Discord',
@@ -36,38 +37,26 @@ export const en: Dict = {
     free: 'Free & open source',
     languages: '6 languages',
     formerly: 'formerly “{name}”',
+    strip: 'Real screenshot from the game',
+    stripAlt:
+      'The Readycheck info panel in the game: PvP status, hearthstone, honor, durability, zone, coordinates, gold, bag slots, soul shards, clock, mail and the addon menu, with the XP bar below',
   },
-
-  mock: {
-    label: 'Example of the Readycheck info panel',
-    gold: 'Gold',
-    bags: 'Bags',
-    durability: 'Durability',
-    zone: 'Goldshire',
-    radar: '2 enemies',
-    warnings: 'All set',
-    xp: 'XP',
-    rested: 'rested',
-    quests: '3 finished quests',
-    level: 'Level 24',
-  },
-
-  highlights: [
-    { value: '20+', label: 'elements for the info panel' },
-    { value: '6', label: 'languages: EN, DE, FR, ES, RU, ZH' },
-    { value: '1', label: 'addon instead of a handful' },
-    { value: '100 %', label: 'switchable one by one' },
-  ],
 
   intro: {
-    title: 'One addon. Everything you need on the road.',
+    title: 'One addon instead of a handful',
     text:
-      "Readycheck bundles the quality-of-life features you would otherwise collect from a handful of addons into one package – built for WoW: Forever and designed to look like part of the game. Every feature can be switched off on its own, and a short setup wizard walks you through the essentials on first start.",
+      'Readycheck bundles the comfort features you would otherwise collect from many addons. It is made for WoW: Forever only, and it is designed to sit in the game’s interface as if it had always been there. A short setup wizard walks you through the essentials on your first login.',
+    facts: [
+      'Every feature switches off on its own',
+      'In English, German, French, Spanish, Russian and Chinese',
+      'Free and open source under the MIT license',
+    ],
   },
 
   features: {
     title: 'Features',
-    lead: 'From the info panel to the enemy radar: here is what Readycheck brings.',
+    lead: 'From the info panel to the enemy radar. All screenshots are taken in the game.',
+    shotsNote: 'The screenshots show the German game client; in yours, the addon speaks your language.',
     newBadge: 'New',
     items: [
       {
@@ -75,29 +64,29 @@ export const en: Dict = {
         kicker: 'Info panel',
         title: 'Everything that matters in one bar',
         text:
-          'A thin bar along the top or bottom of the screen in the game’s own look – with your choice of style, rim colour and separators. Pick the elements you want, drag them into your order and reach everything with a right-click.',
+          'A thin bar along the top or bottom of the screen, in the game’s own look. Choose its style, rim colour and separators, pick the elements you want and drag them into your order. A right-click reaches everything.',
         bullets: [
-          'Gold and gold this session – with all your characters in the tooltip',
+          'Gold and gold this session, with all your characters in the tooltip',
           'Bag and material slots, ammunition, soul shards, durability',
-          'Zone and coordinates, XP per hour, clock and server time',
-          'Hearthstone, tracking, mailbox, WIM, latency and FPS, stopwatch',
-          'An addon menu that collects all minimap buttons',
+          'Zone and coordinates, experience per hour, clock and server time',
+          'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
+          'An addon menu that collects every minimap button',
         ],
-        shots: ['panel', 'panelMenu'],
+        shots: ['panelOptions', 'panelElements'],
       },
       {
         id: 'xp',
         kicker: 'XP, reputation and pets',
         title: 'An XP bar that knows your quests',
         text:
-          'The XP bar shows rested XP and, ahead of time, what your finished quests will give – in six looks, with tick marks and a detailed tooltip. Plus a reputation bar and, for hunters, a pet XP bar.',
+          'The XP bar shows rested XP and, ahead of time, what your finished quests will give you. Six looks, tick marks and a detailed tooltip. A reputation bar and, for hunters, a pet XP bar come with it.',
         bullets: [
           'Quest preview: finished quests not yet turned in, right in the bar',
-          'Reputation bar for your watched faction',
-          'XP and reputation as rings around the minimap if you like – round or square',
-          'Pet XP for hunters: on the panel, free, or below the pet portrait',
+          'Reputation bar for the faction you watch',
+          'XP and reputation as rings around the minimap, round or square',
+          'Pet XP for hunters: on the panel, placed freely or below the pet’s portrait',
         ],
-        shots: ['xpBar', 'minimapRings'],
+        shots: ['xpMinimap', 'xpRings'],
       },
       {
         id: 'together',
@@ -105,15 +94,15 @@ export const en: Dict = {
         title: 'The whole group’s quests in one window',
         isNew: true,
         text:
-          'Out with friends who use Readycheck too? Then you see everyone’s progress in one window – and know at once who still lacks which quest.',
+          'Out with friends who use Readycheck too? Then you see everyone’s progress in one window and know at once who still needs which quest.',
         bullets: [
           'Everyone’s progress per quest, titles coloured by difficulty',
-          'Missing quests at the top, sorted by zone – shared with one click and accepted automatically',
-          'A sound when everyone is done, and a note when someone has already turned in',
+          'Missing quests on top, sorted by zone, shared with one click and accepted automatically',
+          'A sound when everyone is done, and a note at the quest giver when someone has already turned in',
           'Group XP: everyone’s level, XP bar, free bag slots and ammunition',
           'As its own window or in place of the game’s quest objectives',
         ],
-        shots: ['together', 'togetherTracker'],
+        shots: ['togetherTurnIn', 'together'],
       },
       {
         id: 'radar',
@@ -121,72 +110,72 @@ export const en: Dict = {
         title: 'See enemies before they see you',
         isNew: true,
         text:
-          'Enemy players nearby show up in a compact list – with level, class colour and a click to target them. Separate warnings with their own sounds and keybindings report stealthed enemies and enemies targeting you.',
+          'Enemy players nearby show up in a compact list with level and class colour; a click targets them. Separate warnings, each with its own sound and keybinding, report enemies going into stealth and enemies targeting you.',
         bullets: [
-          'Nearest enemies on top, reported ones faded and still targetable',
+          'Nearest enemies on top; reported ones fade but can still be targeted',
           'Quieter in battlegrounds, silent in cities and inns',
-          'Sightings shared with your group and guild (compatible with Spy)',
+          'Sightings shared with your group and guild, compatible with Spy',
         ],
-        shots: ['radarList', 'radarStealth'],
+        shots: ['radar'],
       },
       {
         id: 'warnings',
         kicker: 'Warnings',
         title: 'Never pull without your buffs again',
         text:
-          'Missing class buffs, buffs running out, food, flasks, weapon buffs, sleeping bag and ammunition – each kind with its own sound, quiet in cities if you like, in your choice of look and place.',
+          'Missing class buffs, buffs about to run out, food, flasks, weapon buffs, the sleeping bag and ammunition. Each kind has its own sound, stays quiet in cities if you like, and shows up where and how you want.',
         bullets: [
-          'New in 1.8.9: warnings as a panel element with a list that opens below',
+          'Coming in 1.8.9: warnings as a panel element with a list that opens below',
           'A hunter in your group low on ammo? Everyone gets a note',
           'A reminder before the sleeping bag’s buff runs out',
         ],
-        shots: ['warnings', 'warningsPanel'],
+        shots: ['warningsBuffs', 'warningsConsumables'],
       },
       {
         id: 'loot',
         kicker: 'Loot optimizer',
-        title: 'Know what’s better – before you put it on',
+        title: 'Know what is better before you put it on',
         text:
-          'Rates items for your class and specialization with the stat weights of Pawn Forever, shows the comparison in the tooltip and points out upgrades – only what your class can wear.',
+          'Rates gear for your class and talent tree with the stat weights of Pawn Forever, shows the comparison in the tooltip and points out upgrades. Only what your class can wear counts.',
         bullets: [
-          'Looted something better? A window offers to equip it and shows why',
+          'Looted something better? A window offers to equip it and says why',
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
         ],
-        shots: ['lootCompare', 'lootUpgrade'],
+        shots: ['lootWeights', 'lootOptimizer'],
       },
     ],
     more: {
       title: 'And a lot more',
       items: [
         {
-          title: 'Questing & gameplay',
-          text: 'Accept and turn in quests automatically, most valuable reward marked, sell grey items, repair, fast loot.',
+          title: 'Quests & gameplay',
+          text: 'Accept and turn in quests automatically, the most valuable reward marked, grey items sold, gear repaired, fast loot. Quest markers on nameplates show your progress.',
           shot: 'questMarkers',
         },
         {
-          title: 'Action bars',
-          text: 'New spells and higher ranks are placed on your bars automatically. State colours and cooldown numbers on the buttons.',
-          shot: 'actionBars',
+          title: 'Action bars & buttons',
+          text: 'New spells and higher ranks land on your bars by themselves. Buttons are tinted when out of range or out of mana and show their cooldown as a number.',
+          shot: 'actionButtons',
         },
         {
           title: 'Tooltips',
-          text: 'Sell value, counts on all your characters, the gathering skill needed, what disenchanting gives – and for hunters, which beast teaches which ability.',
+          text: 'Sell value, count on all your characters, the gathering skill needed, what disenchanting gives, and for hunters which beast teaches which ability.',
           shot: 'tooltip',
         },
         {
           title: 'Minimap',
-          text: 'Round or square, with a border in the panel’s look. Hide the game’s elements and collect all minimap buttons in one menu.',
+          text: 'Round or square, with a border in the panel’s look. Hide the game’s elements around it and collect all minimap buttons in one menu.',
           shot: 'minimap',
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style with search and tabs. New things are marked with a turquoise diamond, and the wizard shows what came with each update.',
+          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it.',
           shot: 'options',
         },
         {
           title: 'Move mode',
-          text: 'Everything you place on screen is moved in one mode – with an adjustable grid to snap to.',
+          text: 'Everything Readycheck puts on screen is moved in one mode, with a grid to snap to.',
           shot: 'moveMode',
         },
       ],
@@ -195,7 +184,7 @@ export const en: Dict = {
 
   changelog: {
     title: "What's new",
-    lead: 'Readycheck keeps growing. Here is what arrived lately.',
+    lead: 'Readycheck keeps growing. This is what arrived lately.',
     upcoming: 'In progress',
     latest: 'Latest',
     showOlder: 'Show older versions',
@@ -205,17 +194,17 @@ export const en: Dict = {
 
   download: {
     title: 'Download',
-    lead: 'Readycheck is free. Get it from CurseForge – then it stays up to date by itself – or straight from GitHub.',
+    lead: 'Readycheck is free. Get it from CurseForge, and it keeps itself up to date, or straight from GitHub.',
     current: 'Current version',
     curseforge: {
       title: 'CurseForge',
-      text: 'Recommended: with the CurseForge app, Readycheck installs and updates with one click.',
+      text: 'Recommended. With the CurseForge app, Readycheck installs and updates with one click.',
       cta: 'Go to CurseForge',
       badge: 'Recommended',
     },
     github: {
       title: 'GitHub Releases',
-      text: 'The ZIP file of every version, with release notes. Ideal for a manual install.',
+      text: 'The ZIP file of every version, with its release notes. Good for installing by hand.',
       cta: 'Download ZIP',
       ctaAll: 'All releases',
       size: '{size} MB',
@@ -225,7 +214,7 @@ export const en: Dict = {
       steps: [
         'Download the ZIP file and extract it.',
         'Copy the “ForeverQoLPanel” folder into the AddOns folder of your WoW: Forever client (…\\Interface\\AddOns).',
-        'Start the game – the setup wizard opens by itself on your first login.',
+        'Start the game. The setup wizard opens by itself on your first login.',
       ],
     },
     commands: {
@@ -251,27 +240,27 @@ export const en: Dict = {
       },
       {
         q: 'Did the addon have another name?',
-        a: 'Yes, it was called “Forever QoL Panel” so far. Folder and settings stay the same – an update keeps everything you have set up.',
+        a: 'Yes, until now it was called “Forever QoL Panel”. Folder and settings stay the same, so an update keeps everything you have set up.',
       },
       {
         q: 'Do I have to use every feature?',
-        a: 'No. Every feature can be switched off on its own. The setup wizard on first start helps you turn on only what you want.',
+        a: 'No. Every feature switches off on its own. The setup wizard on your first login helps you turn on only what you want.',
       },
       {
         q: 'Do my friends need the addon for “Questing together”?',
-        a: 'Yes. Progress, group XP and ammunition warnings are shared only between members who use Readycheck with “Questing together” turned on. Everyone else is not affected.',
+        a: 'Yes. Progress, group XP and ammunition warnings are shared only between members who use Readycheck with “Questing together” turned on. Nobody else is affected.',
       },
       {
         q: 'Does Readycheck work with other addons?',
-        a: 'As a rule, yes. The enemy radar shares sightings compatibly with Spy, and the WIM element works with WIM 3. If something breaks, let us know on GitHub or on Discord.',
+        a: 'As a rule, yes. The enemy radar shares sightings in a way Spy understands, and the WIM element works with WIM 3. If something breaks, tell us on GitHub or on Discord.',
       },
       {
         q: 'Which languages does the addon speak?',
-        a: 'English, German, French, Spanish, Russian and Chinese. The language follows your game client and can be changed in the options.',
+        a: 'English, German, French, Spanish, Russian and Chinese. It follows your game client, and you can change it in the options.',
       },
       {
         q: 'I found a bug or have an idea. Where do I go?',
-        a: 'Ideally as an issue on GitHub or straight on Discord. We read the comments on CurseForge, too.',
+        a: 'Best as an issue on GitHub, or straight on Discord. We read the comments on CurseForge, too.',
       },
     ],
   },
@@ -288,7 +277,8 @@ export const en: Dict = {
     disclaimer:
       'World of Warcraft, Warcraft and Blizzard Entertainment are trademarks or registered trademarks of Blizzard Entertainment, Inc. Readycheck is a fan-made project and is not affiliated with or endorsed by Blizzard Entertainment.',
     credits: 'Credits',
-    creditsText: 'Beast abilities: Petopia (Warcraft Hunters Union) · Stat weights: Pawn Forever by turlockmike (MIT) · Sounds: freesound.org (CC0)',
+    creditsText:
+      'Beast abilities: Petopia (Warcraft Hunters Union) · Stat weights: Pawn Forever by turlockmike (MIT) · Sounds: freesound.org (CC0) · Font: Ysabeau Office by Christian Thalmann (OFL)',
     imprint: 'Imprint',
     privacy: 'Privacy',
     top: 'Back to top',
@@ -296,32 +286,29 @@ export const en: Dict = {
   },
 
   shots: {
-    placeholder: 'Placeholder – screenshot coming',
-    interim: 'Preview from the addon',
+    placeholder: 'Placeholder, screenshot coming',
     zoom: 'Enlarge image',
     close: 'Close',
     alt: {
-      panel: 'The Readycheck info panel along the top of the screen, with XP bar and elements like gold, bags and zone',
-      panelMenu: 'Right-click menu of the info panel with the choice of elements',
-      xpBar: 'XP bar with rested XP, a preview of finished quests and its tooltip',
-      minimapRings: 'XP and reputation rings around the minimap',
-      together: '“Questing together” window with group XP and two players’ quest progress',
-      togetherTracker: '“Questing together” in place of the game’s quest objectives, with group XP and quests',
-      togetherTurnIn: 'Turn-in note: a quest pulses red, a note says who has already turned it in',
-      groupXp: 'Group XP with every member’s level, XP bar, bag slots and ammunition',
-      radarList: 'Enemy radar list with several enemy players',
-      radarStealth: 'Red “Enemy in stealth” warning in the middle of the screen',
-      warnings: 'Warnings for missing buffs, food and flasks in the middle of the screen',
-      warningsPanel: '“Warnings” panel element with its list open',
-      lootCompare: 'Item tooltip with the loot optimizer’s comparison',
-      lootUpgrade: 'Loot optimizer window offering a better item to equip',
-      questMarkers: 'Quest markers with progress on nameplates',
-      actionBars: 'Action bars with state colours and cooldown numbers',
-      tooltip: 'Tooltip with sell value, counts on all characters and disenchanting info',
-      minimap: 'Square minimap with border and addon menu',
-      options: 'Readycheck options window with tabs and search',
-      wizard: 'Setup wizard showing a “What’s new” page',
-      moveMode: 'Move mode with grid',
+      panelOptions: 'Options window, “Panel” page: position, style, rim colour, separators, height and font size of the panel',
+      panelElements: 'Options window, “Elements” page: the elements for gold and bags, each with a checkbox',
+      xpMinimap: 'XP bar options with the bar placed as a ring around the minimap, which shows in the game next to the window',
+      xpRings: 'XP ring and reputation ring around the round minimap',
+      together: '“Questing together” window: group XP of two players and their progress in each quest',
+      togetherTurnIn: 'Turn-in note at the quest giver: who has already turned the quest in and who has not, with the quest marked in the window',
+      radar: 'Enemy radar: the warnings “is targeting you!” and “Enemy in stealth” above the list of nearby enemies with their levels',
+      warningsBuffs: 'Warning options, “Buffs” tab: missing class buffs and buffs about to run out',
+      warningsConsumables: 'Warning options, “Consumables” tab: food, flasks, weapon buffs and ammunition',
+      lootWeights: 'Loot optimizer options: the weight of each stat for the chosen class',
+      lootOptimizer: 'Loot optimizer options: comparison in the tooltip, a window for better loot, help when bags are full',
+      questMarkers: 'Quest marker options: an icon with your progress next to the nameplates of creatures you still need',
+      actionButtons: 'Action button options: colours for out of range, not enough mana and not usable, and cooldown numbers',
+      tooltip: 'Tooltip options: sell value, count per character, gathering skill and disenchanting',
+      minimap: 'Minimap options: shape, the game’s elements around it and the collected addon buttons',
+      options: 'Readycheck options window, “General” page, with the list of all sections on the left',
+      moveMode: 'Move mode in Stormwind: a grid and the frames you can drag',
     },
   },
 }
+
+export type Dict = typeof en

@@ -1,0 +1,299 @@
+// 简体中文文本。与 en.ts 结构相同（构建时由 TypeScript 检查）。
+import type { Dict } from './en'
+
+export const zh: Dict = {
+  meta: {
+    title: 'Readycheck – WoW: Forever 便利插件',
+    description:
+      'Readycheck 是 WoW: Forever 的一体化插件：带经验条的信息面板、组队任务、敌人雷达、提醒、拾取优化等，与游戏风格一致。免费，支持 6 种语言。',
+  },
+
+  nav: {
+    skip: '跳到正文',
+    label: '主导航',
+    home: 'Readycheck，回到顶部',
+    features: '功能',
+    changelog: '新功能',
+    download: '下载',
+    faq: '常见问题',
+    discord: 'Discord',
+    menuOpen: '打开菜单',
+    menuClose: '关闭菜单',
+    language: '语言',
+  },
+
+  hero: {
+    eyebrow: 'WoW: Forever 插件',
+    titleA: '一切尽在眼前。',
+    titleB: '每次开怪都已就绪。',
+    lead: '一条简洁的面板显示你想看的一切，经验条知道你已完成的任务，还有数十个帮你做任务、拾取和组队的小助手。看起来就像游戏本身的一部分。',
+    ctaDownload: '在 CurseForge 下载',
+    ctaGithub: 'GitHub Releases',
+    ctaDiscord: '加入 Discord',
+    version: '版本 {version}',
+    released: '发布于 {date}',
+    free: '免费且开源',
+    languages: '6 种语言',
+    formerly: '原名“{name}”',
+    strip: '游戏内真实截图',
+    stripAlt:
+      'Readycheck 信息面板在游戏中的样子：PvP 状态、炉石、荣誉、耐久度、区域、坐标、金币、背包空位、灵魂碎片、时钟、邮件和插件菜单，下方是经验条',
+  },
+
+  intro: {
+    title: '一个插件，代替一堆插件',
+    text: 'Readycheck 把你原本要从许多插件里凑齐的便利功能集于一身。它专为 WoW: Forever 打造，融入游戏界面，就像一直都在那里。首次登录时，简短的设置向导会带你完成最重要的设置。',
+    facts: ['每项功能都可以单独关闭', '支持英语、德语、法语、西班牙语、俄语和中文', '免费开源，采用 MIT 许可证'],
+  },
+
+  features: {
+    title: '功能',
+    lead: '从信息面板到敌人雷达。所有截图均来自游戏内。',
+    shotsNote: '截图使用的是德语客户端；在你的客户端中，插件会显示你的语言。',
+    newBadge: '新',
+    items: [
+      {
+        id: 'panel',
+        kicker: '信息面板',
+        title: '重要信息尽在一条面板',
+        text: '屏幕顶部或底部的一条细面板，风格与游戏一致。样式、边框颜色和分隔线由你选择，元素和顺序也由你决定。右键即可访问一切。',
+        bullets: [
+          '金币和本次收支，鼠标提示中显示所有角色',
+          '背包和材料空位、弹药、灵魂碎片、耐久度',
+          '区域和坐标、每小时经验、时钟和服务器时间',
+          '炉石、追踪、邮件、WIM、延迟、帧数、秒表',
+          '插件菜单，收纳所有小地图按钮',
+        ],
+        shots: ['panelOptions', 'panelElements'],
+      },
+      {
+        id: 'xp',
+        kicker: '经验、声望和宠物',
+        title: '知道你任务进度的经验条',
+        text: '经验条显示休息经验，并提前显示已完成任务将带来的经验。六种外观、刻度线和详细的鼠标提示。另有声望条，猎人还有宠物经验条。',
+        bullets: [
+          '任务预览：已完成但尚未交付的任务直接显示在经验条上',
+          '你关注的阵营的声望条',
+          '经验和声望可作为小地图周围的圆环，圆形或方形均可',
+          '猎人宠物经验：在面板上、自由放置或位于宠物头像下方',
+        ],
+        shots: ['xpMinimap', 'xpRings'],
+      },
+      {
+        id: 'together',
+        kicker: '组队任务',
+        title: '全队的任务都在一个窗口里',
+        isNew: true,
+        text: '和同样使用 Readycheck 的朋友一起玩？你可以在一个窗口里看到所有人的进度，立刻知道谁还缺哪个任务。',
+        bullets: [
+          '每个任务中每个人的进度，任务标题按难度着色',
+          '缺少的任务排在最上方并按区域排序，一键共享并自动接受',
+          '所有人完成时会有提示音；有人已交付时，任务给予者处会显示提示',
+          '队伍经验：每个人的等级、经验条、背包空位和弹药',
+          '作为独立窗口，或替代游戏的任务目标',
+        ],
+        shots: ['togetherTurnIn', 'together'],
+      },
+      {
+        id: 'radar',
+        kicker: '敌人雷达',
+        title: '在敌人发现你之前发现他们',
+        isNew: true,
+        text: '附近的敌方玩家会显示在一个紧凑的列表中，带有等级和职业颜色，点击即可选中。独立的警告各有提示音和按键，提醒你有敌人进入潜行或正在以你为目标。',
+        bullets: [
+          '最近的敌人排在最上方；已报告的敌人变淡但仍可选中',
+          '在战场中更安静，在城市和旅店中静音',
+          '与队伍和公会共享发现，兼容 Spy',
+        ],
+        shots: ['radar'],
+      },
+      {
+        id: 'warnings',
+        kicker: '提醒',
+        title: '再也不会忘带增益就开怪',
+        text: '缺少的职业增益、即将结束的增益、食物、合剂、武器增益、睡袋和弹药。每种提醒都有自己的提示音，可在城市中静音，并按你的意愿显示在你想要的位置。',
+        bullets: [
+          '1.8.9 版本即将推出：提醒作为面板元素，下方展开列表',
+          '队伍中的猎人弹药不足？所有人都会收到提示',
+          '睡袋增益结束前提醒你',
+        ],
+        shots: ['warningsBuffs', 'warningsConsumables'],
+      },
+      {
+        id: 'loot',
+        kicker: '拾取优化',
+        title: '穿上之前就知道哪件更好',
+        text: '使用 Pawn Forever 的属性权重，按你的职业和天赋分支评估装备，在鼠标提示中显示对比并指出更好的装备。只计算你的职业能穿的装备。',
+        bullets: [
+          '拾取到更好的装备？会弹出窗口建议装备并说明原因',
+          '背包满了？Readycheck 告诉你哪些值得保留',
+          '方案、权重和命中上限均可调整，可通过导出分享',
+        ],
+        shots: ['lootWeights', 'lootOptimizer'],
+      },
+    ],
+    more: {
+      title: '还有更多',
+      items: [
+        {
+          title: '任务与玩法',
+          text: '自动接受和交付任务，标记最有价值的奖励，自动出售灰色物品、修理装备、快速拾取。姓名板旁的任务标记显示你的进度。',
+          shot: 'questMarkers',
+        },
+        {
+          title: '动作条与动作按钮',
+          text: '新法术和更高等级会自动放到动作条上。超出范围或法力不足时按钮会变色，并以数字显示冷却时间。',
+          shot: 'actionButtons',
+        },
+        {
+          title: '鼠标提示',
+          text: '出售价格、所有角色的数量、所需采集技能、分解所得，猎人还能看到哪只野兽教哪个技能。',
+          shot: 'tooltip',
+        },
+        {
+          title: '小地图',
+          text: '圆形或方形，带有与面板风格一致的边框。隐藏周围的游戏元素，并把所有小地图按钮收进一个菜单。',
+          shot: 'minimap',
+        },
+        {
+          title: '设置与向导',
+          text: '游戏风格的设置窗口，带搜索和标签页。新设置带有青绿色菱形标记，每次更新后向导会展示新内容。',
+          shot: 'options',
+        },
+        {
+          title: '移动模式',
+          text: 'Readycheck 在屏幕上显示的所有内容都能在一个模式中移动，并可对齐网格。',
+          shot: 'moveMode',
+        },
+      ],
+    },
+  },
+
+  changelog: {
+    title: '新功能',
+    lead: 'Readycheck 一直在成长。以下是最近新增的内容。',
+    upcoming: '开发中',
+    latest: '最新',
+    showOlder: '显示更早的版本',
+    showLess: '收起',
+    allNotes: '在 GitHub 上查看全部更新说明',
+  },
+
+  download: {
+    title: '下载',
+    lead: 'Readycheck 免费。通过 CurseForge 获取可自动保持最新，也可以直接从 GitHub 下载。',
+    current: '当前版本',
+    curseforge: {
+      title: 'CurseForge',
+      text: '推荐。使用 CurseForge 应用，一键安装和更新 Readycheck。',
+      cta: '前往 CurseForge',
+      badge: '推荐',
+    },
+    github: {
+      title: 'GitHub Releases',
+      text: '每个版本的 ZIP 文件及更新说明。适合手动安装。',
+      cta: '下载 ZIP',
+      ctaAll: '所有版本',
+      size: '{size} MB',
+    },
+    install: {
+      title: '手动安装',
+      steps: [
+        '下载 ZIP 文件并解压。',
+        '将“ForeverQoLPanel”文件夹复制到 WoW: Forever 客户端的 AddOns 文件夹（…\\Interface\\AddOns）。',
+        '启动游戏。首次登录时设置向导会自动打开。',
+      ],
+    },
+    commands: {
+      title: '游戏内命令',
+      items: [
+        { cmd: '/fqp', text: '打开设置' },
+        { cmd: '/fqp setup', text: '设置向导' },
+        { cmd: '/fqp help', text: '所有命令' },
+      ],
+    },
+  },
+
+  faq: {
+    title: '常见问题',
+    items: [
+      {
+        q: 'Readycheck 要花钱吗？',
+        a: '不要钱。Readycheck 免费且开源（MIT 许可证），源代码公开在 GitHub 上。',
+      },
+      {
+        q: '这个插件适用于哪个版本的 WoW？',
+        a: '适用于 WoW: Forever。游戏的其他版本既不测试也不支持。',
+      },
+      {
+        q: '这个插件以前叫别的名字吗？',
+        a: '是的，之前叫“Forever QoL Panel”。文件夹和设置保持不变，更新后你的所有设置都会保留。',
+      },
+      {
+        q: '我必须使用所有功能吗？',
+        a: '不必。每项功能都可以单独关闭。首次登录时的设置向导会帮你只开启想要的功能。',
+      },
+      {
+        q: '我的朋友需要安装插件才能“组队任务”吗？',
+        a: '需要。进度、队伍经验和弹药提醒只在使用 Readycheck 并开启“组队任务”的成员之间共享，对其他人没有影响。',
+      },
+      {
+        q: 'Readycheck 能和其他插件一起用吗？',
+        a: '通常可以。敌人雷达以 Spy 能识别的方式共享发现，WIM 元素可与 WIM 3 配合使用。如果出现问题，请在 GitHub 或 Discord 上告诉我们。',
+      },
+      {
+        q: '插件支持哪些语言？',
+        a: '英语、德语、法语、西班牙语、俄语和中文。默认跟随游戏客户端，也可以在设置中更改。',
+      },
+      {
+        q: '我发现了错误或有个想法，该去哪里反馈？',
+        a: '最好在 GitHub 上提交 issue，或直接在 Discord 里说。我们也会看 CurseForge 上的评论。',
+      },
+    ],
+  },
+
+  discord: {
+    title: '加入我们的 Discord',
+    text: '提问、分享想法、抢先测试新版本，还能找到一起做任务的伙伴。',
+    cta: '加入 Discord',
+    soon: 'Discord 服务器即将开放',
+  },
+
+  footer: {
+    tagline: 'WoW: Forever 的便利插件。',
+    disclaimer:
+      'World of Warcraft、Warcraft 和 Blizzard Entertainment 是 Blizzard Entertainment, Inc. 的商标或注册商标。Readycheck 是玩家自制项目，与 Blizzard Entertainment 无关，也未获其认可。',
+    credits: '致谢',
+    creditsText:
+      '野兽技能：Petopia（Warcraft Hunters Union）· 属性权重：turlockmike 的 Pawn Forever（MIT）· 音效：freesound.org（CC0）· 字体：Christian Thalmann 的 Ysabeau Office（OFL）',
+    imprint: '版权信息',
+    privacy: '隐私',
+    top: '回到顶部',
+    links: '链接',
+  },
+
+  shots: {
+    placeholder: '占位图，截图即将提供',
+    zoom: '放大图片',
+    close: '关闭',
+    alt: {
+      panelOptions: '设置窗口“面板”页：面板的位置、样式、边框颜色、分隔线、高度和字号',
+      panelElements: '设置窗口“元素”页：金币和背包相关元素，每项都有复选框',
+      xpMinimap: '经验条设置，经验条作为圆环放在小地图周围，窗口旁可见游戏中的效果',
+      xpRings: '圆形小地图周围的经验环和声望环',
+      together: '“组队任务”窗口：两名玩家的队伍经验以及他们在每个任务中的进度',
+      togetherTurnIn: '任务给予者处的提示：谁已交付任务、谁还没有，窗口中的任务被标记',
+      radar: '敌人雷达：“正以你为目标！”和“潜行中的敌人”警告，下方是附近敌人及其等级的列表',
+      warningsBuffs: '提醒设置“增益”标签：缺少的职业增益和即将结束的增益',
+      warningsConsumables: '提醒设置“消耗品”标签：食物、合剂、武器增益和弹药',
+      lootWeights: '拾取优化设置：所选职业每项属性的权重',
+      lootOptimizer: '拾取优化设置：鼠标提示中的对比、更好拾取的窗口、背包满时的帮助',
+      questMarkers: '任务标记设置：在你仍需击杀的生物姓名板旁显示带进度的图标',
+      actionButtons: '动作按钮设置：超出范围、法力不足和不可用的颜色，以及冷却数字',
+      tooltip: '鼠标提示设置：出售价格、每个角色的数量、采集技能和分解',
+      minimap: '小地图设置：形状、周围的游戏元素以及收纳的插件按钮',
+      options: 'Readycheck 设置窗口“常规”页，左侧是所有分区的列表',
+      moveMode: '暴风城中的移动模式：网格和可拖动的框体',
+    },
+  },
+}

@@ -1,0 +1,311 @@
+// Textos en español. Misma forma que en.ts (TypeScript lo comprueba al compilar).
+import type { Dict } from './en'
+
+export const es: Dict = {
+  meta: {
+    title: 'Readycheck – Quality of Life para WoW: Forever',
+    description:
+      'Readycheck es el addon todo en uno para WoW: Forever: un panel de información con barra de PE, misiones en grupo, radar de enemigos, avisos, un optimizador de botín y más, con el estilo del juego. Gratis, en 6 idiomas.',
+  },
+
+  nav: {
+    skip: 'Saltar al contenido',
+    label: 'Navegación principal',
+    home: 'Readycheck, volver arriba',
+    features: 'Funciones',
+    changelog: 'Novedades',
+    download: 'Descargar',
+    faq: 'Preguntas',
+    discord: 'Discord',
+    menuOpen: 'Abrir menú',
+    menuClose: 'Cerrar menú',
+    language: 'Idioma',
+  },
+
+  hero: {
+    eyebrow: 'Addon para WoW: Forever',
+    titleA: 'Todo de un vistazo.',
+    titleB: 'Listo para cada pull.',
+    lead:
+      'Un panel discreto con todo lo que quieres ver, una barra de PE que conoce tus misiones terminadas y decenas de ayudas para las misiones, el botín y el juego en grupo. Hecho para parecer parte del juego.',
+    ctaDownload: 'Descargar en CurseForge',
+    ctaGithub: 'GitHub Releases',
+    ctaDiscord: 'Únete al Discord',
+    version: 'Versión {version}',
+    released: 'publicada el {date}',
+    free: 'Gratis y de código abierto',
+    languages: '6 idiomas',
+    formerly: 'antes «{name}»',
+    strip: 'Captura real del juego',
+    stripAlt:
+      'El panel de información de Readycheck en el juego: estado JcJ, piedra de hogar, honor, durabilidad, zona, coordenadas, oro, espacio en bolsas, fragmentos de alma, reloj, correo y menú de addons, con la barra de PE debajo',
+  },
+
+  intro: {
+    title: 'Un addon en lugar de un puñado',
+    text:
+      'Readycheck reúne las funciones de comodidad que de otro modo buscarías en muchos addons. Está hecho solo para WoW: Forever y diseñado para encajar en la interfaz del juego como si siempre hubiera estado ahí. En tu primer inicio de sesión, un breve asistente de configuración te guía por lo esencial.',
+    facts: [
+      'Cada función se desactiva por separado',
+      'En inglés, alemán, francés, español, ruso y chino',
+      'Gratis y de código abierto con licencia MIT',
+    ],
+  },
+
+  features: {
+    title: 'Funciones',
+    lead: 'Del panel de información al radar de enemigos. Todas las capturas son del juego.',
+    shotsNote: 'Las capturas muestran el cliente alemán; en el tuyo, el addon habla tu idioma.',
+    newBadge: 'Nuevo',
+    items: [
+      {
+        id: 'panel',
+        kicker: 'Panel de información',
+        title: 'Todo lo importante en una barra',
+        text:
+          'Una barra fina en la parte superior o inferior de la pantalla, con el estilo del juego. Elige su estilo, el color del borde y los separadores, los elementos y su orden. Con un clic derecho llegas a todo.',
+        bullets: [
+          'Oro y oro de la sesión, con todos tus personajes en la descripción emergente',
+          'Espacio en bolsas y de materiales, munición, fragmentos de alma, durabilidad',
+          'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
+          'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
+          'Un menú de addons que reúne todos los botones del minimapa',
+        ],
+        shots: ['panelOptions', 'panelElements'],
+      },
+      {
+        id: 'xp',
+        kicker: 'PE, reputación y mascotas',
+        title: 'Una barra de PE que conoce tus misiones',
+        text:
+          'La barra de PE muestra los PE de descanso y, por adelantado, lo que te darán tus misiones terminadas. Seis estilos, marcas de división y una descripción detallada. Incluye una barra de reputación y, para cazadores, una barra de mascota.',
+        bullets: [
+          'Vista previa de misiones: las terminadas que aún no has entregado, en la misma barra',
+          'Barra de reputación para la facción que sigues',
+          'PE y reputación como anillos alrededor del minimapa, redondo o cuadrado',
+          'PE de la mascota para cazadores: en el panel, libre o bajo su retrato',
+        ],
+        shots: ['xpMinimap', 'xpRings'],
+      },
+      {
+        id: 'together',
+        kicker: 'Misiones en grupo',
+        title: 'Las misiones de todo el grupo en una ventana',
+        isNew: true,
+        text:
+          '¿Juegas con amigos que también usan Readycheck? Entonces ves el progreso de todos en una sola ventana y sabes al instante a quién le falta qué misión.',
+        bullets: [
+          'El progreso de cada uno por misión, títulos con el color de su dificultad',
+          'Las misiones que faltan arriba, ordenadas por zona, compartidas con un clic y aceptadas automáticamente',
+          'Un sonido cuando todos han terminado, y una nota junto al que da la misión cuando alguien ya la entregó',
+          'PE del grupo: nivel, barra de PE, espacio libre y munición de todos',
+          'En su propia ventana o en lugar de los objetivos de misión del juego',
+        ],
+        shots: ['togetherTurnIn', 'together'],
+      },
+      {
+        id: 'radar',
+        kicker: 'Radar de enemigos',
+        title: 'Ve a los enemigos antes de que te vean',
+        isNew: true,
+        text:
+          'Los jugadores enemigos cercanos aparecen en una lista compacta con su nivel y el color de su clase; un clic los selecciona. Avisos propios, cada uno con su sonido y su tecla, informan de enemigos en sigilo y de enemigos que te seleccionan.',
+        bullets: [
+          'Los enemigos más cercanos arriba; los ya avisados se atenúan pero se pueden seleccionar',
+          'Más discreto en campos de batalla, en silencio en ciudades y posadas',
+          'Avistamientos compartidos con el grupo y la hermandad, compatible con Spy',
+        ],
+        shots: ['radar'],
+      },
+      {
+        id: 'warnings',
+        kicker: 'Avisos',
+        title: 'Nunca más a combatir sin tus beneficios',
+        text:
+          'Beneficios de clase que faltan, beneficios a punto de acabar, comida, frascos, beneficios de arma, saco de dormir y munición. Cada tipo tiene su propio sonido, calla en las ciudades si quieres y aparece donde y como tú digas.',
+        bullets: [
+          'Con la 1.8.9: avisos como elemento del panel, con una lista que se abre debajo',
+          '¿Un cazador del grupo con poca munición? Todos reciben una nota',
+          'Un recordatorio antes de que acabe el beneficio del saco de dormir',
+        ],
+        shots: ['warningsBuffs', 'warningsConsumables'],
+      },
+      {
+        id: 'loot',
+        kicker: 'Optimizador de botín',
+        title: 'Saber qué es mejor antes de ponértelo',
+        text:
+          'Valora el equipo para tu clase y tu rama de talentos con los pesos de Pawn Forever, muestra la comparación en la descripción y señala las mejoras. Solo cuenta lo que tu clase puede llevar.',
+        bullets: [
+          '¿Has despojado algo mejor? Una ventana te ofrece equipártelo y explica por qué',
+          '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
+          'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
+        ],
+        shots: ['lootWeights', 'lootOptimizer'],
+      },
+    ],
+    more: {
+      title: 'Y mucho más',
+      items: [
+        {
+          title: 'Misiones y juego',
+          text: 'Aceptar y entregar misiones automáticamente, la recompensa más valiosa marcada, objetos grises vendidos, equipo reparado, despojo rápido. Marcadores de misión en las placas de nombre muestran tu progreso.',
+          shot: 'questMarkers',
+        },
+        {
+          title: 'Barras y botones de acción',
+          text: 'Los hechizos nuevos y los rangos superiores llegan solos a tus barras. Los botones se tiñen fuera de alcance o sin maná y muestran su reutilización en cifras.',
+          shot: 'actionButtons',
+        },
+        {
+          title: 'Descripciones emergentes',
+          text: 'Precio de venta, cantidad en todos tus personajes, la habilidad de recolección necesaria, lo que da desencantar, y para cazadores qué bestia enseña qué habilidad.',
+          shot: 'tooltip',
+        },
+        {
+          title: 'Minimapa',
+          text: 'Redondo o cuadrado, con un borde al estilo del panel. Oculta los elementos del juego que lo rodean y reúne todos los botones en un menú.',
+          shot: 'minimap',
+        },
+        {
+          title: 'Opciones y asistente',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae.',
+          shot: 'options',
+        },
+        {
+          title: 'Modo mover',
+          text: 'Todo lo que Readycheck pone en pantalla se mueve en un solo modo, con una cuadrícula para ajustar.',
+          shot: 'moveMode',
+        },
+      ],
+    },
+  },
+
+  changelog: {
+    title: 'Novedades',
+    lead: 'Readycheck no deja de crecer. Esto es lo último que ha llegado.',
+    upcoming: 'En desarrollo',
+    latest: 'Actual',
+    showOlder: 'Ver versiones anteriores',
+    showLess: 'Ver menos',
+    allNotes: 'Todas las notas de versión en GitHub',
+  },
+
+  download: {
+    title: 'Descargar',
+    lead: 'Readycheck es gratis. Consíguelo en CurseForge, y se actualiza solo, o directamente en GitHub.',
+    current: 'Versión actual',
+    curseforge: {
+      title: 'CurseForge',
+      text: 'Recomendado. Con la aplicación de CurseForge, Readycheck se instala y se actualiza con un clic.',
+      cta: 'Ir a CurseForge',
+      badge: 'Recomendado',
+    },
+    github: {
+      title: 'GitHub Releases',
+      text: 'El archivo ZIP de cada versión, con sus notas. Ideal para instalarlo a mano.',
+      cta: 'Descargar ZIP',
+      ctaAll: 'Todas las versiones',
+      size: '{size} MB',
+    },
+    install: {
+      title: 'Instalar a mano',
+      steps: [
+        'Descarga el archivo ZIP y descomprímelo.',
+        'Copia la carpeta «ForeverQoLPanel» en la carpeta AddOns de tu cliente de WoW: Forever (…\\Interface\\AddOns).',
+        'Inicia el juego. El asistente de configuración se abre solo en tu primer inicio de sesión.',
+      ],
+    },
+    commands: {
+      title: 'Comandos en el juego',
+      items: [
+        { cmd: '/fqp', text: 'abrir las opciones' },
+        { cmd: '/fqp setup', text: 'asistente de configuración' },
+        { cmd: '/fqp help', text: 'todos los comandos' },
+      ],
+    },
+  },
+
+  faq: {
+    title: 'Preguntas frecuentes',
+    items: [
+      {
+        q: '¿Cuánto cuesta Readycheck?',
+        a: 'Nada. Readycheck es gratis y de código abierto (licencia MIT). El código fuente es público en GitHub.',
+      },
+      {
+        q: '¿Para qué versión de WoW es el addon?',
+        a: 'Para WoW: Forever. Las demás versiones del juego no se prueban ni tienen soporte.',
+      },
+      {
+        q: '¿El addon tenía otro nombre?',
+        a: 'Sí, hasta ahora se llamaba «Forever QoL Panel». La carpeta y los ajustes no cambian, así que una actualización conserva todo lo que hayas configurado.',
+      },
+      {
+        q: '¿Tengo que usar todas las funciones?',
+        a: 'No. Cada función se desactiva por separado. El asistente de configuración del primer inicio te ayuda a activar solo lo que quieras.',
+      },
+      {
+        q: '¿Mis amigos necesitan el addon para «Misiones en grupo»?',
+        a: 'Sí. El progreso, los PE del grupo y los avisos de munición solo se comparten entre miembros que usan Readycheck con «Misiones en grupo» activado. A los demás no les afecta.',
+      },
+      {
+        q: '¿Readycheck funciona con otros addons?',
+        a: 'Por lo general, sí. El radar de enemigos comparte avistamientos de forma que Spy los entiende, y el elemento de WIM funciona con WIM 3. Si algo falla, cuéntanoslo en GitHub o en Discord.',
+      },
+      {
+        q: '¿Qué idiomas habla el addon?',
+        a: 'Inglés, alemán, francés, español, ruso y chino. Sigue a tu cliente del juego, y puedes cambiar el idioma en las opciones.',
+      },
+      {
+        q: 'He encontrado un error o tengo una idea. ¿Dónde lo digo?',
+        a: 'Mejor como issue en GitHub, o directamente en Discord. También leemos los comentarios de CurseForge.',
+      },
+    ],
+  },
+
+  discord: {
+    title: 'Únete a nosotros en Discord',
+    text: 'Haz preguntas, comparte ideas, prueba las versiones nuevas antes que nadie y encuentra compañeros de misión.',
+    cta: 'Únete al Discord',
+    soon: 'Servidor de Discord muy pronto',
+  },
+
+  footer: {
+    tagline: 'Quality of life para WoW: Forever.',
+    disclaimer:
+      'World of Warcraft, Warcraft y Blizzard Entertainment son marcas comerciales o marcas registradas de Blizzard Entertainment, Inc. Readycheck es un proyecto de fans y no está afiliado a Blizzard Entertainment ni respaldado por ella.',
+    credits: 'Créditos',
+    creditsText:
+      'Habilidades de bestias: Petopia (Warcraft Hunters Union) · Pesos de atributos: Pawn Forever de turlockmike (MIT) · Sonidos: freesound.org (CC0) · Fuente: Ysabeau Office de Christian Thalmann (OFL)',
+    imprint: 'Aviso legal',
+    privacy: 'Privacidad',
+    top: 'Volver arriba',
+    links: 'Enlaces',
+  },
+
+  shots: {
+    placeholder: 'Espacio reservado, captura en camino',
+    zoom: 'Ampliar imagen',
+    close: 'Cerrar',
+    alt: {
+      panelOptions: 'Ventana de opciones, página «Panel»: posición, estilo, color del borde, separadores, altura y tamaño de letra',
+      panelElements: 'Ventana de opciones, página «Elementos»: los elementos de oro y bolsas, cada uno con una casilla',
+      xpMinimap: 'Opciones de la barra de PE, colocada como anillo alrededor del minimapa, visible en el juego junto a la ventana',
+      xpRings: 'Anillo de PE y anillo de reputación alrededor del minimapa redondo',
+      together: 'Ventana «Misiones en grupo»: PE del grupo de dos jugadores y su progreso en cada misión',
+      togetherTurnIn: 'Nota junto al que da la misión: quién ya la entregó y quién no, con la misión marcada en la ventana',
+      radar: 'Radar de enemigos: los avisos «¡te selecciona!» y «Enemigo en sigilo» sobre la lista de enemigos cercanos con su nivel',
+      warningsBuffs: 'Opciones de avisos, pestaña «Beneficios»: beneficios de clase que faltan y beneficios a punto de acabar',
+      warningsConsumables: 'Opciones de avisos, pestaña «Consumibles»: comida, frascos, beneficios de arma y munición',
+      lootWeights: 'Opciones del optimizador de botín: el peso de cada atributo para la clase elegida',
+      lootOptimizer: 'Opciones del optimizador de botín: comparación en la descripción, ventana para mejor botín, ayuda con las bolsas llenas',
+      questMarkers: 'Opciones de los marcadores de misión: un icono con tu progreso junto a las placas de nombre de las criaturas que aún necesitas',
+      actionButtons: 'Opciones de los botones de acción: colores para fuera de alcance, sin maná y no utilizable, y cifras de reutilización',
+      tooltip: 'Opciones de la descripción emergente: precio de venta, cantidad por personaje, habilidad de recolección y desencantar',
+      minimap: 'Opciones del minimapa: forma, elementos del juego alrededor y botones de addons reunidos',
+      options: 'Ventana de opciones de Readycheck, página «General», con la lista de todas las secciones a la izquierda',
+      moveMode: 'Modo mover en Ventormenta: una cuadrícula y los marcos que se pueden arrastrar',
+    },
+  },
+}

@@ -15,45 +15,49 @@ npm run build      # fertige Seite nach dist/
 npm run preview    # gebaute Seite ansehen: http://localhost:4173
 ```
 
-`?lang=en` bzw. `?lang=de` an der Adresse erzwingt eine Sprache; sonst gilt die letzte Wahl oder die Browsersprache.
+Sprachen: Englisch, Deutsch, Französisch, Spanisch, Russisch, Chinesisch (wie das Addon). `?lang=de` (bzw. `en`, `fr`,
+`es`, `ru`, `zh`) an der Adresse erzwingt eine Sprache; sonst gilt die letzte Wahl im Menü, dann die Browsersprache,
+und ohne Treffer Englisch.
 
 ## Aufbau
 
 | Pfad | Inhalt |
 |---|---|
 | `src/config.ts` | **Zentrale Einstellungen:** Links (CurseForge, GitHub, Discord), Impressum, Headline-Schrift, „In Arbeit“-Version zeigen |
-| `src/i18n/de.ts`, `src/i18n/en.ts` | Alle Texte der Seite (Hero, Funktionen, Download, FAQ, Footer, Bildbeschreibungen) |
-| `src/content/changelog.ts` | Neuerungen je Version (DE + EN) |
-| `src/content/screenshots.ts` | Screenshot-Plätze, ihr Seitenverhältnis und was darauf zu sehen sein soll |
-| `src/assets/screenshots/` | Hier kommen die echten Screenshots hin |
+| `src/i18n/en.ts` | Alle Texte auf Englisch; legt zugleich die Form für alle anderen Sprachen fest |
+| `src/i18n/de.ts`, `fr.ts`, `es.ts`, `ru.ts`, `zh.ts` | Dieselben Texte in den anderen Sprachen |
+| `src/content/changelog.ts` | Neuerungen je Version, in allen sechs Sprachen |
+| `src/content/screenshots.ts` | Screenshot-Plätze und ihr Seitenverhältnis |
+| `src/assets/screenshots/` | Die Screenshots (WebP), erzeugt von `scripts/prepare-screenshots.py` |
+| `src/assets/ingame/` | Echte Info-Leiste und unscharfe Sturmwind-Szene für das Startbild |
 | `src/assets/brand/` | Logo und Häkchen (SVG) |
-| `src/assets/fonts/` | Headline-Schrift als WOFF2 |
+| `src/assets/fonts/` | Headline-Schrift als WOFF2 (Latein und Kyrillisch; Chinesisch nutzt die Systemschrift) |
 | `src/components/` | Seitenbausteine (Header, Hero, Abschnitte, Screenshot/Lightbox) |
 | `src/styles/main.css` | Gestaltung und Animationen |
 | `scripts/fetch-release.mjs` | holt beim Build die neueste Addon-Version von GitHub |
+| `scripts/prepare-screenshots.py` | macht aus Bens Spiel-Screenshots die Bilder der Seite (siehe SCREENSHOTS.md) |
 | `public/` | wird unverändert ausgeliefert: `CNAME`, Favicon, Social-Media-Bild |
 | `.github/workflows/deploy.yml` | Build und Veröffentlichung auf GitHub Pages |
 
 ## Inhalte pflegen
 
-- **Texte ändern:** in `src/i18n/de.ts` und `src/i18n/en.ts`. Beide Dateien haben dieselbe Form; fehlt in `en.ts`
-  etwas, bricht `npm run build` mit einer Meldung ab.
+- **Texte ändern:** in `src/i18n/<sprache>.ts`. Alle Sprachdateien haben die Form von `en.ts`; fehlt in einer
+  Datei etwas, bricht `npm run build` mit einer Meldung ab. Fachbegriffe stammen aus `Locale.lua` des Addons.
 - **Neue Version:** Die Versionsnummer, das Datum und der ZIP-Link kommen beim Build automatisch aus dem neuesten
   GitHub-Release von `Faey2222/Forever-QoL-Panel`. Für die Neuerungen oben in `src/content/changelog.ts` einen
-  Eintrag mit 2–5 Punkten ergänzen (Deutsch und Englisch). Eine Version, die noch nicht erschienen ist, bekommt
+  Eintrag mit 2–5 Punkten ergänzen (Englisch ist Pflicht; fehlt eine andere Sprache, zeigt die Seite dort Englisch). Eine Version, die noch nicht erschienen ist, bekommt
   `upcoming: true` und erscheint als „In Arbeit“ (ausschaltbar mit `showUpcoming` in `src/config.ts`).
 - **FAQ:** in den Sprachdateien unter `faq.items`.
 - **Funktionen:** in den Sprachdateien unter `features.items` (große Abschnitte mit Bildern) und
   `features.more.items` (Kacheln). `isNew: true` setzt das türkise „Neu“-Abzeichen.
-- **Weitere Sprache (z. B. FR):** `src/i18n/fr.ts` nach dem Muster von `en.ts` anlegen, in `src/i18n/index.tsx` bei
-  `dicts` eintragen, in `src/config.ts` unter `languages` ergänzen und im Header (`langNames`) den Namen eintragen.
-  Die Neuerungen in `changelog.ts` brauchen dann ebenfalls einen Text in der Sprache.
+- **Weitere Sprache:** `src/i18n/<code>.ts` nach dem Muster von `en.ts` anlegen, in `src/i18n/index.tsx` bei
+  `dicts` eintragen und in `src/config.ts` unter `languages`, `langNames` und `langLocale` ergänzen.
 
 ## Screenshots tauschen
 
 Bild als `src/assets/screenshots/<id>.webp` (oder `.png`/`.jpg`) speichern – fertig. Die Seite nimmt es beim
-nächsten Build statt des Platzhalters. Welche IDs es gibt und was jeweils zu sehen sein soll, steht in
-[SCREENSHOTS.md](SCREENSHOTS.md). Passt der Inhalt nicht zur Beschreibung, den Alt-Text in den Sprachdateien unter
+nächsten Build; fehlt ein Bild, zeigt sie einen markierten Platzhalter. Welche IDs es gibt, woher die Bilder
+stammen und wie man sie neu erzeugt, steht in [SCREENSHOTS.md](SCREENSHOTS.md). Passt der Inhalt nicht zur Beschreibung, den Alt-Text in den Sprachdateien unter
 `shots.alt` anpassen.
 
 ## Links, Discord, Impressum
@@ -135,11 +139,11 @@ Noch nichts davon ist passiert – alles erst nach deiner Abnahme.
 Skip-Link, semantische Abschnitte mit Überschriften, sichtbarer Fokus, Tastaturbedienung (Menü mit Escape,
 FAQ als `<details>`, Lightbox als `<dialog>`), Alt-Texte für alle Bilder, Kontraste nach WCAG 2.1 AA.
 Alle Animationen (Scroll-Einblendungen, Glut-Partikel, Hero-Effekte) entfallen bei
-„Bewegung reduzieren“ (`prefers-reduced-motion`). Die nachgebaute Info-Leiste im Hero ist reine Deko und für
-Screenreader als ein Bild mit Beschreibung ausgezeichnet.
+„Bewegung reduzieren“ (`prefers-reduced-motion`). Die echte Info-Leiste im Startbild schwenkt langsam, wenn das
+Fenster schmaler ist als sie; mit „Bewegung reduzieren“ steht sie still und wird verkleinert ganz gezeigt.
 
 ## Rechtliches
 
-Keine Blizzard-Logos oder -Grafiken. Die Vorschaubilder unter `src/assets/previews/` stammen aus dem Addon
-(`preview-together-*.tga`) und zeigen dessen Fenster im Spiel. „WoW: Forever“ wird nur beschreibend genannt; der
+Keine Blizzard-Logos und keine Rohgrafiken aus den Spieldateien. Die Bilder sind Bens eigene Screenshots aus dem
+Spiel und zeigen das Addon in Aktion (übliche Praxis für Addon-Seiten). „WoW: Forever“ wird nur beschreibend genannt; der
 Markenhinweis steht im Footer.

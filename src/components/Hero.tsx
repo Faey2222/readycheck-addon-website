@@ -3,6 +3,8 @@ import { site } from '../config'
 import { useI18n } from '../i18n'
 import release from '../generated/release.json'
 import checkmarkSvg from '../assets/brand/Checkmark.svg?raw'
+import panelStrip from '../assets/ingame/panel-strip.webp'
+import scene from '../assets/ingame/scene.webp'
 import { Icon } from './ui'
 
 function useReducedMotion() {
@@ -16,7 +18,11 @@ function useReducedMotion() {
   return reduced
 }
 
-/** Drifting embers in gold and blue behind the hero. Stops when off screen, absent with reduced motion. */
+/**
+ * Drifting embers in gold, a few in blue. They rise out of the game scene at the bottom and fade out
+ * towards the top and again near the bottom edge, so the hero has no hard border.
+ * Stops when off screen, absent with reduced motion.
+ */
 function Embers() {
   const ref = useRef<HTMLCanvasElement>(null)
   const reduced = useReducedMotion()
@@ -31,17 +37,17 @@ function Embers() {
     let raf = 0
     let running = true
     const dpr = Math.min(window.devicePixelRatio || 1, 2)
-    type P = { x: number; y: number; r: number; vy: number; vx: number; a: number; hue: 'g' | 'b'; ph: number }
+    type P = { x: number; y: number; r: number; vy: number; vx: number; a: number; blue: boolean; ph: number }
     let ps: P[] = []
 
     const spawn = (anywhere: boolean): P => ({
       x: Math.random() * w,
       y: anywhere ? Math.random() * h : h + 10,
-      r: 0.6 + Math.random() * 1.8,
+      r: 0.6 + Math.random() * 1.7,
       vy: 0.15 + Math.random() * 0.45,
       vx: (Math.random() - 0.5) * 0.15,
       a: 0.25 + Math.random() * 0.6,
-      hue: Math.random() < 0.72 ? 'g' : 'b',
+      blue: Math.random() < 0.15,
       ph: Math.random() * Math.PI * 2,
     })
 
@@ -62,9 +68,10 @@ function Embers() {
         p.x += p.vx + Math.sin(time / 1400 + p.ph) * 0.12
         if (p.y < -10) Object.assign(p, spawn(false))
         const flicker = 0.65 + 0.35 * Math.sin(time / 380 + p.ph)
-        const fade = Math.min(1, p.y / (h * 0.35))
-        ctx.globalAlpha = p.a * flicker * fade
-        ctx.fillStyle = p.hue === 'g' ? '#f7c04a' : '#4fb7ff'
+        const fadeTop = Math.min(1, p.y / (h * 0.35))
+        const fadeBottom = Math.min(1, (h - p.y) / (h * 0.2))
+        ctx.globalAlpha = Math.max(0, p.a * flicker * fadeTop * fadeBottom)
+        ctx.fillStyle = p.blue ? '#4fb7ff' : '#f7c04a'
         ctx.shadowColor = ctx.fillStyle
         ctx.shadowBlur = 8
         ctx.beginPath()
@@ -99,100 +106,6 @@ function Embers() {
   return <canvas ref={ref} className="hero__embers" aria-hidden="true" />
 }
 
-/** Counts a number up once, e.g. the gold in the panel mock. */
-function useCountUp(target: number, ms = 1800, delay = 600) {
-  const reduced = useReducedMotion()
-  const [v, setV] = useState(reduced ? target : 0)
-  useEffect(() => {
-    if (reduced) {
-      setV(target)
-      return
-    }
-    let raf = 0
-    const start = performance.now() + delay
-    const step = (now: number) => {
-      const k = Math.max(0, Math.min(1, (now - start) / ms))
-      setV(Math.round(target * (1 - Math.pow(1 - k, 3))))
-      if (k < 1) raf = requestAnimationFrame(step)
-    }
-    raf = requestAnimationFrame(step)
-    return () => cancelAnimationFrame(raf)
-  }, [target, ms, delay, reduced])
-  return v
-}
-
-function Coin({ kind }: { kind: 'g' | 's' | 'c' }) {
-  return <span className={`coin coin--${kind}`} aria-hidden="true" />
-}
-
-/** A rebuilt, simplified info panel – decoration in the hero, not a screenshot. */
-function PanelMock() {
-  const { t, lang } = useI18n()
-  const copper = useCountUp(12843512)
-  const g = Math.floor(copper / 10000)
-  const s = Math.floor((copper % 10000) / 100)
-  const c = copper % 100
-  const [now, setNow] = useState(() => new Date())
-  useEffect(() => {
-    const id = window.setInterval(() => setNow(new Date()), 15000)
-    return () => window.clearInterval(id)
-  }, [])
-  const time = now.toLocaleTimeString(lang === 'de' ? 'de-DE' : 'en-GB', { hour: '2-digit', minute: '2-digit' })
-
-  return (
-    <div className="panel-mock" role="img" aria-label={t.mock.label}>
-      <div className="panel-mock__bar">
-        <span className="pm-item">
-          <Coin kind="g" />
-          <b>{g.toLocaleString(lang)}</b>
-          <Coin kind="s" />
-          <b>{s}</b>
-          <Coin kind="c" />
-          <b>{c}</b>
-        </span>
-        <span className="pm-sep" />
-        <span className="pm-item">
-          <span className="pm-ico pm-ico--bag" />
-          {t.mock.bags} <b>14/80</b>
-        </span>
-        <span className="pm-sep" />
-        <span className="pm-item pm-hide-sm">
-          <span className="pm-ico pm-ico--shield" />
-          {t.mock.durability} <b className="pm-good">92 %</b>
-        </span>
-        <span className="pm-sep pm-hide-sm" />
-        <span className="pm-item pm-hide-md">
-          <span className="pm-ico pm-ico--pin" />
-          {t.mock.zone} <b>41.6, 65.3</b>
-        </span>
-        <span className="pm-sep pm-hide-md" />
-        <span className="pm-item pm-radar pm-hide-sm">
-          <span className="pm-radar__dot" />
-          <b className="pm-bad">{t.mock.radar}</b>
-        </span>
-        <span className="pm-sep pm-hide-sm" />
-        <span className="pm-item pm-ready">
-          <span className="pm-ready__check">✓</span>
-          <b>{t.mock.warnings}</b>
-        </span>
-        <span className="pm-sep" />
-        <span className="pm-item">
-          <b>{time}</b>
-        </span>
-      </div>
-      <div className="panel-mock__xp">
-        <span className="xp__fill" />
-        <span className="xp__quests" />
-        <span className="xp__rested" />
-        <span className="xp__ticks" />
-        <span className="xp__text">
-          {t.mock.level} · {t.mock.xp} 62 % · <span className="xp__q">{t.mock.quests}</span>
-        </span>
-      </div>
-    </div>
-  )
-}
-
 export function Hero() {
   const { t, fmt, date } = useI18n()
   const ref = useRef<HTMLElement>(null)
@@ -218,25 +131,31 @@ export function Hero() {
   }, [])
 
   return (
-    <section ref={ref} className="hero" aria-labelledby="hero-title" style={{ '--px': 0, '--py': 0 } as CSSProperties}>
+    <section
+      ref={ref}
+      id="top"
+      className="hero"
+      aria-labelledby="hero-title"
+      style={{ '--px': 0, '--py': 0, '--scene': `url(${scene})` } as CSSProperties}
+    >
       <div className="hero__bg" aria-hidden="true">
         <span className="hero__glow hero__glow--gold" />
         <span className="hero__glow hero__glow--blue" />
         <span className="hero__grid" />
+        <span className="hero__scene" />
       </div>
       <Embers />
 
       <div className="hero__inner container">
         <div className="hero__copy">
-          <p className="eyebrow hero__in" style={{ '--i': 0 } as CSSProperties}>
-            <span className="eyebrow__gem" aria-hidden="true" />
+          <p className="hero__eyebrow hero__in" style={{ '--i': 0 } as CSSProperties}>
             {t.hero.eyebrow}
           </p>
           <h1 id="hero-title" className="hero__title">
             <span className="hero__in" style={{ '--i': 1 } as CSSProperties}>
               {t.hero.titleA}
             </span>{' '}
-            <span className="hero__in text-gold" style={{ '--i': 2 } as CSSProperties}>
+            <span className="hero__in hero__title-gold" style={{ '--i': 2 } as CSSProperties}>
               {t.hero.titleB}
             </span>
           </h1>
@@ -261,15 +180,11 @@ export function Hero() {
           </div>
           <ul className="hero__meta hero__in" style={{ '--i': 5 } as CSSProperties}>
             <li>
-              <span className="badge badge--version">{fmt(t.hero.version, { version: release.version })}</span>
+              <strong>{fmt(t.hero.version, { version: release.version })}</strong>
               <span className="hero__meta-dim">{fmt(t.hero.released, { date: date(release.publishedAt) })}</span>
             </li>
-            <li>
-              <Icon name="check" /> {t.hero.free}
-            </li>
-            <li>
-              <Icon name="check" /> {t.hero.languages}
-            </li>
+            <li>{t.hero.free}</li>
+            <li>{t.hero.languages}</li>
             <li className="hero__meta-dim">{fmt(t.hero.formerly, { name: site.formerName })}</li>
           </ul>
         </div>
@@ -281,9 +196,16 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="container hero__panel hero__in" style={{ '--i': 6 } as CSSProperties}>
-        <PanelMock />
-      </div>
+      {/* The real info panel, as it sits at the top of the game screen. Pans slowly when wider than the window. */}
+      <figure className="hero__strip hero__in" style={{ '--i': 6 } as CSSProperties}>
+        <div className="strip__viewport">
+          <img src={panelStrip} alt={t.hero.stripAlt} width="1600" height="62" className="strip__img" />
+        </div>
+        <figcaption className="strip__caption">
+          <span className="strip__dot" aria-hidden="true" />
+          {t.hero.strip}
+        </figcaption>
+      </figure>
     </section>
   )
 }

@@ -1,13 +1,72 @@
-import { useEffect, useState } from 'react'
-import { site, type Lang } from '../config'
+import { useEffect, useRef, useState } from 'react'
+import { langNames, site } from '../config'
 import { useI18n } from '../i18n'
 import logo from '../assets/brand/Readycheck.svg'
 import { Icon } from './ui'
 
-const langNames: Record<Lang, string> = { de: 'Deutsch', en: 'English' }
+/** Language menu: a button with the current language, a list of all six in their own names. */
+function LangMenu() {
+  const { t, lang, setLang } = useI18n()
+  const [open, setOpen] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    const onDown = (e: PointerEvent) => {
+      if (!ref.current?.contains(e.target as Node)) setOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setOpen(false)
+        ref.current?.querySelector<HTMLButtonElement>('.lang__btn')?.focus()
+      }
+    }
+    document.addEventListener('pointerdown', onDown)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onDown)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
+
+  return (
+    <div className={`lang ${open ? 'is-open' : ''}`} ref={ref}>
+      <button
+        type="button"
+        className="lang__btn"
+        aria-expanded={open}
+        aria-controls="lang-list"
+        onClick={() => setOpen((o) => !o)}
+      >
+        <Icon name="globe" />
+        <span className="visually-hidden">{t.nav.language}: </span>
+        <span lang={lang}>{langNames[lang]}</span>
+        <Icon name="chevron" className="lang__chev" />
+      </button>
+      <ul id="lang-list" className="lang__list" hidden={!open}>
+        {site.languages.map((l) => (
+          <li key={l}>
+            <button
+              type="button"
+              lang={l}
+              aria-current={l === lang ? 'true' : undefined}
+              onClick={() => {
+                setLang(l)
+                setOpen(false)
+              }}
+            >
+              {langNames[l]}
+              {l === lang && <Icon name="check" />}
+            </button>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
 
 export function Header() {
-  const { t, lang, setLang } = useI18n()
+  const { t } = useI18n()
   const [open, setOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
 
@@ -28,7 +87,6 @@ export function Header() {
   const links = [
     { href: '#features', label: t.nav.features },
     { href: '#changelog', label: t.nav.changelog },
-    { href: '#download', label: t.nav.download },
     { href: '#faq', label: t.nav.faq },
     { href: '#discord', label: t.nav.discord },
   ]
@@ -37,7 +95,7 @@ export function Header() {
     <header className={`site-header ${scrolled ? 'is-scrolled' : ''} ${open ? 'is-open' : ''}`}>
       <div className="site-header__inner container">
         <a href="#top" className="site-header__brand" aria-label={t.nav.home}>
-          <img src={logo} alt="" width="160" height="32" />
+          <img src={logo} alt="" width="212" height="50" />
         </a>
 
         <button
@@ -61,22 +119,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-
-          <div className="lang-switch" role="group" aria-label={t.nav.language}>
-            {site.languages.map((l) => (
-              <button
-                key={l}
-                type="button"
-                lang={l}
-                aria-pressed={l === lang}
-                aria-label={langNames[l]}
-                onClick={() => setLang(l)}
-              >
-                {l.toUpperCase()}
-              </button>
-            ))}
-          </div>
-
+          <LangMenu />
           <a className="btn btn--gold btn--sm" href="#download" onClick={() => setOpen(false)}>
             <Icon name="download" />
             {t.nav.download}
