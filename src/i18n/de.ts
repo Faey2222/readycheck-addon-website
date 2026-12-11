@@ -102,6 +102,7 @@ export const de: Dict = {
           'Ein Ton, wenn alle fertig sind, und ein Hinweis beim Questgeber, wenn jemand schon abgegeben hat',
           'EP der Gruppe: Stufe, EP-Leiste, freie Taschenplätze und Munition aller',
           'Als eigenes Fenster oder an der Stelle der Questziele des Spiels',
+          'Kommt mit 1.9.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
         ],
         shots: ['togetherTurnIn', 'together'],
       },

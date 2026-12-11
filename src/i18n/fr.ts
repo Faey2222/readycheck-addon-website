@@ -101,6 +101,7 @@ export const fr: Dict = {
           'Un son quand tout le monde a fini, et une note chez le donneur de quête quand quelqu’un l’a déjà rendue',
           'XP du groupe : niveau, barre d’XP, places libres et munitions de chacun',
           'Dans sa propre fenêtre ou à la place des objectifs de quête du jeu',
+          'Avec la 1.9.0 : les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
         ],
         shots: ['togetherTurnIn', 'together'],
       },

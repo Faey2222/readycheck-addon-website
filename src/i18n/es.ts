@@ -101,6 +101,7 @@ export const es: Dict = {
           'Un sonido cuando todos han terminado, y una nota junto al que da la misión cuando alguien ya la entregó',
           'PE del grupo: nivel, barra de PE, espacio libre y munición de todos',
           'En su propia ventana o en lugar de los objetivos de misión del juego',
+          'Con la 1.9.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
         ],
         shots: ['togetherTurnIn', 'together'],
       },

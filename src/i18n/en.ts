@@ -102,6 +102,7 @@ export const en = {
           'A sound when everyone is done, and a note at the quest giver when someone has already turned in',
           'Group XP: everyone’s level, XP bar, free bag slots and ammunition',
           'As its own window or in place of the game’s quest objectives',
+          'Coming in 1.9.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
