@@ -2,9 +2,7 @@
 
 Website des WoW-Forever-Addons **Readycheck** (bisher „Forever QoL Panel“).
 React + TypeScript mit Vite, statisch gebaut und für GitHub Pages unter `readycheck.org` vorbereitet.
-
-> **Vor dem Veröffentlichen lesen:** [Schriftlizenz](#schriftlizenz-geprüft-am-11122026--ersatzschrift-empfohlen),
-> [Discord-Link](#links-discord-impressum) und [Impressum/Datenschutz](#links-discord-impressum).
+> **Vor dem Veröffentlichen lesen:** [Discord-Link und Impressum/Datenschutz](#links-discord-impressum).
 
 ## Lokal ansehen
 
