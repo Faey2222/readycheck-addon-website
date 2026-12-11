@@ -99,12 +99,10 @@ Die Headline-Schrift ist **„NCAA UTSA Roadrunners“** – dieselbe wie im Log
 
 - **Website:** Ersatzschrift verwenden und die Datei nicht ausliefern. Dazu in `src/config.ts`
   `headlineFont: 'fallback'` setzen, `src/styles/fonts.css` leeren und `src/assets/fonts/roadrunners.woff2` löschen.
-  Optisch besser als die Systemschrift ist eine freie Schrift unter SIL Open Font License, z. B. *Caprasimo* oder
-  *Fraunces* (Black). Sie darf ausdrücklich als Webfont eingebettet werden. Das Herunterladen braucht dein OK.
-- **Logo:** Im SVG steckt die Schrift als Pfade, es wird also keine Schriftdatei verteilt. Die
-  „Personal use“-Lizenz deckt ein öffentliches Logo trotzdem nicht ab. Das Risiko ist geringer als bei der Webfont,
-  aber nicht null. Sicher ist es, den Schriftzug neu zeichnen zu lassen oder ihn mit einer frei lizenzierten Schrift
-  nachzubauen.
+  Passend zum neuen Logo ist *Ysabeau Office* (Black) vorgesehen. Sie steht unter der SIL Open Font License und
+  darf ausdrücklich als Webfont eingebettet werden.
+- **Logo:** Erledigt am 11.12.2026. Ben hat den Schriftzug mit *Ysabeau Office* Black (SIL Open Font License,
+  Christian Thalmann) neu gesetzt. Das alte Logo mit der Roadrunners-Schrift wird nicht mehr verwendet.
 
 Das ist eine Recherche, keine Rechtsberatung.
 
