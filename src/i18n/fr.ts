@@ -114,7 +114,8 @@ export const fr: Dict = {
         bullets: [
           'Les quêtes qui manquent à quelqu’un viennent en premier ; au choix « Différences seulement » ou « Toutes les quêtes »',
           'Un clic sur une ligne partage la quête avec tous ceux à qui elle manque',
-          'Sur la carte du monde, les quêtes du groupe reçoivent un anneau doré pulsant (désactivable)',
+          'Sur la carte du monde, les quêtes du groupe reçoivent un anneau doré pulsant ; quand les détails d’une quête sont ouverts, seule celle-ci brille',
+          'Sur la minicarte, une zone dorée les signale, à côté de la zone de quête bleue du jeu ; un point doré au bord indique la direction des quêtes plus lointaines (les deux sont désactivables)',
           'À ouvrir depuis la barre de titre de la fenêtre du groupe, le menu de l’élément du panneau ou avec /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],
