@@ -3,7 +3,7 @@
 Website des WoW-Forever-Addons **Readycheck** (bisher „Forever QoL Panel“).
 React + TypeScript mit Vite, statisch gebaut und für GitHub Pages unter `readycheck.org` vorbereitet.
 
-> **Vor dem Veröffentlichen lesen:** [Schriftlizenz](#schriftlizenz-vor-dem-veröffentlichen-klären),
+> **Vor dem Veröffentlichen lesen:** [Schriftlizenz](#schriftlizenz-geprüft-am-11122026--ersatzschrift-empfohlen),
 > [Discord-Link](#links-discord-impressum) und [Impressum/Datenschutz](#links-discord-impressum).
 
 ## Lokal ansehen
@@ -69,30 +69,44 @@ In `src/config.ts`:
   Cookies, nutzt kein Tracking und lädt keine Schriften oder Skripte von fremden Servern; GitHub Pages protokolliert
   aber IP-Adressen. Link (eigene Seite oder externe URL) eintragen, dann erscheint er im Footer.
 
-## Schriftlizenz: vor dem Veröffentlichen klären
+## Schriftlizenz: geprüft am 11.12.2026 – Ersatzschrift empfohlen
 
 Die Headline-Schrift ist **„NCAA UTSA Roadrunners“** – dieselbe wie im Logo, von Fonts2u.
 
-- Die Schriftdatei selbst enthält den Hinweis: *„This font is made with the home edition of FontCreator. You may not
-  use this font for commercial purposes.“*
-- Das readme von Fonts2u warnt, dass ein freier Download nicht automatisch Web-, App- oder Logo-Nutzung erlaubt.
-- Es ist eine Nachbildung der Teamschrift der UTSA Roadrunners (NCAA); Rechte an Schrift und Namen liegen
-  vermutlich nicht beim Uploader.
+**Befund:**
 
-Eine Webseite, die die Schrift als WOFF2 ausliefert, **verbreitet die Schriftdatei**. Das ist ohne klare Lizenz
-riskant – auch für das Logo selbst. Optionen:
+| Quelle | Angabe |
+|---|---|
+| OTF, `name`-Tabelle | kein Copyright, kein Urheber, kein Hersteller. Lizenzfeld: *„This font is made with the home edition of FontCreator. You may not use this font for commercial purposes.“*, Version 1.00 vom 16.03.2015 |
+| OTF, `OS/2.fsType` | `2` = **„Restricted License embedding“**: Die Schrift darf ohne Erlaubnis des Rechteinhabers nicht eingebettet werden |
+| [Fonts2u-Seite](https://fonts2u.com/ncaa-utsa-roadrunners.font) | Lizenz **„Personal use“**, Einbettung *„Embedding restricted (not allowed!)“*, kein Designer genannt |
+| Fonts2u-readme im Download | Ein freier Download erlaubt nicht automatisch Web-, App- oder Logo-Nutzung |
+| [High-Logic Font License](https://www.high-logic.com/font-license-agreement) | Mit der Home Edition erstellte Schriften: keine kommerzielle Nutzung; dafür muss der Designer sie neu erzeugen |
+| [High-Logic-Forum, 24.11.2022](https://forum.high-logic.com/t/commercial-restriction-on-home-version/6912) | Seitdem erlauben alle FontCreator-Editionen kommerzielle Schriften. Das betrifft nur die Werkzeug-Klausel, nicht die Rechte am Inhalt; Werke anderer dürfen nur nach deren Lizenz verwendet werden |
+| [Markeneintrag „UTSA ROADRUNNERS“](https://trademark.justia.com/779/09/utsa-roadrunners-77909397.html) | Marke der University of Texas System |
 
-1. Lizenz beim Urheber klären bzw. eine lizenzierte Schrift im gleichen Stil kaufen.
-2. **Ausweichschrift ist vorbereitet:** in `src/config.ts` `headlineFont: 'fallback'` setzen. Dann nutzt die Seite
-   eine schwere Serifenschrift des Systems (Bookman Old Style, sonst Georgia) und die WOFF2-Datei wird nicht mehr
-   geladen. Um sie auch nicht mehr auszuliefern, zusätzlich `src/styles/fonts.css` leeren und
-   `src/assets/fonts/roadrunners.woff2` löschen.
-3. Eine freie Schrift (SIL Open Font License) mit ähnlicher Wirkung einbinden, z. B. *Fraunces* (in fetten
-   Schnitten) oder *Young Serif* – als `@fontsource`-Paket oder WOFF2-Datei in `src/assets/fonts/`, dann in
-   `src/styles/fonts.css` als `Readycheck Display` eintragen. (Noch nicht heruntergeladen – braucht dein OK.)
+**Bewertung:**
 
-Das Logo (`Readycheck.svg`) ist eine Vektorgrafik; die Schrift steckt dort als Pfade, nicht als Datei. Ob das Logo
-mit dieser Schrift genutzt werden darf, hängt aber an derselben Lizenzfrage.
+- *Nicht kommerziell* hilft nur gegen die FontCreator-Klausel. Die eigentlichen Hürden bleiben: Die Lizenz ist nur
+  „Personal use“, eine öffentliche Website ist keine persönliche Nutzung, und `fsType` verbietet die Einbettung.
+  Eine Webfont per `@font-face` ist eine Einbettung, und die Seite liefert die Datei an jeden Besucher aus.
+- Es gibt keinen Rechteinhaber, den man um Erlaubnis fragen könnte.
+- Die Schrift bildet die Sportschrift der UTSA Roadrunners nach, und der Name enthält „NCAA“ und „UTSA
+  Roadrunners“. Den Namen zeigt die Seite nirgends. Die Buchstabenformen gehören aber vermutlich zur Identität einer
+  Universität und nicht dem Uploader.
+
+**Empfehlung:**
+
+- **Website:** Ersatzschrift verwenden und die Datei nicht ausliefern. Dazu in `src/config.ts`
+  `headlineFont: 'fallback'` setzen, `src/styles/fonts.css` leeren und `src/assets/fonts/roadrunners.woff2` löschen.
+  Optisch besser als die Systemschrift ist eine freie Schrift unter SIL Open Font License, z. B. *Caprasimo* oder
+  *Fraunces* (Black). Sie darf ausdrücklich als Webfont eingebettet werden. Das Herunterladen braucht dein OK.
+- **Logo:** Im SVG steckt die Schrift als Pfade, es wird also keine Schriftdatei verteilt. Die
+  „Personal use“-Lizenz deckt ein öffentliches Logo trotzdem nicht ab. Das Risiko ist geringer als bei der Webfont,
+  aber nicht null. Sicher ist es, den Schriftzug neu zeichnen zu lassen oder ihn mit einer frei lizenzierten Schrift
+  nachzubauen.
+
+Das ist eine Recherche, keine Rechtsberatung.
 
 ## Veröffentlichen auf GitHub Pages
 
