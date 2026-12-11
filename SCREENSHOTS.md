@@ -51,7 +51,8 @@ gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspi
    und wird nicht verwendet.
 2. **`questMapRing`: die Weltkarte mit dem pulsierenden goldenen Ring** um eine Quest aus dem Gruppenfenster.
    Ein Ausschnitt der Karte mit dem Ring und ein wenig Umgebung reicht.
-3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.**
+3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.** Der Knopf sitzt
+   oben rechts neben „Zurück“, die Kopfzeile der Questdetails mit etwas Text darunter genügt.
 
 Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10, 4:3) und werden mit
 den echten Bildern angepasst.
