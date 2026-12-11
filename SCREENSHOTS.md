@@ -46,6 +46,9 @@ gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspi
 1. **`questCompare`: das Fenster „Quest-Abgleich“** (`/fqp compare`). Schön wäre eine Gruppe mit ein paar
    Unterschieden: Fortschritt wie „3/8“, ein „Fertig“, ein rotes Kreuz für eine fehlende Quest. Nur das Fenster
    genügt, die Namen der Mitspieler stehen dort als Spaltenköpfe und werden beim Aufbereiten unkenntlich gemacht.
+   Bitte im neuen, breiteren Layout aufnehmen: Umschalter „Nur Unterschiede“ / „Alle Quests“ rechts in der
+   Titelleiste, Legende unten mit „Schon abgegeben“ (grauer Haken). Ein erster Screenshot zeigt noch das alte Layout
+   und wird nicht verwendet.
 2. **`questMapRing`: die Weltkarte mit dem pulsierenden goldenen Ring** um eine Quest aus dem Gruppenfenster.
    Ein Ausschnitt der Karte mit dem Ring und ein wenig Umgebung reicht.
 3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.**
