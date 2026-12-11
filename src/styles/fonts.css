@@ -1,0 +1,12 @@
+/*
+ * Headline font of the logo: "NCAA UTSA Roadrunners" (from Fonts2u).
+ * LICENCE NOT CLEARED – the font file itself says "You may not use this font for commercial purposes".
+ * Before publishing: get a licence, or switch site.headlineFont in src/config.ts to 'fallback' (see README).
+ */
+@font-face {
+  font-family: 'Readycheck Display';
+  src: url('../assets/fonts/roadrunners.woff2') format('woff2');
+  font-weight: 400 900;
+  font-style: normal;
+  font-display: swap;
+}
