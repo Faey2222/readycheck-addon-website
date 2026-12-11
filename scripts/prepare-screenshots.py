@@ -82,17 +82,22 @@ def radar() -> None:
 
 
 def ingame() -> None:
-    """Hero: the real panel strip, and the blurred scene below it."""
-    strip = Image.open(CF / "01-panel.png").convert("RGB")
-    strip.save(OUT_INGAME / "panel-strip.webp", "WEBP", quality=90, method=6)
-    print(f"panel-strip.webp  {strip.width}x{strip.height}")
-
+    """Hero: the top edge of the game screen. The panel stays sharp, the world below it turns blurred and dark,
+    so the page can fade it out. Blurring also hides other players' names."""
     full = Image.open(FULL).convert("RGB")
-    scene = full.crop((900, 90, 4220, 1300)).filter(ImageFilter.GaussianBlur(10))
-    scene = ImageEnhance.Brightness(scene).enhance(0.6)
-    scene = scene.resize((1920, round(scene.height * 1920 / scene.width)), Image.LANCZOS)
-    scene.save(OUT_INGAME / "scene.webp", "WEBP", quality=62, method=6)
-    print(f"scene.webp  {scene.width}x{scene.height}  {(OUT_INGAME / 'scene.webp').stat().st_size // 1024} kB")
+    box = (1160, 0, 3995, 760)  # panel spans x 1330..3830, y 0..~100; centred on it, clear of other UI
+    crop = full.crop(box)
+    soft = ImageEnhance.Brightness(crop.filter(ImageFilter.GaussianBlur(14))).enhance(0.55)
+    # mask: white = sharp. Sharp down to the XP bar, then a short blend into the blurred world.
+    mask = Image.new("L", crop.size, 0)
+    sharp_to, blend_to = 100, 190
+    for y in range(blend_to):
+        v = 255 if y < sharp_to else round(255 * (blend_to - y) / (blend_to - sharp_to))
+        mask.paste(v, (0, y, crop.width, y + 1))
+    top = Image.composite(crop, soft, mask)
+    top = top.resize((1800, round(top.height * 1800 / top.width)), Image.LANCZOS)
+    top.save(OUT_INGAME / "screen-top.webp", "WEBP", quality=84, method=6)
+    print(f"screen-top.webp  {top.width}x{top.height}  {(OUT_INGAME / 'screen-top.webp').stat().st_size // 1024} kB")
 
 
 def main() -> None:

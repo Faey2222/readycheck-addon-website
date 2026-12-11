@@ -726,11 +726,9 @@ main:focus {
 
 .hero {
   position: relative;
-  min-height: min(100svh, 1100px);
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  padding: calc(var(--header-h) + 1.5rem) 0 0;
+  padding: var(--header-h) 0 0;
   overflow: hidden;
   isolation: isolate;
 }
@@ -801,7 +799,9 @@ main:focus {
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   align-items: center;
   gap: clamp(2rem, 4vw, 4rem);
-  flex: 1;
+  /* fills the first screen down to the panel line (55px panel + caption) */
+  min-height: calc(100svh - var(--header-h) - 104px);
+  padding-block: 1.5rem 2.5rem;
 }
 
 .hero__eyebrow {
@@ -917,6 +917,9 @@ main:focus {
   aspect-ratio: 1;
   display: grid;
   place-items: center;
+  /* Checkmark.svg is 442 wide, but its ring is centred at x 203.5, not 221: the circles behind follow the ring.
+     (221 - 203.5) / 442 x 86 % (width of .emblem) = 3.4 % */
+  --ring-dx: 3.4%;
   transform: translate3d(calc(var(--px) * -26px), calc(var(--py) * -20px), 0);
   transition: transform 0.6s var(--ease-out);
 }
@@ -944,7 +947,7 @@ main:focus {
 
 .emblem svg > g:nth-of-type(2) {
   transform-box: view-box;
-  transform-origin: 205px 198.5px;
+  transform-origin: 203.5px 198px;
   animation:
     emblem-ring-in 1.2s var(--ease-out) 0.3s both,
     ring-breathe 6s ease-in-out 1.6s infinite;
@@ -989,7 +992,7 @@ main:focus {
 /* warm light behind the check */
 .emblem__halo {
   position: absolute;
-  inset: 12%;
+  inset: 12% calc(12% + var(--ring-dx)) 12% calc(12% - var(--ring-dx));
   border-radius: 50%;
   background: radial-gradient(
     circle,
@@ -1003,7 +1006,7 @@ main:focus {
 
 .emblem__ring-glow {
   position: absolute;
-  inset: 3%;
+  inset: 3% calc(3% + var(--ring-dx)) 3% calc(3% - var(--ring-dx));
   border-radius: 50%;
   border: 1px solid rgba(245, 192, 56, 0.16);
   box-shadow:
@@ -1035,59 +1038,52 @@ main:focus {
   }
 }
 
-/* ---------- hero: the real panel over a blurred game scene ---------- */
+/* ---------- hero: the top edge of the game screen ---------- */
 
+/* One piece of a real screenshot: the panel sharp at the top, the world below blurred (made by
+   scripts/prepare-screenshots.py). Only the panel shows on the first screen; the rest runs into the page. */
 .hero__strip {
   position: relative;
-  margin: clamp(2rem, 4vw, 3rem) 0 0;
-  padding: 0 0 clamp(9rem, 16vw, 15rem);
-}
-
-/* Stormwind, blurred, below the panel – it fades in under the strip and out into the page */
-.hero__strip::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: var(--scene) center top / cover no-repeat;
-  opacity: 0.85;
-  /* the panel sits on the top edge of the scene, like at the top of the game screen */
-  mask-image:
-    linear-gradient(180deg, #000 0%, #000 35%, transparent 100%),
-    linear-gradient(90deg, transparent 0%, #000 14%, #000 86%, transparent 100%);
-  mask-composite: intersect;
+  margin: 0;
 }
 
 .strip__viewport {
   display: flex;
-  justify-content: safe center;
+  justify-content: center;
   overflow: hidden;
-  mask-image: linear-gradient(90deg, transparent 0, #000 4%, #000 96%, transparent 100%);
 }
 
 .strip__img {
   flex: none;
-  width: 1600px;
+  width: 1800px;
   max-width: none;
   height: auto;
-  filter: drop-shadow(0 12px 18px rgba(0, 0, 0, 0.7));
-  animation: strip-pan 46s ease-in-out 2s infinite alternate;
+  mask-image:
+    linear-gradient(180deg, #000 0%, #000 30%, transparent 100%),
+    linear-gradient(90deg, transparent 0%, #000 7%, #000 93%, transparent 100%);
+  mask-composite: intersect;
+  animation: strip-pan 50s ease-in-out 2s infinite alternate;
 }
 
-/* slides from the left end to the right end when the window is narrower than the panel */
+/* centred on the panel; pans from its left end to its right end when the window is narrower than the image */
 @keyframes strip-pan {
+  from {
+    transform: translateX(max(0px, calc((1800px - 100vw) / 2)));
+  }
   to {
-    transform: translateX(min(0px, calc(100vw - 1600px)));
+    transform: translateX(min(0px, calc((100vw - 1800px) / 2)));
   }
 }
 
 .strip__caption {
-  position: relative;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 72px;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 0.55rem;
-  margin-top: 1rem;
   color: var(--text-2);
   font-size: 0.86rem;
   letter-spacing: 0.02em;
@@ -1103,11 +1099,8 @@ main:focus {
 }
 
 @media (max-width: 900px) {
-  .hero {
-    min-height: auto;
-  }
-
   .hero__inner {
+    min-height: 0;
     grid-template-columns: 1fr;
   }
 
@@ -1997,11 +1990,9 @@ main:focus {
     animation: none !important;
   }
 
-  /* no panning: the whole panel, scaled to fit */
+  /* no panning: the image stays centred on the panel */
   .strip__img {
     animation: none !important;
-    width: 100%;
-    max-width: 1600px;
   }
 }
 

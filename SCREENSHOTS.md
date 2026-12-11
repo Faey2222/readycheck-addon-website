@@ -35,11 +35,10 @@ Braucht Python mit Pillow (`pip install pillow`). Das Skript liest aus
 | `options` | 02 | Kachel „Optionen & Assistent“ |
 | `moveMode` | 40 | Kachel „Verschiebemodus“ |
 
-Für das Startbild (`src/assets/ingame/`):
-
-- `panel-strip.webp`: die echte Info-Leiste mit EP-Leiste (01 aus `CurseForge\`), in voller Breite von 1600 px.
-- `scene.webp`: ein stark weichgezeichneter, abgedunkelter Ausschnitt von `WoWScrnShot_112726_195649.jpg`
-  (Sturmwind). Er liegt unter der Leiste und läuft nach unten in den Seitenhintergrund aus.
+Für das Startbild (`src/assets/ingame/screen-top.webp`): der obere Bildschirmrand aus
+`WoWScrnShot_112726_195649.jpg` (Sturmwind), mittig auf die Info-Leiste zugeschnitten. Die Leiste bleibt scharf, die
+Welt darunter wird weichgezeichnet und abgedunkelt (dadurch sind auch fremde Spielernamen nicht lesbar) und läuft
+auf der Seite nach unten aus.
 
 ## Ein Bild tauschen
 

@@ -3,8 +3,7 @@ import { site } from '../config'
 import { useI18n } from '../i18n'
 import release from '../generated/release.json'
 import checkmarkSvg from '../assets/brand/Checkmark.svg?raw'
-import panelStrip from '../assets/ingame/panel-strip.webp'
-import scene from '../assets/ingame/scene.webp'
+import screenTop from '../assets/ingame/screen-top.webp'
 import { Icon } from './ui'
 
 function useReducedMotion() {
@@ -136,13 +135,12 @@ export function Hero() {
       id="top"
       className="hero"
       aria-labelledby="hero-title"
-      style={{ '--px': 0, '--py': 0, '--scene': `url(${scene})` } as CSSProperties}
+      style={{ '--px': 0, '--py': 0 } as CSSProperties}
     >
       <div className="hero__bg" aria-hidden="true">
         <span className="hero__glow hero__glow--gold" />
         <span className="hero__glow hero__glow--blue" />
         <span className="hero__grid" />
-        <span className="hero__scene" />
       </div>
       <Embers />
 
@@ -196,10 +194,11 @@ export function Hero() {
         </div>
       </div>
 
-      {/* The real info panel, as it sits at the top of the game screen. Pans slowly when wider than the window. */}
+      {/* The top edge of the game screen with the real info panel; the world below it is blurred and fades into the page.
+          Pans slowly when the window is narrower than the image. */}
       <figure className="hero__strip hero__in" style={{ '--i': 6 } as CSSProperties}>
         <div className="strip__viewport">
-          <img src={panelStrip} alt={t.hero.stripAlt} width="1600" height="62" className="strip__img" />
+          <img src={screenTop} alt={t.hero.stripAlt} width="1800" height="483" className="strip__img" />
         </div>
         <figcaption className="strip__caption">
           <span className="strip__dot" aria-hidden="true" />

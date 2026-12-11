@@ -29,7 +29,7 @@ und ohne Treffer Englisch.
 | `src/content/changelog.ts` | Neuerungen je Version, in allen sechs Sprachen |
 | `src/content/screenshots.ts` | Screenshot-Plätze und ihr Seitenverhältnis |
 | `src/assets/screenshots/` | Die Screenshots (WebP), erzeugt von `scripts/prepare-screenshots.py` |
-| `src/assets/ingame/` | Echte Info-Leiste und unscharfe Sturmwind-Szene für das Startbild |
+| `src/assets/ingame/` | Oberer Bildschirmrand mit der echten Info-Leiste für das Startbild |
 | `src/assets/brand/` | Logo und Häkchen (SVG) |
 | `src/assets/fonts/` | Headline-Schrift als WOFF2 (Latein und Kyrillisch; Chinesisch nutzt die Systemschrift) |
 | `src/components/` | Seitenbausteine (Header, Hero, Abschnitte, Screenshot/Lightbox) |
@@ -140,7 +140,7 @@ Skip-Link, semantische Abschnitte mit Überschriften, sichtbarer Fokus, Tastatur
 FAQ als `<details>`, Lightbox als `<dialog>`), Alt-Texte für alle Bilder, Kontraste nach WCAG 2.1 AA.
 Alle Animationen (Scroll-Einblendungen, Glut-Partikel, Hero-Effekte) entfallen bei
 „Bewegung reduzieren“ (`prefers-reduced-motion`). Die echte Info-Leiste im Startbild schwenkt langsam, wenn das
-Fenster schmaler ist als sie; mit „Bewegung reduzieren“ steht sie still und wird verkleinert ganz gezeigt.
+Fenster schmaler ist als sie; mit „Bewegung reduzieren“ steht sie still, mittig ausgerichtet.
 
 ## Rechtliches
 
