@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { langNames, site } from '../config'
 import { useI18n } from '../i18n'
-import logo from '../assets/brand/Readycheck.svg'
+// Raster copy of the SVG (rendered at 3x): Safari draws the SVG's filters at low resolution, so the SVG looks pixelated on iPhones.
+import logo from '../assets/brand/readycheck-raster.webp'
 import { Icon } from './ui'
 
 /** Language menu: a button with the current language, a list of all six in their own names. */
