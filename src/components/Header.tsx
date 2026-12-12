@@ -88,7 +88,6 @@ export function Header() {
     { href: '#features', label: t.nav.features },
     { href: '#changelog', label: t.nav.changelog },
     { href: '#faq', label: t.nav.faq },
-    { href: '#discord', label: t.nav.discord },
   ]
 
   return (

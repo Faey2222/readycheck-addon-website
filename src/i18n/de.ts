@@ -17,7 +17,6 @@ export const de: Dict = {
     changelog: 'Neuerungen',
     download: 'Download',
     faq: 'FAQ',
-    discord: 'Discord',
     menuOpen: 'Menü öffnen',
     menuClose: 'Menü schließen',
     language: 'Sprache',
@@ -31,7 +30,6 @@ export const de: Dict = {
       'Eine schlanke Leiste mit allem, was du sehen willst, eine EP-Leiste, die deine fertigen Quests kennt, und Dutzende Helfer fürs Questen, Looten und Gruppenspiel. Gebaut, als gehörte es zum Spiel.',
     ctaDownload: 'Auf CurseForge laden',
     ctaGithub: 'GitHub Releases',
-    ctaDiscord: 'Discord beitreten',
     version: 'Version {version}',
     released: 'veröffentlicht am {date}',
     free: 'Kostenlos & Open Source',
@@ -276,7 +274,7 @@ export const de: Dict = {
       },
       {
         q: 'Verträgt sich Readycheck mit anderen Addons?',
-        a: 'In aller Regel ja. Das Feindradar teilt Sichtungen so, dass Spy sie versteht, und das WIM-Element arbeitet mit WIM 3 zusammen. Wenn etwas hakt, melde es auf GitHub oder im Discord.',
+        a: 'In aller Regel ja. Das Feindradar teilt Sichtungen so, dass Spy sie versteht, und das WIM-Element arbeitet mit WIM 3 zusammen. Wenn etwas hakt, melde es auf GitHub.',
       },
       {
         q: 'In welchen Sprachen gibt es das Addon?',
@@ -284,17 +282,11 @@ export const de: Dict = {
       },
       {
         q: 'Ich habe einen Fehler gefunden oder eine Idee. Wohin damit?',
-        a: 'Am besten als Issue auf GitHub oder direkt im Discord. Kommentare auf CurseForge lesen wir auch.',
+        a: 'Am besten als Issue auf GitHub. Kommentare auf CurseForge lesen wir auch.',
       },
     ],
   },
 
-  discord: {
-    title: 'Komm in den Discord',
-    text: 'Fragen stellen, Ideen einbringen, neue Versionen als Erste testen und Leute zum Questen finden.',
-    cta: 'Discord beitreten',
-    soon: 'Discord-Server folgt in Kürze',
-  },
 
   footer: {
     tagline: 'Quality of Life für WoW: Forever.',

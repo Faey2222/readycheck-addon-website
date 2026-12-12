@@ -16,7 +16,6 @@ export const fr: Dict = {
     changelog: 'Nouveautés',
     download: 'Télécharger',
     faq: 'FAQ',
-    discord: 'Discord',
     menuOpen: 'Ouvrir le menu',
     menuClose: 'Fermer le menu',
     language: 'Langue',
@@ -30,7 +29,6 @@ export const fr: Dict = {
       'Un panneau discret avec tout ce que vous voulez voir, une barre d’XP qui connaît vos quêtes terminées et des dizaines d’aides pour les quêtes, le butin et le jeu en groupe. Pensé pour faire partie du jeu.',
     ctaDownload: 'Sur CurseForge',
     ctaGithub: 'GitHub Releases',
-    ctaDiscord: 'Rejoindre le Discord',
     version: 'Version {version}',
     released: 'publiée le {date}',
     free: 'Gratuit et open source',
@@ -275,7 +273,7 @@ export const fr: Dict = {
       },
       {
         q: 'Readycheck fonctionne-t-il avec d’autres addons ?',
-        a: 'En règle générale, oui. Le radar ennemi partage ses repérages d’une façon que Spy comprend, et l’élément WIM fonctionne avec WIM 3. Si quelque chose coince, dites-le-nous sur GitHub ou sur Discord.',
+        a: 'En règle générale, oui. Le radar ennemi partage ses repérages d’une façon que Spy comprend, et l’élément WIM fonctionne avec WIM 3. Si quelque chose coince, dites-le-nous sur GitHub.',
       },
       {
         q: 'Quelles langues l’addon parle-t-il ?',
@@ -283,17 +281,11 @@ export const fr: Dict = {
       },
       {
         q: 'J’ai trouvé un bug ou j’ai une idée. Où m’adresser ?',
-        a: 'De préférence par une issue sur GitHub, ou directement sur Discord. Nous lisons aussi les commentaires sur CurseForge.',
+        a: 'De préférence par une issue sur GitHub. Nous lisons aussi les commentaires sur CurseForge.',
       },
     ],
   },
 
-  discord: {
-    title: 'Rejoignez-nous sur Discord',
-    text: 'Posez vos questions, proposez des idées, testez les nouvelles versions en avant-première et trouvez des compagnons de quête.',
-    cta: 'Rejoindre le Discord',
-    soon: 'Serveur Discord bientôt disponible',
-  },
 
   footer: {
     tagline: 'Quality of life pour WoW: Forever.',

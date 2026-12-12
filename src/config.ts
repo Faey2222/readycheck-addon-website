@@ -13,9 +13,6 @@ export const site = {
     github: 'https://github.com/Faey2222/Forever-QoL-Panel',
     githubReleases: 'https://github.com/Faey2222/Forever-QoL-Panel/releases',
     githubIssues: 'https://github.com/Faey2222/Forever-QoL-Panel/issues',
-    // TODO(Ben): Discord-Einladungslink eintragen, z. B. 'https://discord.gg/abc123'.
-    // Solange hier null steht, zeigt die Seite den Discord-Bereich als „bald verfügbar“ an.
-    discord: null as string | null,
   },
 
   // TODO(Ben): Impressum und Datenschutz. Für eine Seite aus Deutschland ist ein Impressum meist Pflicht.

@@ -16,7 +16,6 @@ export const es: Dict = {
     changelog: 'Novedades',
     download: 'Descargar',
     faq: 'Preguntas',
-    discord: 'Discord',
     menuOpen: 'Abrir menú',
     menuClose: 'Cerrar menú',
     language: 'Idioma',
@@ -30,7 +29,6 @@ export const es: Dict = {
       'Un panel discreto con todo lo que quieres ver, una barra de PE que conoce tus misiones terminadas y decenas de ayudas para las misiones, el botín y el juego en grupo. Hecho para parecer parte del juego.',
     ctaDownload: 'Descargar en CurseForge',
     ctaGithub: 'GitHub Releases',
-    ctaDiscord: 'Únete al Discord',
     version: 'Versión {version}',
     released: 'publicada el {date}',
     free: 'Gratis y de código abierto',
@@ -275,7 +273,7 @@ export const es: Dict = {
       },
       {
         q: '¿Readycheck funciona con otros addons?',
-        a: 'Por lo general, sí. El radar de enemigos comparte avistamientos de forma que Spy los entiende, y el elemento de WIM funciona con WIM 3. Si algo falla, cuéntanoslo en GitHub o en Discord.',
+        a: 'Por lo general, sí. El radar de enemigos comparte avistamientos de forma que Spy los entiende, y el elemento de WIM funciona con WIM 3. Si algo falla, cuéntanoslo en GitHub.',
       },
       {
         q: '¿Qué idiomas habla el addon?',
@@ -283,17 +281,11 @@ export const es: Dict = {
       },
       {
         q: 'He encontrado un error o tengo una idea. ¿Dónde lo digo?',
-        a: 'Mejor como issue en GitHub, o directamente en Discord. También leemos los comentarios de CurseForge.',
+        a: 'Mejor como issue en GitHub. También leemos los comentarios de CurseForge.',
       },
     ],
   },
 
-  discord: {
-    title: 'Únete a nosotros en Discord',
-    text: 'Haz preguntas, comparte ideas, prueba las versiones nuevas antes que nadie y encuentra compañeros de misión.',
-    cta: 'Únete al Discord',
-    soon: 'Servidor de Discord muy pronto',
-  },
 
   footer: {
     tagline: 'Quality of life para WoW: Forever.',

@@ -169,12 +169,6 @@ export function Hero() {
               <Icon name="code" />
               {t.hero.ctaGithub}
             </a>
-            {site.links.discord && (
-              <a className="btn btn--blue btn--lg" href={site.links.discord} target="_blank" rel="noopener">
-                <Icon name="chat" />
-                {t.hero.ctaDiscord}
-              </a>
-            )}
           </div>
           <ul className="hero__meta hero__in" style={{ '--i': 5 } as CSSProperties}>
             <li>

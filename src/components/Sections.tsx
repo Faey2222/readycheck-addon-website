@@ -297,44 +297,11 @@ export function Faq() {
   )
 }
 
-export function Discord() {
-  const { t } = useI18n()
-  const href = site.links.discord
-  return (
-    <section id="discord" className="section discord" aria-labelledby="discord-title">
-      <div className="container">
-        <Reveal className="discord__card">
-          <div className="discord__art" aria-hidden="true">
-            <img src={checkmark} alt="" />
-          </div>
-          <div className="discord__copy">
-            <h2 id="discord-title">{t.discord.title}</h2>
-            <p>{t.discord.text}</p>
-            {href ? (
-              <a className="btn btn--blue btn--lg" href={href} target="_blank" rel="noopener">
-                <Icon name="chat" />
-                {t.discord.cta}
-              </a>
-            ) : (
-              // Placeholder until site.links.discord is set in src/config.ts
-              <p className="discord__soon" data-placeholder="discord">
-                <Icon name="chat" />
-                {t.discord.soon}
-              </p>
-            )}
-          </div>
-        </Reveal>
-      </div>
-    </section>
-  )
-}
-
 export function Footer() {
   const { t } = useI18n()
   const links = [
     { href: site.links.curseforge, label: 'CurseForge' },
     { href: site.links.github, label: 'GitHub' },
-    ...(site.links.discord ? [{ href: site.links.discord, label: 'Discord' }] : []),
   ]
   return (
     <footer className="site-footer">

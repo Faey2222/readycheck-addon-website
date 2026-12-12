@@ -59,14 +59,11 @@ export function SectionHead({ id, title, lead, note }: { id: string; title: stri
   )
 }
 
-type IconName = 'download' | 'code' | 'chat' | 'menu' | 'close' | 'chevron' | 'external' | 'check' | 'zoom' | 'arrowUp' | 'image' | 'globe'
+type IconName = 'download' | 'code' | 'menu' | 'close' | 'chevron' | 'external' | 'check' | 'zoom' | 'arrowUp' | 'image' | 'globe'
 
 const paths: Record<IconName, ReactNode> = {
   download: <path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" />,
   code: <path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16" />,
-  chat: (
-    <path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-6l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm4 6h.01M12 11h.01M15 11h.01" />
-  ),
   menu: <path d="M4 7h16M4 12h16M4 17h16" />,
   close: <path d="M6 6l12 12M18 6 6 18" />,
   chevron: <path d="m6 9 6 6 6-6" />,

@@ -16,7 +16,6 @@ export const zh: Dict = {
     changelog: '新功能',
     download: '下载',
     faq: '常见问题',
-    discord: 'Discord',
     menuOpen: '打开菜单',
     menuClose: '关闭菜单',
     language: '语言',
@@ -29,7 +28,6 @@ export const zh: Dict = {
     lead: '一条简洁的面板显示你想看的一切，经验条知道你已完成的任务，还有数十个帮你做任务、拾取和组队的小助手。看起来就像游戏本身的一部分。',
     ctaDownload: '在 CurseForge 下载',
     ctaGithub: 'GitHub Releases',
-    ctaDiscord: '加入 Discord',
     version: '版本 {version}',
     released: '发布于 {date}',
     free: '免费且开源',
@@ -263,7 +261,7 @@ export const zh: Dict = {
       },
       {
         q: 'Readycheck 能和其他插件一起用吗？',
-        a: '通常可以。敌人雷达以 Spy 能识别的方式共享发现，WIM 元素可与 WIM 3 配合使用。如果出现问题，请在 GitHub 或 Discord 上告诉我们。',
+        a: '通常可以。敌人雷达以 Spy 能识别的方式共享发现，WIM 元素可与 WIM 3 配合使用。如果出现问题，请在 GitHub 上告诉我们。',
       },
       {
         q: '插件支持哪些语言？',
@@ -271,17 +269,11 @@ export const zh: Dict = {
       },
       {
         q: '我发现了错误或有个想法，该去哪里反馈？',
-        a: '最好在 GitHub 上提交 issue，或直接在 Discord 里说。我们也会看 CurseForge 上的评论。',
+        a: '最好在 GitHub 上提交 issue。我们也会看 CurseForge 上的评论。',
       },
     ],
   },
 
-  discord: {
-    title: '加入我们的 Discord',
-    text: '提问、分享想法、抢先测试新版本，还能找到一起做任务的伙伴。',
-    cta: '加入 Discord',
-    soon: 'Discord 服务器即将开放',
-  },
 
   footer: {
     tagline: 'WoW: Forever 的便利插件。',

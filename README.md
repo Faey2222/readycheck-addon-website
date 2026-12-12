@@ -2,7 +2,7 @@
 
 Website des WoW-Forever-Addons **Readycheck** (bisher „Forever QoL Panel“).
 React + TypeScript mit Vite, statisch gebaut und für GitHub Pages unter `readycheck.org` vorbereitet.
-> **Vor dem Veröffentlichen lesen:** [Discord-Link und Impressum/Datenschutz](#links-discord-impressum).
+> **Vor dem Veröffentlichen lesen:** [Impressum und Datenschutz](#links-und-impressum).
 
 ## Lokal ansehen
 
@@ -23,7 +23,7 @@ und ohne Treffer Englisch.
 
 | Pfad | Inhalt |
 |---|---|
-| `src/config.ts` | **Zentrale Einstellungen:** Links (CurseForge, GitHub, Discord), Impressum, Headline-Schrift, „In Arbeit“-Version zeigen |
+| `src/config.ts` | **Zentrale Einstellungen:** Links (CurseForge, GitHub), Impressum, Headline-Schrift, „In Arbeit“-Version zeigen |
 | `src/i18n/en.ts` | Alle Texte auf Englisch; legt zugleich die Form für alle anderen Sprachen fest |
 | `src/i18n/de.ts`, `fr.ts`, `es.ts`, `ru.ts`, `zh.ts` | Dieselben Texte in den anderen Sprachen |
 | `src/content/changelog.ts` | Neuerungen je Version, in allen sechs Sprachen |
@@ -64,12 +64,12 @@ nächsten Build; fehlt ein Bild, zeigt sie einen markierten Platzhalter. Welche 
 stammen und wie man sie neu erzeugt, steht in [SCREENSHOTS.md](SCREENSHOTS.md). Passt der Inhalt nicht zur Beschreibung, den Alt-Text in den Sprachdateien unter
 `shots.alt` anpassen.
 
-## Links, Discord, Impressum
+## Links und Impressum
 
 In `src/config.ts`:
 
-- `links.discord` – **noch leer.** Solange `null`, zeigt die Seite „Discord-Server folgt in Kürze“ und blendet die
-  Discord-Buttons aus. Einladungslink eintragen, z. B. `'https://discord.gg/abc123'` (am besten ohne Ablaufdatum).
+- Einen Discord-Bereich gibt es vorerst nicht (Ben, 12.12.2026: zu wenige Nutzer für einen eigenen Server). Er
+  wurde mit Commit „Discord von der Seite genommen“ entfernt und lässt sich von dort zurückholen.
 - `legal.imprint` / `legal.privacy` – **noch leer.** Für eine Website aus Deutschland ist ein Impressum in aller Regel
   Pflicht, sobald sie nicht rein privat ist; eine Datenschutzerklärung ebenfalls. Die Seite selbst setzt keine
   Cookies, nutzt kein Tracking und lädt keine Schriften oder Skripte von fremden Servern; GitHub Pages protokolliert

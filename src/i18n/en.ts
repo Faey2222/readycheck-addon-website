@@ -17,7 +17,6 @@ export const en = {
     changelog: "What's new",
     download: 'Download',
     faq: 'FAQ',
-    discord: 'Discord',
     menuOpen: 'Open menu',
     menuClose: 'Close menu',
     language: 'Language',
@@ -31,7 +30,6 @@ export const en = {
       'One slim panel with everything you want to see, an XP bar that knows your finished quests, and dozens of helpers for questing, looting and group play. Built to look like part of the game.',
     ctaDownload: 'Get it on CurseForge',
     ctaGithub: 'GitHub Releases',
-    ctaDiscord: 'Join the Discord',
     version: 'Version {version}',
     released: 'released {date}',
     free: 'Free & open source',
@@ -276,7 +274,7 @@ export const en = {
       },
       {
         q: 'Does Readycheck work with other addons?',
-        a: 'As a rule, yes. The enemy radar shares sightings in a way Spy understands, and the WIM element works with WIM 3. If something breaks, tell us on GitHub or on Discord.',
+        a: 'As a rule, yes. The enemy radar shares sightings in a way Spy understands, and the WIM element works with WIM 3. If something breaks, tell us on GitHub.',
       },
       {
         q: 'Which languages does the addon speak?',
@@ -284,17 +282,11 @@ export const en = {
       },
       {
         q: 'I found a bug or have an idea. Where do I go?',
-        a: 'Best as an issue on GitHub, or straight on Discord. We read the comments on CurseForge, too.',
+        a: 'Best as an issue on GitHub. We read the comments on CurseForge, too.',
       },
     ],
   },
 
-  discord: {
-    title: 'Join us on Discord',
-    text: 'Ask questions, share ideas, test new versions first and find others to quest with.',
-    cta: 'Join the Discord',
-    soon: 'Discord server coming soon',
-  },
 
   footer: {
     tagline: 'Quality of life for WoW: Forever.',
