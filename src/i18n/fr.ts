@@ -350,7 +350,7 @@ export const fr: Dict = {
       moveMode: 'Mode déplacement à Hurlevent : une grille et les cadres que l’on peut faire glisser',
       questCompare: 'Fenêtre « Comparaison des quêtes » : une ligne par quête, une colonne par membre du groupe, avec la progression, « Finie » et des croix rouges pour les quêtes manquantes',
       questMapRing: 'Carte du monde avec un anneau doré pulsant autour d’une quête du groupe',
-      questLogTrack: 'Détails de quête dans le journal avec le bouton « Suivre pour le groupe »',
+      questLogTrack: 'Détails de quête dans le journal avec les boutons « Suivre pour le groupe » et « Partager pour le groupe »',
       procAlerts: 'Alerte de proc : l’art de proc du jeu brille des deux côtés du personnage',
     },
   },

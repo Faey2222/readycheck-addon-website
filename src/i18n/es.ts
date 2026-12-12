@@ -350,7 +350,7 @@ export const es: Dict = {
       moveMode: 'Modo mover en Ventormenta: una cuadrícula y los marcos que se pueden arrastrar',
       questCompare: 'Ventana «Comparación de misiones»: una fila por misión, una columna por miembro del grupo, con progreso, «Lista» y cruces rojas para las misiones que faltan',
       questMapRing: 'Mapa del mundo con un anillo dorado pulsante alrededor de una misión del grupo',
-      questLogTrack: 'Detalles de misión en el registro con el botón «Seguir para el grupo»',
+      questLogTrack: 'Detalles de misión en el registro con los botones «Seguir para el grupo» y «Compartir para el grupo»',
       procAlerts: 'Aviso de proc: el arte de proc del juego brilla a ambos lados del personaje',
     },
   },

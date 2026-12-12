@@ -351,7 +351,7 @@ export const de: Dict = {
       moveMode: 'Verschieben-Modus in Sturmwind: Raster und die Rahmen, die du ziehen kannst',
       questCompare: 'Fenster „Quest-Abgleich“: eine Zeile pro Quest, eine Spalte pro Mitspieler, mit Fortschritt, „Fertig“ und roten Kreuzen für fehlende Quests',
       questMapRing: 'Weltkarte mit einem pulsierenden goldenen Ring um eine Quest der Gruppe',
-      questLogTrack: 'Questdetails im Questlog mit dem Knopf „Für die Gruppe verfolgen“',
+      questLogTrack: 'Questdetails im Questlog mit den Knöpfen „Für die Gruppe verfolgen“ und „Für die Gruppe teilen“',
       procAlerts: 'Proc-Anzeige: Die Proc-Grafik des Spiels leuchtet zu beiden Seiten der Figur',
     },
   },

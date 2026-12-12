@@ -351,7 +351,7 @@ export const en = {
       moveMode: 'Move mode in Stormwind: a grid and the frames you can drag',
       questCompare: 'Quest comparison window: a row per quest, a column per group member, with progress, “Done” and red crosses for missing quests',
       questMapRing: 'World map with a pulsing golden ring around one of the group’s quests',
-      questLogTrack: 'Quest details in the quest log with the “Track for the group” button',
+      questLogTrack: 'Quest details in the quest log with the “Track for the group” and “Share for the group” buttons',
       procAlerts: 'Proc alert: the game’s proc art glowing on both sides of the character',
     },
   },

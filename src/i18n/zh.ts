@@ -338,7 +338,7 @@ export const zh: Dict = {
       moveMode: '暴风城中的移动模式：网格和可拖动的框体',
       questCompare: '“任务对比”窗口：每个任务一行，每个队友一列，显示进度、“完成”以及缺少任务的红叉',
       questMapRing: '世界地图上队伍任务周围的脉动金色光环',
-      questLogTrack: '任务日志的任务详情，带有“为队伍追踪”按钮',
+      questLogTrack: '任务日志的任务详情，带有“为队伍追踪”和“为队伍共享”按钮',
       procAlerts: '触发提示：游戏的触发图案在角色两侧亮起',
     },
   },

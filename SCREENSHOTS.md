@@ -52,8 +52,10 @@ gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspi
    und wird nicht verwendet.
 2. **`questMapRing`: die Weltkarte mit dem pulsierenden goldenen Ring** um eine Quest aus dem Gruppenfenster.
    Ein Ausschnitt der Karte mit dem Ring und ein wenig Umgebung reicht.
-3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.** Der Knopf sitzt
-   oben rechts neben „Zurück“, die Kopfzeile der Questdetails mit etwas Text darunter genügt.
+3. **`questLogTrack`: das Questlog mit den Questdetails und den Knöpfen „Für die Gruppe verfolgen“ und „Für die
+   Gruppe teilen“.** Beide sitzen nebeneinander in der Kopfzeile der Questdetails; die Kopfzeile mit etwas Text darunter
+   genügt. Schön wäre ein Questlog, das breit genug für die langen Beschriftungen ist (sonst stehen dort die Kurzformen
+   „Verfolgen“ / „Teilen“).
 
 4. **`procAlerts`: die Proc-Anzeige im Spiel**, erst nach dem Test im Spiel. Schön wäre ein Proc wie Freizaubern
    oder Schattentrance, der zu beiden Seiten der Figur leuchtet, mit etwas Umgebung (gern über „Ausprobieren“ in den
