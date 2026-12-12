@@ -21,6 +21,26 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.0.1',
+    date: '2026-12-12',
+    title: {
+      en: 'Map error in combat fixed',
+      de: 'Kartenfehler im Kampf behoben',
+      fr: 'Erreur de la carte en combat corrigée',
+      es: 'Corregido el error del mapa en combate',
+      ru: 'Исправлена ошибка карты в бою',
+      zh: '修复战斗中的地图错误',
+    },
+    items: {
+      en: ['Fixed: the world map no longer shows the error “SetPassThroughButtons” in a fight; the group’s quests are now tracked and focused in the game only after the fight'],
+      de: ['Behoben: Die Weltkarte zeigt im Kampf nicht mehr die Fehlermeldung „SetPassThroughButtons“; die Gruppen-Quests werden im Spiel erst nach dem Kampf verfolgt und fokussiert'],
+      fr: ['Corrigé : la carte du monde n’affiche plus l’erreur « SetPassThroughButtons » en combat ; les quêtes du groupe ne sont suivies et mises en avant dans le jeu qu’après le combat'],
+      es: ['Corregido: el mapa del mundo ya no muestra el error «SetPassThroughButtons» en combate; las misiones del grupo se siguen y se enfocan en el juego solo después del combate'],
+      ru: ['Исправлено: карта мира больше не выдаёт ошибку «SetPassThroughButtons» в бою; задания группы отслеживаются и выбираются в игре только после боя'],
+      zh: ['已修复：战斗中世界地图不再出现“SetPassThroughButtons”错误；队伍任务改为在战斗结束后才在游戏中追踪并设为焦点'],
+    },
+  },
+  {
     version: '2.0.0',
     date: '2026-12-12',
     title: {
