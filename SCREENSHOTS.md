@@ -40,33 +40,22 @@ Braucht Python mit Pillow und numpy (`pip install pillow numpy`). Das Skript lie
 | `minimap` | 162935 | Kachel „Minimap“ |
 | `options` | 162839 (Allgemein) | Kachel „Optionen & Assistent“ |
 | `moveMode` | 163112, ein Name im Hintergrund unkenntlich | Kachel „Verschiebemodus“ |
-| `questCompare` | **fehlt noch** (ab 2.0.0) | Quest-Abgleich |
-| `questMapRing` | **fehlt noch** (ab 2.0.0) | Quest-Abgleich |
-| `questLogTrack` | **fehlt noch** (ab 2.0.0) | Kachel „Questlog“ |
+| `questCompare` | 164124 (Mitspieler-Name unkenntlich) | Quest-Abgleich |
+| `questMapRing` | 163942 (Weltkarte, goldene Ringe) | Quest-Abgleich |
+| `questLogTrack` | 163950 (Kurzformen „Verfolgen“ / „Teilen“) | Kachel „Questlog“ |
 | `procAlerts` | 162819 (Waffe des Mahlstroms, Procs mit Restzeit) | Proc-Anzeige |
 
-## Noch gebraucht: Bilder für 2.0.0
+## Bilder für 2.0.0
 
-Für drei der neuen Funktionen gibt es noch keine Aufnahmen. Bis sie da sind, zeigt die Seite an diesen Stellen den gelb
-gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspieler, der das Addon auch hat:
+Seit dem 12.12.2026 sind alle Bilder für 2.0.0 da: `procAlerts` (162819), `questCompare` (164124), `questMapRing`
+(163942) und `questLogTrack` (163950). Die Seite zeigt keine Platzhalter mehr.
 
-1. **`questCompare`: das Fenster „Quest-Abgleich“** (`/fqp compare`). Schön wäre eine Gruppe mit ein paar
-   Unterschieden: Fortschritt wie „3/8“, ein „Fertig“, ein rotes Kreuz für eine fehlende Quest. Nur das Fenster
-   genügt, die Namen der Mitspieler stehen dort als Spaltenköpfe und werden beim Aufbereiten unkenntlich gemacht.
-   Bitte im neuen, breiteren Layout aufnehmen: Umschalter „Nur Unterschiede“ / „Alle Quests“ rechts in der
-   Titelleiste, Legende unten mit „Schon abgegeben“ (grauer Haken). Ein erster Screenshot zeigt noch das alte Layout
-   und wird nicht verwendet.
-2. **`questMapRing`: die Weltkarte mit dem pulsierenden goldenen Ring** um eine Quest aus dem Gruppenfenster.
-   Ein Ausschnitt der Karte mit dem Ring und ein wenig Umgebung reicht.
-3. **`questLogTrack`: das Questlog mit den Questdetails und den Knöpfen „Für die Gruppe verfolgen“ und „Für die
-   Gruppe teilen“.** Beide sitzen nebeneinander in der Kopfzeile der Questdetails; die Kopfzeile mit etwas Text darunter
-   genügt. Schön wäre ein Questlog, das breit genug für die langen Beschriftungen ist (sonst stehen dort die Kurzformen
-   „Verfolgen“ / „Teilen“).
+Schöner wäre noch:
 
-`procAlerts` ist seit dem 12.12.2026 da (Aufnahme 162819).
-
-Die Seitenverhältnisse der drei fehlenden Bilder in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10,
-4:3) und werden mit den echten Bildern angepasst.
+- **`questCompare` mit Unterschieden:** Die Aufnahme zeigt „0 fehlen jemandem“, also keine roten Kreuze. Eine Gruppe,
+  in der jemandem eine Quest fehlt, zeigt besser, wozu das Fenster da ist.
+- **`questLogTrack` mit breiterem Questlog:** Die Aufnahme zeigt die Kurzformen „Verfolgen“ / „Teilen“. Ist das
+  Questlog breit genug, stehen dort „Für die Gruppe verfolgen“ / „Für die Gruppe teilen“, wie im Text der Seite.
 
 Für das Startbild (`src/assets/ingame/screen-top.webp`): der obere Bildschirmrand aus
 `WoWScrnShot_112726_195649.jpg` (Sturmwind), mittig auf das Info-Panel zugeschnitten. Das Panel bleibt scharf, die

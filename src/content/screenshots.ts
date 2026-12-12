@@ -25,7 +25,7 @@ export const shotIds = [
   'minimap',
   'options',
   'moveMode',
-  // Coming with 2.0.0. procAlerts has its image; the other three have none yet (see SCREENSHOTS.md), their ratios are guesses.
+  // New with 2.0.0
   'questCompare',
   'questMapRing',
   'questLogTrack',
@@ -54,9 +54,9 @@ export const shotRatio: Record<ShotId, number> = {
   minimap: optionsWindow,
   options: optionsWindow,
   moveMode: 1600 / 1059,
-  questCompare: 4 / 3,
-  questMapRing: 16 / 10,
-  questLogTrack: 4 / 3,
+  questCompare: 1125 / 1155,
+  questMapRing: 1600 / 1106,
+  questLogTrack: 990 / 993,
   procAlerts: 1440 / 810,
 }
 
