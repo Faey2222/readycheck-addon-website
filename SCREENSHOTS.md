@@ -89,6 +89,9 @@ Versionszeile:
 Sobald 2.0.0 im Spiel läuft, diese Fenster neu aufnehmen (gern gleich im englischen Client, siehe unten). Nicht
 betroffen sind das Startbild, `xpRings`, `together`, `togetherTurnIn`, `radar` und `moveMode`.
 
+Für `xpMinimap`: Das Vorschaubild „EP als Ring um die Minimap“ erscheint ab 2.0.0 nur, wenn bei „Wo“ der Ring
+gewählt ist, und dann direkt unter dieser Auswahl. Für die neue Aufnahme also den Ring wählen.
+
 ## Was noch schöner wäre (optional)
 
 Die Optionsfenster zeigen den deutschen Client; die Seite weist in allen anderen Sprachen darauf hin. Wenn du
