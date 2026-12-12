@@ -69,6 +69,19 @@ sie automatisch. Hat das neue Bild ein anderes Seitenverhältnis, in `src/conten
 den Wert anpassen (Breite / Höhe). Zeigt es etwas anderes, den Alt-Text in allen Sprachdateien unter `shots.alt`
 anpassen. Fehlt eine Datei, zeigt die Seite einen gelb gestrichelten Platzhalter mit dem erwarteten Dateinamen.
 
+## Vorgemerkt: altes Logo und alter Name in den Optionsfenstern
+
+Seit 1.9.0 zeigt das Addon das neue Readycheck-Emblem (Kompass-Ring mit Haken) als Icon, Minimap-Knopf,
+Fensterporträt und Logo in den Einstellungen. Die zwölf Aufnahmen des Optionsfensters stammen noch aus 1.8 und
+zeigen oben links das alte „Forever QoL Panel“-Logo, in der Titelleiste „Forever QoL Panel“ und unten die alte
+Versionszeile:
+
+`panelOptions`, `panelElements`, `xpMinimap`, `warningsBuffs`, `warningsConsumables`, `lootWeights`,
+`lootOptimizer`, `questMarkers`, `actionButtons`, `tooltip`, `minimap`, `options`
+
+Sobald 1.9.0 im Spiel läuft, diese Fenster neu aufnehmen (gern gleich im englischen Client, siehe unten). Nicht
+betroffen sind das Startbild, `xpRings`, `together`, `togetherTurnIn`, `radar` und `moveMode`.
+
 ## Was noch schöner wäre (optional)
 
 Die Optionsfenster zeigen den deutschen Client; die Seite weist in allen anderen Sprachen darauf hin. Wenn du
