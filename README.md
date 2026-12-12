@@ -68,6 +68,9 @@ stammen und wie man sie neu erzeugt, steht in [SCREENSHOTS.md](SCREENSHOTS.md). 
 
 In `src/config.ts`:
 
+- `links.darkmoonArcade` – CurseForge-Seite von Darkmoon Arcade für den Abschnitt „Von den Machern von Darkmoon
+  Arcade“ vor dem Footer. Das Logo (`src/assets/brand/darkmoon-arcade.webp`) ist aus `art/darkmoon_logo.png` des
+  Darkmoon-Repos verkleinert, also dasselbe handgemachte Logo wie auf CurseForge.
 - Einen Discord-Bereich gibt es vorerst nicht (Ben, 12.12.2026: zu wenige Nutzer für einen eigenen Server). Er
   wurde mit Commit „Discord von der Seite genommen“ entfernt und lässt sich von dort zurückholen.
 - `legal.imprint` / `legal.privacy` – **noch leer.** Für eine Website aus Deutschland ist ein Impressum in aller Regel

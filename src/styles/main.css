@@ -1764,6 +1764,72 @@ main:focus {
   margin: 0;
 }
 
+/* ---------- from the makers of ---------- */
+
+.makers {
+  padding-top: 0;
+}
+
+.makers__card {
+  display: grid;
+  grid-template-columns: minmax(0, 380px) 1fr;
+  align-items: center;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  padding: clamp(1.6rem, 4vw, 2.6rem) clamp(1.6rem, 4vw, 3rem);
+  border: 1px solid rgba(201, 162, 92, 0.28);
+  border-radius: var(--r);
+  background:
+    radial-gradient(ellipse at 15% 50%, rgba(241, 143, 21, 0.1), transparent 60%),
+    linear-gradient(135deg, #120d22, #0b0f1c);
+}
+
+.makers__logo {
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.makers__logo:hover {
+  transform: scale(1.02);
+}
+
+.makers__logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.5));
+}
+
+.makers__copy {
+  min-width: 0;
+}
+
+.makers__copy .btn {
+  white-space: normal;
+}
+
+.makers__copy h2 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+}
+
+.makers__copy p {
+  margin: 0 0 1.2rem;
+  max-width: 52ch;
+  color: var(--text-2);
+}
+
+@media (max-width: 760px) {
+  .makers__card {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    text-align: center;
+  }
+
+  .makers__logo {
+    max-width: 300px;
+  }
+}
+
 /* ---------- footer ---------- */
 
 .site-footer {

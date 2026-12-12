@@ -6,6 +6,7 @@ import { changelog, inLang } from '../content/changelog'
 import { shotRatio, type ShotId } from '../content/screenshots'
 import logo from '../assets/brand/Readycheck.svg'
 import checkmark from '../assets/brand/Checkmark.svg'
+import darkmoonLogo from '../assets/brand/darkmoon-arcade.webp'
 import { Gem, Icon, Reveal, SectionHead } from './ui'
 import { Shot } from './Shot'
 
@@ -292,6 +293,30 @@ export function Faq() {
             </Reveal>
           ))}
         </div>
+      </div>
+    </section>
+  )
+}
+
+/** "From the makers of Darkmoon Arcade": our other addon, with its logo and a link to CurseForge. */
+export function Makers() {
+  const { t } = useI18n()
+  return (
+    <section id="makers" className="section makers" aria-labelledby="makers-title">
+      <div className="container">
+        <Reveal className="makers__card">
+          <a className="makers__logo" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
+            <img src={darkmoonLogo} alt="Darkmoon Arcade" width="380" height="128" loading="lazy" />
+          </a>
+          <div className="makers__copy">
+            <h2 id="makers-title">{t.makers.title}</h2>
+            <p>{t.makers.text}</p>
+            <a className="btn btn--ghost" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
+              <Icon name="external" />
+              {t.makers.cta}
+            </a>
+          </div>
+        </Reveal>
       </div>
     </section>
   )

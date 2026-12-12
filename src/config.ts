@@ -13,6 +13,8 @@ export const site = {
     github: 'https://github.com/Faey2222/Forever-QoL-Panel',
     githubReleases: 'https://github.com/Faey2222/Forever-QoL-Panel/releases',
     githubIssues: 'https://github.com/Faey2222/Forever-QoL-Panel/issues',
+    /** Our other addon, shown as "From the makers of" (CurseForge project 1729191). */
+    darkmoonArcade: 'https://www.curseforge.com/wow/addons/darkmoon-arcade',
   },
 
   // TODO(Ben): Impressum und Datenschutz. Für eine Seite aus Deutschland ist ein Impressum meist Pflicht.

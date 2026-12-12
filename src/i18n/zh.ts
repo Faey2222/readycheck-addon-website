@@ -276,6 +276,11 @@ export const zh: Dict = {
   },
 
 
+  makers: {
+    title: '来自 Darkmoon Arcade 的制作者',
+    text: '不断扩充的精致小游戏合集，专为长途飞行打造：起飞时自动打开，显示剩余飞行时间，落地时自动暂停。',
+    cta: '在 CurseForge 上查看 Darkmoon Arcade',
+  },
   footer: {
     tagline: 'WoW: Forever 的便利插件。',
     disclaimer:

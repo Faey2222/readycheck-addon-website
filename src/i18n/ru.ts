@@ -288,6 +288,11 @@ export const ru: Dict = {
   },
 
 
+  makers: {
+    title: 'От создателей Darkmoon Arcade',
+    text: 'Растущая коллекция мини-игр для долгих перелётов: открывается при взлёте, показывает оставшееся время полёта и ставится на паузу при посадке.',
+    cta: 'Darkmoon Arcade на CurseForge',
+  },
   footer: {
     tagline: 'Quality of life для WoW: Forever.',
     disclaimer:
