@@ -56,6 +56,7 @@ export const de: Dict = {
     lead: 'Vom Info-Panel bis zum Feindradar. Alle Screenshots stammen aus dem Spiel.',
     shotsNote: '',
     newBadge: 'Neu',
+    betaBadge: 'Beta',
     soonBadge: 'Kommt mit {version}',
     items: [
       {
@@ -104,6 +105,7 @@ export const de: Dict = {
           'Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
           'Angenommene Quests werden sofort mit der Gruppe geteilt, wenn das Spiel es zulässt; Quests, die dir geteilt wurden, werden nicht weitergeteilt',
           'Quest-Gegenstände zum Benutzen stehen im Gruppenfenster vor deinen eigenen Quests, gerahmt wie die übrigen Gegenstände des Panels; ein Klick benutzt sie, Anzahl und Abklingzeit werden angezeigt',
+          { text: '„Gemeinsam abbrechen“: Bricht der Gruppenleiter im Questlog eine Quest ab, brechen die Mitglieder mit Readycheck sie ebenfalls ab, sofern sie sie haben. Jedes Mitglied wählt unter Zusammen questen › Teilen: „Fragen“ (Standard: ein Fenster empfiehlt es, mit „Quest abbrechen“ und „Behalten“), „Abbrechen“ (sofort, nach einem Kampf) oder „Behalten“. Lässt das Spiel das Addon eine Quest nicht selbst abbrechen, erscheint ebenfalls das Fenster. Der Leiter kann das Senden abschalten („Abbrechen als Leiter bricht für die Gruppe ab“)', beta: true },
         ],
         shots: ['togetherTurnIn', 'together'],
       },

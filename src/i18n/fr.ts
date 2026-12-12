@@ -55,6 +55,7 @@ export const fr: Dict = {
     lead: 'Du panneau d’infos au radar ennemi. Toutes les captures viennent du jeu.',
     shotsNote: 'Les captures montrent le client allemand ; dans le vôtre, l’addon parle votre langue.',
     newBadge: 'Nouveau',
+    betaBadge: 'Bêta',
     soonBadge: 'Avec la {version}',
     items: [
       {
@@ -103,6 +104,7 @@ export const fr: Dict = {
           'Les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
           'Les quêtes que vous acceptez sont aussitôt partagées avec le groupe quand le jeu le permet ; celles qu’on vous a partagées ne sont pas repartagées',
           'Les objets de quête à utiliser apparaissent devant vos propres quêtes dans la fenêtre du groupe, encadrés comme les autres objets du panneau ; un clic les utilise, avec quantité et temps de recharge',
+          { text: '« Abandonner ensemble » : quand le chef du groupe abandonne une quête dans le journal, les membres utilisant Readycheck l’abandonnent aussi, s’ils l’ont. Chaque membre choisit dans Quêtes en groupe › Partage : « Demander » (par défaut : une fenêtre le recommande, avec « Abandonner » et « Garder »), « Abandonner » (aussitôt, après un combat) ou « Garder ». Si le jeu ne laisse pas l’addon abandonner une quête lui-même, la fenêtre apparaît aussi. Le chef peut couper l’envoi (« Abandonner en tant que chef abandonne pour le groupe »)', beta: true },
         ],
         shots: ['togetherTurnIn', 'together'],
       },

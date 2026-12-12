@@ -21,6 +21,50 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.1.0',
+    date: '2026-12-13',
+    title: {
+      en: 'Abandoned together (Beta)',
+      de: 'Gemeinsam abbrechen (Beta)',
+      fr: 'Abandonner ensemble (Bêta)',
+      es: 'Abandonar juntos (Beta)',
+      ru: 'Отменять вместе (Бета)',
+      zh: '一起放弃（测试版）',
+    },
+    items: {
+      en: [
+        'When the group leader abandons a quest in the quest log, the members using Readycheck abandon it too, if they have it',
+        'Each member chooses under Questing together › Sharing: “Ask” (default, a window with “Abandon quest” and “Keep”), “Abandon” (at once, after a fight) or “Keep”; if the game does not let the addon abandon it, the window appears',
+        'The leader can switch the sending off: “Abandoning as leader abandons for the group”',
+      ],
+      de: [
+        'Bricht der Gruppenleiter im Questlog eine Quest ab, brechen die Mitglieder mit Readycheck sie ebenfalls ab, sofern sie sie haben',
+        'Jedes Mitglied wählt unter Zusammen questen › Teilen: „Fragen“ (Standard, ein Fenster mit „Quest abbrechen“ und „Behalten“), „Abbrechen“ (sofort, nach einem Kampf) oder „Behalten“; lässt das Spiel das Addon nicht selbst abbrechen, erscheint das Fenster',
+        'Der Leiter kann das Senden abschalten: „Abbrechen als Leiter bricht für die Gruppe ab“',
+      ],
+      fr: [
+        'Quand le chef du groupe abandonne une quête dans le journal, les membres utilisant Readycheck l’abandonnent aussi, s’ils l’ont',
+        'Chaque membre choisit dans Quêtes en groupe › Partage : « Demander » (par défaut, une fenêtre avec « Abandonner » et « Garder »), « Abandonner » (aussitôt, après un combat) ou « Garder » ; si le jeu ne laisse pas l’addon l’abandonner, la fenêtre apparaît',
+        'Le chef peut couper l’envoi : « Abandonner en tant que chef abandonne pour le groupe »',
+      ],
+      es: [
+        'Cuando el líder del grupo abandona una misión en el registro, los miembros con Readycheck también la abandonan, si la tienen',
+        'Cada miembro elige en Misiones en grupo › Compartir: «Preguntar» (por defecto, una ventana con «Abandonar» y «Conservar»), «Abandonar» (al instante, tras un combate) o «Conservar»; si el juego no deja que el addon la abandone, aparece la ventana',
+        'El líder puede desactivar el envío: «Abandonar como líder abandona para el grupo»',
+      ],
+      ru: [
+        'Когда лидер группы отменяет задание в журнале, участники с Readycheck тоже его отменяют, если оно у них есть',
+        'Каждый участник выбирает в разделе «Задания вместе» › «Передача»: «Спросить» (по умолчанию, окно с кнопками «Отменить» и «Оставить»), «Отменить» (сразу, после боя) или «Оставить»; если игра не позволит аддону отменить задание, появится окно',
+        'Лидер может отключить отправку: «Отказ лидера отменяет задание у группы»',
+      ],
+      zh: [
+        '队长在任务日志中放弃任务时，使用 Readycheck 的队员如果也有该任务，也会放弃',
+        '每位队员在“组队任务 › 共享”中选择：“询问”（默认，弹出带“放弃任务”和“保留”的窗口）、“放弃”（立即，战斗后）或“保留”；若游戏不允许插件放弃，则弹出窗口',
+        '队长可以关闭发送：“队长放弃任务时全队放弃”',
+      ],
+    },
+  },
+  {
     version: '2.0.1',
     date: '2026-12-12',
     title: {

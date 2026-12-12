@@ -128,9 +128,15 @@ export function Features() {
                 <h3 id={`feature-${f.id}-title`}>{f.title}</h3>
                 <p className="feature__text">{f.text}</p>
                 <ul className="bullets">
-                  {f.bullets.map((b) => (
-                    <li key={b}>{b}</li>
-                  ))}
+                  {f.bullets.map((b) =>
+                    typeof b === 'string' ? (
+                      <li key={b}>{b}</li>
+                    ) : (
+                      <li key={b.text}>
+                        <span className="badge badge--beta">{t.features.betaBadge}</span> {b.text}
+                      </li>
+                    ),
+                  )}
                 </ul>
               </Reveal>
               <FeatureMedia shots={f.shots as ShotId[]} />

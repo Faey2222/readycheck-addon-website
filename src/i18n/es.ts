@@ -55,6 +55,7 @@ export const es: Dict = {
     lead: 'Del panel de información al radar de enemigos. Todas las capturas son del juego.',
     shotsNote: 'Las capturas muestran el cliente alemán; en el tuyo, el addon habla tu idioma.',
     newBadge: 'Nuevo',
+    betaBadge: 'Beta',
     soonBadge: 'Con la {version}',
     items: [
       {
@@ -103,6 +104,7 @@ export const es: Dict = {
           'Las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
           'Las misiones que aceptas se comparten al instante con el grupo cuando el juego lo permite; las que te compartieron no se vuelven a compartir',
           'Los objetos de misión para usar aparecen delante de tus propias misiones en la ventana del grupo, enmarcados como los demás objetos de la barra; un clic los usa, con cantidad y tiempo de reutilización',
+          { text: '«Abandonar juntos»: cuando el líder del grupo abandona una misión en el registro, los miembros con Readycheck también la abandonan, si la tienen. Cada miembro elige en Misiones en grupo › Compartir: «Preguntar» (por defecto: una ventana lo recomienda, con «Abandonar» y «Conservar»), «Abandonar» (al instante, tras un combate) o «Conservar». Si el juego no deja que el addon abandone una misión por sí mismo, también aparece la ventana. El líder puede desactivar el envío («Abandonar como líder abandona para el grupo»)', beta: true },
         ],
         shots: ['togetherTurnIn', 'together'],
       },

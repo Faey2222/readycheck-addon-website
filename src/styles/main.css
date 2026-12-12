@@ -350,6 +350,18 @@ main:focus {
   height: 0.45rem;
 }
 
+.badge--beta {
+  color: #ffc58a;
+  background: rgba(255, 128, 0, 0.12);
+  border: 1px solid rgba(255, 128, 0, 0.45);
+}
+
+.bullets .badge--beta {
+  margin-right: 0.15rem;
+  padding: 0 0.45rem;
+  font-size: 0.66rem;
+}
+
 .badge--latest {
   color: #cfe9ff;
   background: rgba(25, 163, 222, 0.14);

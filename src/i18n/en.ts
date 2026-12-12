@@ -56,6 +56,7 @@ export const en = {
     lead: 'From the info panel to the enemy radar. All screenshots are taken in the game.',
     shotsNote: 'The screenshots show the German game client; in yours, the addon speaks your language.',
     newBadge: 'New',
+    betaBadge: 'Beta',
     soonBadge: 'Coming in {version}',
     items: [
       {
@@ -104,6 +105,7 @@ export const en = {
           'The group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
           'Quests you accept are shared with the group at once when the game allows it; quests shared to you are not passed on',
           'Quest items to use sit in front of your own quests in the group window, framed like the panel’s other items; a click uses them, with count and cooldown shown',
+          { text: '“Abandoned together”: when the group leader abandons a quest in the quest log, the members using Readycheck abandon it too, if they have it. Each member chooses under Questing together › Sharing: “Ask” (default: a window recommends it, with “Abandon quest” and “Keep”), “Abandon” (at once, after a fight) or “Keep”. Should the game not let the addon abandon a quest by itself, the window appears too. The leader can switch the sending off (“Abandoning as leader abandons for the group”)', beta: true },
         ],
         shots: ['togetherTurnIn', 'together'],
       },
