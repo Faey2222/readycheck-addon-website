@@ -174,7 +174,7 @@ export const fr: Dict = {
           'Un meilleur objet ramassé ? Une fenêtre propose de l’équiper et explique pourquoi',
           'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
           'Profils, pondérations et plafond de toucher réglables, partageables par export',
-          'Avec la 2.0.0 : « Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés et supprimés aussitôt. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
+          'Avec la 2.0.0 : « Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés et un bouton en haut de l’écran propose de les supprimer (« Supprimer 2x Étoffe de lin »), jamais ce que vous aviez déjà. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
           'Avec la 2.0.0 : en groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
         ],
         shots: ['lootWeights', 'lootOptimizer'],

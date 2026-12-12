@@ -175,7 +175,7 @@ export const de: Dict = {
           'Besseres Teil gelootet? Ein Fenster bietet das Anlegen an und sagt, warum',
           'Taschen voll? Readycheck sagt dir, was sich zu behalten lohnt',
           'Profile, Gewichtungen und Trefferobergrenze anpassbar, teilbar per Export',
-          'Kommt mit 2.0.0: „Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben und sofort gelöscht. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
+          'Kommt mit 2.0.0: „Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein Knopf oben am Bildschirm bietet das Löschen an („2x Leinenstoff löschen“), nie das, was du vorher schon hattest. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
           'Kommt mit 2.0.0: In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
