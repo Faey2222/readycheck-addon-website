@@ -114,7 +114,7 @@ export const fr: Dict = {
         bullets: [
           'Les quêtes qui manquent à quelqu’un viennent en premier ; au choix « Différences seulement » ou « Toutes les quêtes »',
           'Un clic sur une ligne partage la quête avec tous ceux à qui elle manque',
-          'Sur la carte du monde, les quêtes du groupe reçoivent un anneau doré pulsant ; quand les détails d’une quête sont ouverts, seule celle-ci brille',
+          'Sur la carte du monde, les quêtes du groupe reçoivent un repère doré au choix parmi quatre styles : anneau pulsant, ondes, flèche ou discret ; quand les détails d’une quête sont ouverts, seule celle-ci brille',
           'À ouvrir depuis la barre de titre de la fenêtre du groupe, le menu de l’élément du panneau ou avec /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],

@@ -115,7 +115,7 @@ export const en = {
         bullets: [
           'Quests someone lacks come first; switch between “Only differences” and “All quests”',
           'A click on a row shares the quest with everyone who lacks it',
-          'On the world map the group’s quests get a pulsing golden ring; with a quest’s details open, only that one glows',
+          'On the world map the group’s quests get a golden marker in one of four looks: pulsing ring, waves, arrow or subtle; with a quest’s details open, only that one glows',
           'Open it from the group window’s title bar, the panel element’s menu or with /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],

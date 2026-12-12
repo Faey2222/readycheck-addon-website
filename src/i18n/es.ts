@@ -114,7 +114,7 @@ export const es: Dict = {
         bullets: [
           'Las misiones que le faltan a alguien van primero; a elegir «Solo diferencias» o «Todas las misiones»',
           'Un clic en una fila comparte la misión con todos los que no la tienen',
-          'En el mapa del mundo, las misiones del grupo reciben un anillo dorado pulsante; con los detalles de una misión abiertos, solo brilla esa',
+          'En el mapa del mundo, las misiones del grupo reciben un marcador dorado con cuatro estilos a elegir: anillo pulsante, ondas, flecha o discreto; con los detalles de una misión abiertos, solo brilla esa',
           'Se abre desde la barra de título de la ventana del grupo, el menú del elemento de la barra o con /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],

@@ -115,7 +115,7 @@ export const de: Dict = {
         bullets: [
           'Quests, die jemandem fehlen, stehen oben; umschaltbar zwischen „Nur Unterschiede“ und „Alle Quests“',
           'Ein Klick auf eine Zeile teilt die Quest mit allen, denen sie fehlt',
-          'Auf der Weltkarte bekommen die Gruppen-Quests einen pulsierenden goldenen Ring; sind die Details einer Quest offen, leuchtet nur diese',
+          'Auf der Weltkarte bekommen die Gruppen-Quests eine goldene Markierung in einem von vier Looks: pulsierender Ring, Wellen, Pfeil oder dezent; sind die Details einer Quest offen, leuchtet nur diese',
           'Öffnen über die Titelleiste des Gruppenfensters, das Menü des Panel-Elements oder /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],
