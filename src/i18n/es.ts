@@ -69,7 +69,7 @@ export const es: Dict = {
           'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
           'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
           'Un menú de addons que reúne todos los botones del minimapa',
-          'Con la 1.9.0: el esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
+          'Con la 2.0.0: el esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -100,7 +100,7 @@ export const es: Dict = {
           'Un sonido cuando todos han terminado, y una nota junto al que da la misión cuando alguien ya la entregó',
           'PE del grupo: nivel, barra de PE, espacio libre y munición de todos',
           'En su propia ventana o en lugar de los objetivos de misión del juego',
-          'Con la 1.9.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
+          'Con la 2.0.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -140,7 +140,7 @@ export const es: Dict = {
         text:
           'Beneficios de clase que faltan, beneficios a punto de acabar, comida, frascos, beneficios de arma, saco de dormir y munición. Cada tipo tiene su propio sonido, calla en las ciudades si quieres y aparece donde y como tú digas.',
         bullets: [
-          'Con la 1.9.0: un elemento de la barra con icono y un número rojo, y debajo la lista de lo que falta; avisos en el centro de la pantalla, en la barra o en ambos sitios',
+          'Con la 2.0.0: un elemento de la barra con icono y un número rojo, y debajo la lista de lo que falta; avisos en el centro de la pantalla, en la barra o en ambos sitios',
           '¿Un cazador del grupo con poca munición? Todos reciben una nota',
           'Un recordatorio antes de que acabe el beneficio del saco de dormir',
         ],
@@ -158,7 +158,8 @@ export const es: Dict = {
           'Abrumar, Revancha, Estocada, Contraataque y Mordedura de mangosta tras esquivar o parar',
           'Chamanes: Arma vorágine se construye con cada acumulación, muestra el tiempo restante (o, si quieres, las acumulaciones) y hace brillar Descarga de relámpagos y Cadena de relámpagos con 5',
           'Un sonido en cuanto aparece un proc, también en combate; Arma vorágine solo suena con la carga completa',
-          'Cada proc se activa por separado; posición, tamaño, opacidad, latido, cuenta atrás y sonido ajustables',
+          'Se configura con mosaicos, uno por proc con su imagen: un clic lo activa o desactiva, el botón de debajo elige dónde aparece',
+          'Tamaño, opacidad, latido y cuenta atrás ajustables',
         ],
         shots: ['procAlerts'],
       },
@@ -207,7 +208,7 @@ export const es: Dict = {
         },
         {
           title: 'Opciones y asistente',
-          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 1.9.0, las opciones se abren en una página para tu clase, llevan como el asistente el marco del panel con el nuevo emblema y muestran con capturas lo que hace cada ajuste.',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 2.0.0, las opciones se abren en una página para tu clase y muestran con capturas lo que hace cada ajuste. Un breve recorrido de configuración cubre seis temas con ajustes predefinidos (Sencillo, Recomendado, Todo activado), y tras una actualización una ventana muestra primero lo importante, con capturas.',
           shot: 'options',
         },
         {
@@ -278,7 +279,7 @@ export const es: Dict = {
       },
       {
         q: '¿El addon tenía otro nombre?',
-        a: 'Sí, hasta ahora se llamaba «Forever QoL Panel». A partir de la 1.9.0 se llama «Readycheck – Quality of Life Tools», en el chat simplemente Readycheck. La carpeta, los ajustes y el comando /fqp no cambian, así que una actualización conserva todo lo que hayas configurado.',
+        a: 'Sí, hasta ahora se llamaba «Forever QoL Panel». A partir de la 2.0.0 se llama «Readycheck – Quality of Life Tools», en el chat simplemente Readycheck. La carpeta, los ajustes y el comando /fqp no cambian, así que una actualización conserva todo lo que hayas configurado.',
       },
       {
         q: '¿Tengo que usar todas las funciones?',

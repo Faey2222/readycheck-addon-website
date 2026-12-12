@@ -34,12 +34,12 @@ Braucht Python mit Pillow (`pip install pillow`). Das Skript liest aus
 | `minimap` | 14 | Kachel „Minimap“ |
 | `options` | 02 | Kachel „Optionen & Assistent“ |
 | `moveMode` | 40 | Kachel „Verschiebemodus“ |
-| `questCompare` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
-| `questMapRing` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
-| `questLogTrack` | **fehlt noch** (ab 1.9.0) | Kachel „Questlog“ |
-| `procAlerts` | **fehlt noch** (ab 1.9.0) | Proc-Anzeige |
+| `questCompare` | **fehlt noch** (ab 2.0.0) | Quest-Abgleich |
+| `questMapRing` | **fehlt noch** (ab 2.0.0) | Quest-Abgleich |
+| `questLogTrack` | **fehlt noch** (ab 2.0.0) | Kachel „Questlog“ |
+| `procAlerts` | **fehlt noch** (ab 2.0.0) | Proc-Anzeige |
 
-## Noch gebraucht: Bilder für 1.9.0
+## Noch gebraucht: Bilder für 2.0.0
 
 Für die neuen Funktionen gibt es noch keine Aufnahmen. Bis sie da sind, zeigt die Seite an diesen Stellen den gelb
 gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspieler, der das Addon auch hat:
@@ -76,7 +76,7 @@ anpassen. Fehlt eine Datei, zeigt die Seite einen gelb gestrichelten Platzhalter
 
 ## Vorgemerkt: altes Logo und alter Name in den Optionsfenstern
 
-Seit 1.9.0 zeigt das Addon das neue Readycheck-Emblem (Kompass-Ring mit Haken) als Icon, Minimap-Knopf,
+Seit 2.0.0 zeigt das Addon das neue Readycheck-Emblem (Kompass-Ring mit Haken) als Icon, Minimap-Knopf,
 Fensterporträt und Logo in den Einstellungen. Die zwölf Aufnahmen des Optionsfensters stammen noch aus 1.8 und
 zeigen oben links das alte „Forever QoL Panel“-Logo, in der Titelleiste „Forever QoL Panel“ und unten die alte
 Versionszeile:
@@ -84,7 +84,7 @@ Versionszeile:
 `panelOptions`, `panelElements`, `xpMinimap`, `warningsBuffs`, `warningsConsumables`, `lootWeights`,
 `lootOptimizer`, `questMarkers`, `actionButtons`, `tooltip`, `minimap`, `options`
 
-Sobald 1.9.0 im Spiel läuft, diese Fenster neu aufnehmen (gern gleich im englischen Client, siehe unten). Nicht
+Sobald 2.0.0 im Spiel läuft, diese Fenster neu aufnehmen (gern gleich im englischen Client, siehe unten). Nicht
 betroffen sind das Startbild, `xpRings`, `together`, `togetherTurnIn`, `radar` und `moveMode`.
 
 ## Was noch schöner wäre (optional)
@@ -93,7 +93,7 @@ Die Optionsfenster zeigen den deutschen Client; die Seite weist in allen anderen
 irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 
 - **Englischer Client** für die Optionsfenster (Englisch ist die Hauptsprache der Seite).
-- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 1.9.0) die aufgeklappte Liste am
+- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 2.0.0) die aufgeklappte Liste am
   Panel, statt der Optionsseite.
 - **Loot-Fenster** „Besseres Teil gefunden“ mit Begründung.
 - **Tooltip im Spiel** mit Verkaufspreis, Anzahl über alle Charaktere und Entzauberungs-Info.

@@ -70,7 +70,7 @@ export const en = {
           'Zone and coordinates, experience per hour, clock and server time',
           'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
           'An addon menu that collects every minimap button',
-          'Coming in 1.9.0: the colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
+          'Coming in 2.0.0: the colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -101,7 +101,7 @@ export const en = {
           'A sound when everyone is done, and a note at the quest giver when someone has already turned in',
           'Group XP: everyone’s level, XP bar, free bag slots and ammunition',
           'As its own window or in place of the game’s quest objectives',
-          'Coming in 1.9.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
+          'Coming in 2.0.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -141,7 +141,7 @@ export const en = {
         text:
           'Missing class buffs, buffs about to run out, food, flasks, weapon buffs, the sleeping bag and ammunition. Each kind has its own sound, stays quiet in cities if you like, and shows up where and how you want.',
         bullets: [
-          'Coming in 1.9.0: a panel element with an icon and a red count, and below it a list of what is missing; warnings then show in the middle of the screen, in the panel or both',
+          'Coming in 2.0.0: a panel element with an icon and a red count, and below it a list of what is missing; warnings then show in the middle of the screen, in the panel or both',
           'A hunter in your group low on ammo? Everyone gets a note',
           'A reminder before the sleeping bag’s buff runs out',
         ],
@@ -159,7 +159,8 @@ export const en = {
           'Overpower, Revenge, Riposte, Counterattack and Mongoose Bite after a dodge or parry',
           'Shamans: Maelstrom Weapon builds up with every stack, shows the time left (or the stacks, if you like) and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
           'A sound the moment a proc is up, in combat too; Maelstrom Weapon only sounds once fully charged',
-          'Each proc on or off; place, size, opacity, pulse, countdown and sound adjustable',
+          'Set up as tiles, one per proc with its picture: a click switches it on or off, the button below picks where it shows',
+          'Size, opacity, pulse and countdown adjustable',
         ],
         shots: ['procAlerts'],
       },
@@ -208,7 +209,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 1.9.0 the options open on a start page for your class, wear the panel’s frame with the new emblem like the wizard, and show screenshots of what a setting does.',
+          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
           shot: 'options',
         },
         {
@@ -279,7 +280,7 @@ export const en = {
       },
       {
         q: 'Did the addon have another name?',
-        a: 'Yes, until now it was called “Forever QoL Panel”. From 1.9.0 its name is “Readycheck – Quality of Life Tools”, Readycheck for short in the chat. Folder, settings and the /fqp command stay the same, so an update keeps everything you have set up.',
+        a: 'Yes, until now it was called “Forever QoL Panel”. From 2.0.0 its name is “Readycheck – Quality of Life Tools”, Readycheck for short in the chat. Folder, settings and the /fqp command stay the same, so an update keeps everything you have set up.',
       },
       {
         q: 'Do I have to use every feature?',

@@ -25,7 +25,7 @@ export const shotIds = [
   'minimap',
   'options',
   'moveMode',
-  // Coming with 1.9.0; no screenshot yet (see SCREENSHOTS.md). Ratios are guesses until the images exist.
+  // Coming with 2.0.0; no screenshot yet (see SCREENSHOTS.md). Ratios are guesses until the images exist.
   'questCompare',
   'questMapRing',
   'questLogTrack',

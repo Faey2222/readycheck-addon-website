@@ -70,7 +70,7 @@ export const de: Dict = {
           'Zone und Koordinaten, Erfahrung pro Stunde, Uhrzeit und Serverzeit',
           'Ruhestein, Aufspüren, Post, WIM, Latenz, Bildrate, Stoppuhr',
           'Ein Addon-Menü, das alle Minimap-Buttons einsammelt',
-          'Kommt mit 1.9.0: das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
+          'Kommt mit 2.0.0: das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -101,7 +101,7 @@ export const de: Dict = {
           'Ein Ton, wenn alle fertig sind, und ein Hinweis beim Questgeber, wenn jemand schon abgegeben hat',
           'EP der Gruppe: Stufe, EP-Leiste, freie Taschenplätze und Munition aller',
           'Als eigenes Fenster oder an der Stelle der Questziele des Spiels',
-          'Kommt mit 1.9.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
+          'Kommt mit 2.0.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -141,7 +141,7 @@ export const de: Dict = {
         text:
           'Fehlende Klassenbuffs, auslaufende Buffs, Essen, Fläschchen, Waffenbuffs, Schlafsack und Munition. Jede Art hat ihren eigenen Ton, schweigt in Städten auf Wunsch und erscheint, wo und wie du willst.',
         bullets: [
-          'Kommt mit 1.9.0: ein Panel-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, im Panel oder an beiden Orten',
+          'Kommt mit 2.0.0: ein Panel-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, im Panel oder an beiden Orten',
           'Jäger in der Gruppe knapp an Munition? Alle bekommen einen Hinweis',
           'Erinnerung, bevor der Buff des Schlafsacks ausläuft',
         ],
@@ -159,7 +159,8 @@ export const de: Dict = {
           'Überwältigen, Rache, Riposte, Gegenangriff und Mungobiss nach Ausweichen oder Parieren',
           'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Restzeit (oder wahlweise die Stapel) und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
           'Ein Ton, sobald ein Proc da ist, auch im Kampf; Waffe des Mahlstroms erklingt erst bei voller Ladung',
-          'Jeder Proc einzeln an oder aus; Ort, Größe, Deckkraft, Pulsieren, Countdown und Ton einstellbar',
+          'Eingerichtet als Kacheln, eine pro Proc mit seinem Bild: Ein Klick schaltet ihn an oder aus, der Knopf darunter wählt, wo er erscheint',
+          'Größe, Deckkraft, Pulsieren und Countdown einstellbar',
         ],
         shots: ['procAlerts'],
       },
@@ -208,7 +209,7 @@ export const de: Dict = {
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 1.9.0 öffnen die Optionen mit einer Startseite für deine Klasse, tragen wie der Assistent den Rahmen des Panels mit dem neuen Emblem und zeigen per Screenshot, was eine Einstellung bewirkt.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
           shot: 'options',
         },
         {
@@ -279,7 +280,7 @@ export const de: Dict = {
       },
       {
         q: 'Hieß das Addon früher anders?',
-        a: 'Ja, bisher hieß es „Forever QoL Panel“. Ab 1.9.0 heißt es „Readycheck – Quality of Life Tools“, im Chat kurz Readycheck. Ordner, Einstellungen und der Befehl /fqp bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
+        a: 'Ja, bisher hieß es „Forever QoL Panel“. Ab 2.0.0 heißt es „Readycheck – Quality of Life Tools“, im Chat kurz Readycheck. Ordner, Einstellungen und der Befehl /fqp bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
       },
       {
         q: 'Muss ich alle Funktionen nutzen?',
