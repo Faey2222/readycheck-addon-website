@@ -69,6 +69,7 @@ export const es: Dict = {
           'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
           'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
           'Un menú de addons que reúne todos los botones del minimapa',
+          'Con la 1.9.0: el esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -190,7 +191,7 @@ export const es: Dict = {
         },
         {
           title: 'Opciones y asistente',
-          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae.',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 1.9.0, las opciones y el asistente llevan el marco del panel con el nuevo emblema.',
           shot: 'options',
         },
         {

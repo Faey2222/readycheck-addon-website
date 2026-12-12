@@ -6,7 +6,7 @@ export const de: Dict = {
   meta: {
     title: 'Readycheck – Quality of Life Tools für WoW: Forever',
     description:
-      'Readycheck ist das All-in-one-Addon für WoW: Forever: Info-Leiste mit EP-Leiste, Zusammen questen, Feindradar, Warnungen, Loot-Optimierer und mehr, im Look des Spiels. Kostenlos, in 6 Sprachen.',
+      'Readycheck ist das All-in-one-Addon für WoW: Forever: Info-Panel mit EP-Leiste, Zusammen questen, Feindradar, Warnungen, Loot-Optimierer und mehr, im Look des Spiels. Kostenlos, in 6 Sprachen.',
   },
 
   nav: {
@@ -27,7 +27,7 @@ export const de: Dict = {
     titleA: 'Alles im Blick.',
     titleB: 'Bereit für jeden Pull.',
     lead:
-      'Eine schlanke Leiste mit allem, was du sehen willst, eine EP-Leiste, die deine fertigen Quests kennt, und Dutzende Helfer fürs Questen, Looten und Gruppenspiel. Gebaut, als gehörte es zum Spiel.',
+      'Ein schlankes Panel mit allem, was du sehen willst, eine EP-Leiste, die deine fertigen Quests kennt, und Dutzende Helfer fürs Questen, Looten und Gruppenspiel. Gebaut, als gehörte es zum Spiel.',
     ctaDownload: 'Auf CurseForge laden',
     ctaGithub: 'GitHub Releases',
     version: 'Version {version}',
@@ -37,7 +37,7 @@ export const de: Dict = {
     formerly: 'früher „{name}“',
     strip: 'Echter Screenshot aus dem Spiel',
     stripAlt:
-      'Die Info-Leiste von Readycheck im Spiel: PvP-Status, Ruhestein, Ehre, Haltbarkeit, Zone, Koordinaten, Gold, Taschenplätze, Seelensplitter, Uhrzeit, Post und Addon-Menü, darunter die EP-Leiste',
+      'Das Info-Panel von Readycheck im Spiel: PvP-Status, Ruhestein, Ehre, Haltbarkeit, Zone, Koordinaten, Gold, Taschenplätze, Seelensplitter, Uhrzeit, Post und Addon-Menü, darunter die EP-Leiste',
   },
 
   intro: {
@@ -53,23 +53,24 @@ export const de: Dict = {
 
   features: {
     title: 'Funktionen',
-    lead: 'Von der Info-Leiste bis zum Feindradar. Alle Screenshots stammen aus dem Spiel.',
+    lead: 'Vom Info-Panel bis zum Feindradar. Alle Screenshots stammen aus dem Spiel.',
     shotsNote: '',
     newBadge: 'Neu',
     soonBadge: 'Kommt mit {version}',
     items: [
       {
         id: 'panel',
-        kicker: 'Info-Leiste',
-        title: 'Alles Wichtige in einer Leiste',
+        kicker: 'Info-Panel',
+        title: 'Alles Wichtige in einem Panel',
         text:
-          'Eine dünne Leiste am oberen oder unteren Bildschirmrand, im Look des Spiels. Stil, Randfarbe und Trenner wählst du selbst, ebenso die Elemente und ihre Reihenfolge. Per Rechtsklick erreichst du alles.',
+          'Ein dünnes Panel am oberen oder unteren Bildschirmrand, im Look des Spiels. Stil, Randfarbe und Trenner wählst du selbst, ebenso die Elemente und ihre Reihenfolge. Per Rechtsklick erreichst du alles.',
         bullets: [
           'Gold und Gold dieser Sitzung, mit allen Charakteren im Tooltip',
           'Taschen- und Materialplätze, Munition, Seelensplitter, Haltbarkeit',
           'Zone und Koordinaten, Erfahrung pro Stunde, Uhrzeit und Serverzeit',
           'Ruhestein, Aufspüren, Post, WIM, Latenz, Bildrate, Stoppuhr',
           'Ein Addon-Menü, das alle Minimap-Buttons einsammelt',
+          'Kommt mit 1.9.0: das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -115,7 +116,7 @@ export const de: Dict = {
           'Quests, die jemandem fehlen, stehen oben; umschaltbar zwischen „Nur Unterschiede“ und „Alle Quests“',
           'Ein Klick auf eine Zeile teilt die Quest mit allen, denen sie fehlt',
           'Auf der Weltkarte bekommen die Gruppen-Quests einen pulsierenden goldenen Ring; sind die Details einer Quest offen, leuchtet nur diese',
-          'Öffnen über die Titelleiste des Gruppenfensters, das Menü des Leisten-Elements oder /fqp compare',
+          'Öffnen über die Titelleiste des Gruppenfensters, das Menü des Panel-Elements oder /fqp compare',
         ],
         shots: ['questCompare', 'questMapRing'],
       },
@@ -140,7 +141,7 @@ export const de: Dict = {
         text:
           'Fehlende Klassenbuffs, auslaufende Buffs, Essen, Fläschchen, Waffenbuffs, Schlafsack und Munition. Jede Art hat ihren eigenen Ton, schweigt in Städten auf Wunsch und erscheint, wo und wie du willst.',
         bullets: [
-          'Kommt mit 1.9.0: ein Leisten-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, in der Leiste oder an beiden Orten',
+          'Kommt mit 1.9.0: ein Panel-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, im Panel oder an beiden Orten',
           'Jäger in der Gruppe knapp an Munition? Alle bekommen einen Hinweis',
           'Erinnerung, bevor der Buff des Schlafsacks ausläuft',
         ],
@@ -186,12 +187,12 @@ export const de: Dict = {
         },
         {
           title: 'Minimap',
-          text: 'Rund oder eckig, mit Rahmen im Look der Leiste. Spielelemente drumherum ausblenden und alle Minimap-Buttons in einem Menü sammeln.',
+          text: 'Rund oder eckig, mit Rahmen im Look des Panels. Spielelemente drumherum ausblenden und alle Minimap-Buttons in einem Menü sammeln.',
           shot: 'minimap',
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 1.9.0 tragen Optionen und Assistent den Rahmen des Panels mit dem neuen Emblem.',
           shot: 'options',
         },
         {
@@ -306,7 +307,7 @@ export const de: Dict = {
     zoom: 'Bild vergrößern',
     close: 'Schließen',
     alt: {
-      panelOptions: 'Optionsfenster, Seite „Panel“: Position, Stil, Randfarbe, Trenner, Höhe und Schriftgröße der Leiste',
+      panelOptions: 'Optionsfenster, Seite „Panel“: Position, Stil, Randfarbe, Trenner, Höhe und Schriftgröße des Panels',
       panelElements: 'Optionsfenster, Seite „Elemente“: die Elemente für Gold und Taschen, jedes mit Häkchen',
       xpMinimap: 'Optionen der EP-Leiste mit der Leiste als Ring um die Minimap, die neben dem Fenster im Spiel zu sehen ist',
       xpRings: 'EP-Ring und Ruf-Ring um die runde Minimap',

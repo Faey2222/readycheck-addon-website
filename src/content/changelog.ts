@@ -34,7 +34,7 @@ export const changelog: ChangelogEntry[] = [
     },
     items: {
       en: [
-        'New name: Readycheck – Quality of Life Tools. Settings and /fqp stay as they are',
+        'New name and a new colour scheme “Readycheck” in night blue and gold; settings and /fqp stay as they are',
         'Quest comparison: who in the group has which quest, with progress; a click shares a quest with everyone who lacks it',
         'The group’s quests get a pulsing golden ring on the world map, and the quest log a “Track for the group” button',
         'Group quests tracked in the game: the top one shows its way, the group leader sets the order for everyone',
@@ -42,15 +42,15 @@ export const changelog: ChangelogEntry[] = [
         'Fixed: “Wanted” quests count as shareable, sturdier group sync, fewer taint errors; “Better gear” offers mail and plate only once learned from the class trainer at level 40',
       ],
       de: [
-        'Neuer Name: Readycheck – Quality of Life Tools. Einstellungen und /fqp bleiben, wie sie sind',
+        'Neuer Name und ein neues Farbschema „Readycheck“ in Nachtblau und Gold; Einstellungen und /fqp bleiben, wie sie sind',
         'Quest-Abgleich: wer in der Gruppe welche Quest hat, mit Fortschritt; ein Klick teilt eine Quest mit allen, denen sie fehlt',
         'Gruppen-Quests bekommen einen pulsierenden goldenen Ring auf der Weltkarte, das Questlog einen Knopf „Für die Gruppe verfolgen“',
         'Gruppen-Quests im Spiel verfolgt: Die oberste zeigt ihren Weg, die Gruppenleitung legt die Reihenfolge für alle fest',
-        'Warnungen in der Leiste: ein Symbol mit roter Zahl und eine Liste, was fehlt',
+        'Warnungen im Panel: ein Symbol mit roter Zahl und eine Liste, was fehlt',
         'Behoben: „Gesucht“-Quests gelten als teilbar, robustere Gruppen-Synchronisation, weniger Taint-Fehler; „Bessere Ausrüstung“ bietet Schwere Rüstung und Platte erst an, wenn sie mit Stufe 40 beim Klassenlehrer gelernt sind',
       ],
       fr: [
-        'Nouveau nom : Readycheck – Quality of Life Tools. Les réglages et /fqp restent tels quels',
+        'Nouveau nom et nouveau jeu de couleurs « Readycheck » en bleu nuit et or ; les réglages et /fqp restent tels quels',
         'Comparaison des quêtes : qui a quelle quête dans le groupe, avec la progression ; un clic partage une quête avec ceux à qui elle manque',
         'Les quêtes du groupe reçoivent un anneau doré pulsant sur la carte du monde, et le journal un bouton « Suivre pour le groupe »',
         'Les quêtes du groupe suivies dans le jeu : celle du haut indique son chemin, le chef fixe l’ordre pour tous',
@@ -58,7 +58,7 @@ export const changelog: ChangelogEntry[] = [
         'Corrigé : des quêtes partageables n’apparaissent plus comme non partageables, synchronisation du groupe plus fiable, moins d’erreurs de taint ; « Meilleur équipement » ne propose les mailles et les plaques qu’une fois apprises auprès du maître de classe au niveau 40',
       ],
       es: [
-        'Nuevo nombre: Readycheck – Quality of Life Tools. Los ajustes y /fqp siguen igual',
+        'Nuevo nombre y nuevo esquema de colores «Readycheck» en azul noche y oro; los ajustes y /fqp siguen igual',
         'Comparación de misiones: quién del grupo tiene cada misión, con su progreso; un clic comparte una misión con quienes no la tienen',
         'Las misiones del grupo reciben un anillo dorado pulsante en el mapa del mundo, y el registro un botón «Seguir para el grupo»',
         'Misiones del grupo seguidas en el juego: la de arriba muestra su camino, el líder fija el orden para todos',
@@ -66,7 +66,7 @@ export const changelog: ChangelogEntry[] = [
         'Corregido: misiones compartibles ya no aparecen como no compartibles, sincronización del grupo más fiable, menos errores de taint; «Mejor equipo» solo ofrece malla y placas una vez aprendidas con el instructor de clase al nivel 40',
       ],
       ru: [
-        'Новое имя: Readycheck – Quality of Life Tools. Настройки и /fqp остаются прежними',
+        'Новое имя и новая цветовая схема «Readycheck» в ночном синем и золоте; настройки и /fqp остаются прежними',
         'Сравнение заданий: у кого в группе какое задание и с каким прогрессом; щелчок делится заданием со всеми, у кого его нет',
         'Задания группы отмечены пульсирующим золотым кольцом на карте мира, а в журнале появилась кнопка «Отслеживать для группы»',
         'Задания группы отслеживаются в игре: верхнее показывает путь, лидер задаёт порядок для всех',
@@ -74,7 +74,7 @@ export const changelog: ChangelogEntry[] = [
         'Исправлено: задания, которыми можно поделиться, больше не помечаются как недоступные, синхронизация группы надёжнее, меньше ошибок taint; «Лучшее снаряжение» предлагает кольчугу и латы, только когда они изучены у учителя класса на 40-м уровне',
       ],
       zh: [
-        '新名称：Readycheck – Quality of Life Tools。设置和 /fqp 保持不变',
+        '新名称和新的“Readycheck”配色方案（夜蓝与金色）；设置和 /fqp 保持不变',
         '任务对比：队伍中谁有哪个任务及其进度；点击即可将任务共享给缺少的人',
         '队伍任务在世界地图上显示脉动的金色光环，任务日志新增“为队伍追踪”按钮',
         '在游戏中追踪队伍任务：最上方的任务显示路线，队长为全队设定顺序',
@@ -93,7 +93,7 @@ export const changelog: ChangelogEntry[] = [
         'A click on a quest title opens the quest log with that quest selected',
       ],
       de: [
-        'Die Weltkarte bleibt voll bedienbar, wenn du sie aus der Leiste oder aus „Zusammen questen“ öffnest',
+        'Die Weltkarte bleibt voll bedienbar, wenn du sie aus dem Panel oder aus „Zusammen questen“ öffnest',
         'Ein Klick auf einen Questtitel öffnet das Questlog mit dieser Quest',
       ],
       fr: [
@@ -304,7 +304,7 @@ export const changelog: ChangelogEntry[] = [
         'New elements: tracking and WIM whispers',
         'Options window with tabs',
       ],
-      de: ['EP und Ruf als Ringe um die Minimap', 'Quadratische Minimap mit Rahmen im Look der Leiste', 'Neue Elemente: Aufspüren und WIM-Nachrichten', 'Optionsfenster mit Tabs'],
+      de: ['EP und Ruf als Ringe um die Minimap', 'Quadratische Minimap mit Rahmen im Look des Panels', 'Neue Elemente: Aufspüren und WIM-Nachrichten', 'Optionsfenster mit Tabs'],
       fr: [
         'XP et réputation en anneaux autour de la minicarte',
         'Minicarte carrée avec une bordure dans le style du panneau',
@@ -359,7 +359,7 @@ export const changelog: ChangelogEntry[] = [
     },
     items: {
       en: ['State colours and cooldown numbers on the action buttons', 'Panel height, font size and notice effect adjustable'],
-      de: ['Zustandsfarben und Abklingzahlen auf den Aktionsknöpfen', 'Höhe, Schriftgröße und Hinweis-Effekt der Leiste einstellbar'],
+      de: ['Zustandsfarben und Abklingzahlen auf den Aktionsknöpfen', 'Höhe, Schriftgröße und Hinweis-Effekt des Panels einstellbar'],
       fr: ['Couleurs d’état et chiffres de recharge sur les boutons d’action', 'Hauteur, taille de police et effet d’attention du panneau réglables'],
       es: ['Colores de estado y cifras de reutilización en los botones de acción', 'Altura, tamaño de letra y efecto de aviso del panel ajustables'],
       ru: ['Цвета состояния и цифры восстановления на кнопках действий', 'Настраиваемые высота, размер шрифта и эффект привлечения внимания панели'],

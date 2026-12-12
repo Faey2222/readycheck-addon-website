@@ -70,6 +70,7 @@ export const en = {
           'Zone and coordinates, experience per hour, clock and server time',
           'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
           'An addon menu that collects every minimap button',
+          'Coming in 1.9.0: the colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -191,7 +192,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it.',
+          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 1.9.0 the options and the wizard wear the panel’s frame with the new emblem.',
           shot: 'options',
         },
         {

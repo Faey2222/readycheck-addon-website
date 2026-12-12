@@ -17,8 +17,8 @@ Braucht Python mit Pillow (`pip install pillow`). Das Skript liest aus
 
 | ID (Datei in `src/assets/screenshots/`) | Quelle (`Screenshots\CurseForge\`) | Wo auf der Seite |
 |---|---|---|
-| `panelOptions` | 04 Optionen Panel | Info-Leiste |
-| `panelElements` | 05 Elemente Geld und Taschen | Info-Leiste |
+| `panelOptions` | 04 Optionen Panel | Info-Panel |
+| `panelElements` | 05 Elemente Geld und Taschen | Info-Panel |
 | `xpMinimap` | 41 EP-Leiste um die Minimap | EP-Leiste |
 | `xpRings` | 42 EP- und Ruf-Ring um die Minimap | EP-Leiste |
 | `togetherTurnIn` | 28 Zusammen questen, Abgabe-Hinweis | Zusammen questen |
@@ -58,7 +58,7 @@ Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätz
 den echten Bildern angepasst.
 
 Für das Startbild (`src/assets/ingame/screen-top.webp`): der obere Bildschirmrand aus
-`WoWScrnShot_112726_195649.jpg` (Sturmwind), mittig auf die Info-Leiste zugeschnitten. Die Leiste bleibt scharf, die
+`WoWScrnShot_112726_195649.jpg` (Sturmwind), mittig auf das Info-Panel zugeschnitten. Das Panel bleibt scharf, die
 Welt darunter wird weichgezeichnet und abgedunkelt (dadurch sind auch fremde Spielernamen nicht lesbar) und läuft
 auf der Seite nach unten aus.
 
@@ -88,8 +88,8 @@ Die Optionsfenster zeigen den deutschen Client; die Seite weist in allen anderen
 irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 
 - **Englischer Client** für die Optionsfenster (Englisch ist die Hauptsprache der Seite).
-- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 1.9.0) die aufgeklappte Liste an der
-  Leiste, statt der Optionsseite.
+- **Warnungen im Spiel**, also die Hinweise in der Bildschirmmitte oder (ab 1.9.0) die aufgeklappte Liste am
+  Panel, statt der Optionsseite.
 - **Loot-Fenster** „Besseres Teil gefunden“ mit Begründung.
 - **Tooltip im Spiel** mit Verkaufspreis, Anzahl über alle Charaktere und Entzauberungs-Info.
 - **Questmarker an Namensplaketten** mitten im Questgebiet.

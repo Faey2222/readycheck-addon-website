@@ -69,6 +69,7 @@ export const fr: Dict = {
           'Zone et coordonnées, expérience par heure, horloge et heure du serveur',
           'Pierre de foyer, pistage, courrier, WIM, latence, images par seconde, chronomètre',
           'Un menu des addons qui regroupe tous les boutons de la minicarte',
+          'Avec la 1.9.0 : le jeu de couleurs « Readycheck » en bleu nuit et or pour la barre, ses fenêtres et les options ; « Forever » garde le look bronze',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -190,7 +191,7 @@ export const fr: Dict = {
         },
         {
           title: 'Options et assistant',
-          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés.',
+          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Avec la 1.9.0, les options et l’assistant reprennent le cadre de la barre avec le nouvel emblème.',
           shot: 'options',
         },
         {
