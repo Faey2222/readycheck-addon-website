@@ -153,7 +153,7 @@ export const en = {
         title: 'Never miss a proc again',
         soon: true,
         text:
-          'When a proc worth reacting to comes up, the game’s own proc art glows around your character, in combat too. Abilities that light up after a dodge or parry show for their short window.',
+          'When a proc worth reacting to comes up, the game’s own proc art glows around your character, in combat too and with the time left. Abilities that light up after a dodge or parry show for their short window.',
         bullets: [
           'Clearcasting, Shadow Trance, Fingers of Frost and more, for every class',
           'Overpower, Revenge, Riposte, Counterattack and Mongoose Bite after a dodge or parry',

@@ -152,7 +152,7 @@ export const es: Dict = {
         title: 'No te pierdas ningún proc',
         soon: true,
         text:
-          'Cuando aparece un proc al que conviene reaccionar, el arte de proc del juego brilla alrededor de tu personaje, también en combate. Las habilidades que se iluminan tras esquivar o parar se muestran durante su breve ventana.',
+          'Cuando aparece un proc al que conviene reaccionar, el arte de proc del juego brilla alrededor de tu personaje, también en combate y con el tiempo restante. Las habilidades que se iluminan tras esquivar o parar se muestran durante su breve ventana.',
         bullets: [
           'Claridad mental, Trance de las Sombras, Dedos de escarcha y más, para todas las clases',
           'Abrumar, Revancha, Estocada, Contraataque y Mordedura de mangosta tras esquivar o parar',

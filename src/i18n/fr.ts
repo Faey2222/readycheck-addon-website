@@ -152,7 +152,7 @@ export const fr: Dict = {
         title: 'Ne ratez plus aucun proc',
         soon: true,
         text:
-          'Quand un proc utile arrive, l’art de proc du jeu brille autour de votre personnage, aussi en combat. Les techniques qui s’allument après une esquive ou une parade s’affichent pendant leur courte fenêtre.',
+          'Quand un proc utile arrive, l’art de proc du jeu brille autour de votre personnage, aussi en combat et avec le temps restant. Les techniques qui s’allument après une esquive ou une parade s’affichent pendant leur courte fenêtre.',
         bullets: [
           'Idées claires, Transe de l’ombre, Doigts de givre et d’autres, pour toutes les classes',
           'Fulgurance, Vengeance, Riposte, Contre-attaque et Morsure de la mangouste après une esquive ou une parade',

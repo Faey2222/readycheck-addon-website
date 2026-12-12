@@ -153,7 +153,7 @@ export const de: Dict = {
         title: 'Verpasse keinen Proc mehr',
         soon: true,
         text:
-          'Kommt ein Proc, auf den du reagieren solltest, leuchtet die Proc-Grafik des Spiels um deine Figur, auch im Kampf. Fähigkeiten, die nach Ausweichen oder Parieren aufleuchten, zeigen ihr kurzes Zeitfenster.',
+          'Kommt ein Proc, auf den du reagieren solltest, leuchtet die Proc-Grafik des Spiels um deine Figur, auch im Kampf und mit Restzeit. Fähigkeiten, die nach Ausweichen oder Parieren aufleuchten, zeigen ihr kurzes Zeitfenster.',
         bullets: [
           'Freizaubern, Schattentrance, Eisige Finger und mehr, für alle Klassen',
           'Überwältigen, Rache, Riposte, Gegenangriff und Mungobiss nach Ausweichen oder Parieren',
