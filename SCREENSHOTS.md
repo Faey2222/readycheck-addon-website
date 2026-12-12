@@ -37,6 +37,7 @@ Braucht Python mit Pillow (`pip install pillow`). Das Skript liest aus
 | `questCompare` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
 | `questMapRing` | **fehlt noch** (ab 1.9.0) | Quest-Abgleich |
 | `questLogTrack` | **fehlt noch** (ab 1.9.0) | Kachel „Questlog“ |
+| `procAlerts` | **fehlt noch** (ab 1.9.0) | Proc-Anzeige |
 
 ## Noch gebraucht: Bilder für 1.9.0
 
@@ -54,7 +55,11 @@ gestrichelten Platzhalter. Am besten in einer Gruppe mit mindestens einem Mitspi
 3. **`questLogTrack`: das Questlog mit den Questdetails und dem Knopf „Für die Gruppe verfolgen“.** Der Knopf sitzt
    oben rechts neben „Zurück“, die Kopfzeile der Questdetails mit etwas Text darunter genügt.
 
-Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10, 4:3) und werden mit
+4. **`procAlerts`: die Proc-Anzeige im Spiel**, erst nach dem Test im Spiel. Schön wäre ein Proc wie Freizaubern
+   oder Schattentrance, der zu beiden Seiten der Figur leuchtet, mit etwas Umgebung (gern über „Ausprobieren“ in den
+   Optionen). Fremde Spielernamen im Bild werden beim Aufbereiten unkenntlich gemacht.
+
+Die Seitenverhältnisse in `src/content/screenshots.ts` sind bis dahin geschätzt (4:3, 16:10, 4:3, 16:9) und werden mit
 den echten Bildern angepasst.
 
 Für das Startbild (`src/assets/ingame/screen-top.webp`): der obere Bildschirmrand aus

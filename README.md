@@ -45,7 +45,7 @@ und ohne Treffer Englisch.
   Datei etwas, bricht `npm run build` mit einer Meldung ab. Fachbegriffe stammen aus `Locale.lua` des Addons.
 - **Neue Version:** Die Versionsnummer, das Datum und der ZIP-Link kommen beim Build automatisch aus dem neuesten
   GitHub-Release von `Faey2222/Forever-QoL-Panel`. Für die Neuerungen oben in `src/content/changelog.ts` einen
-  Eintrag mit 2–6 Punkten ergänzen (Englisch ist Pflicht; fehlt eine andere Sprache, zeigt die Seite dort Englisch). Eine Version, die noch nicht erschienen ist, bekommt
+  Eintrag mit 2–7 Punkten ergänzen (Englisch ist Pflicht; fehlt eine andere Sprache, zeigt die Seite dort Englisch). Eine Version, die noch nicht erschienen ist, bekommt
   `upcoming: true` und erscheint als „In Arbeit“ (ausschaltbar mit `showUpcoming` in `src/config.ts`).
 - **FAQ:** in den Sprachdateien unter `faq.items`.
 - **Funktionen:** in den Sprachdateien unter `features.items` (große Abschnitte mit Bildern) und

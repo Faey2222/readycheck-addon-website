@@ -147,6 +147,21 @@ export const fr: Dict = {
         shots: ['warningsBuffs', 'warningsConsumables'],
       },
       {
+        id: 'procs',
+        kicker: 'Alertes de proc',
+        title: 'Ne ratez plus aucun proc',
+        soon: true,
+        text:
+          'Quand un proc utile arrive, l’art de proc du jeu brille autour de votre personnage, aussi en combat. Les techniques qui s’allument après une esquive ou une parade s’affichent pendant leur courte fenêtre.',
+        bullets: [
+          'Idées claires, Transe de l’ombre, Doigts de givre et d’autres, pour toutes les classes',
+          'Fulgurance, Vengeance, Riposte, Contre-attaque et Morsure de la mangouste après une esquive ou une parade',
+          'Chamans : Arme du Maelström se construit à chaque cumul, affiche le nombre et fait briller Éclair et Chaîne d’éclairs à 5 cumuls',
+          'Chaque proc activable à part ; position, taille, opacité, pulsation, compte à rebours et son réglables',
+        ],
+        shots: ['procAlerts'],
+      },
+      {
         id: 'loot',
         kicker: 'Optimiseur de butin',
         title: 'Savoir ce qui est mieux avant de l’équiper',
@@ -191,7 +206,7 @@ export const fr: Dict = {
         },
         {
           title: 'Options et assistant',
-          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Avec la 1.9.0, les options et l’assistant reprennent le cadre de la barre avec le nouvel emblème.',
+          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Avec la 1.9.0, les options s’ouvrent sur une page pour votre classe, reprennent comme l’assistant le cadre de la barre avec le nouvel emblème et montrent en image l’effet d’un réglage.',
           shot: 'options',
         },
         {
@@ -331,6 +346,7 @@ export const fr: Dict = {
       questCompare: 'Fenêtre « Comparaison des quêtes » : une ligne par quête, une colonne par membre du groupe, avec la progression, « Finie » et des croix rouges pour les quêtes manquantes',
       questMapRing: 'Carte du monde avec un anneau doré pulsant autour d’une quête du groupe',
       questLogTrack: 'Détails de quête dans le journal avec le bouton « Suivre pour le groupe »',
+      procAlerts: 'Alerte de proc : l’art de proc du jeu brille des deux côtés du personnage',
     },
   },
 }

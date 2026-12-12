@@ -147,6 +147,21 @@ export const es: Dict = {
         shots: ['warningsBuffs', 'warningsConsumables'],
       },
       {
+        id: 'procs',
+        kicker: 'Avisos de proc',
+        title: 'No te pierdas ningún proc',
+        soon: true,
+        text:
+          'Cuando aparece un proc al que conviene reaccionar, el arte de proc del juego brilla alrededor de tu personaje, también en combate. Las habilidades que se iluminan tras esquivar o parar se muestran durante su breve ventana.',
+        bullets: [
+          'Claridad mental, Trance de las Sombras, Dedos de escarcha y más, para todas las clases',
+          'Abrumar, Revancha, Estocada, Contraataque y Mordedura de mangosta tras esquivar o parar',
+          'Chamanes: Arma vorágine se construye con cada acumulación, muestra el número y hace brillar Descarga de relámpagos y Cadena de relámpagos con 5',
+          'Cada proc se activa por separado; posición, tamaño, opacidad, latido, cuenta atrás y sonido ajustables',
+        ],
+        shots: ['procAlerts'],
+      },
+      {
         id: 'loot',
         kicker: 'Optimizador de botín',
         title: 'Saber qué es mejor antes de ponértelo',
@@ -191,7 +206,7 @@ export const es: Dict = {
         },
         {
           title: 'Opciones y asistente',
-          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 1.9.0, las opciones y el asistente llevan el marco del panel con el nuevo emblema.',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 1.9.0, las opciones se abren en una página para tu clase, llevan como el asistente el marco del panel con el nuevo emblema y muestran con capturas lo que hace cada ajuste.',
           shot: 'options',
         },
         {
@@ -331,6 +346,7 @@ export const es: Dict = {
       questCompare: 'Ventana «Comparación de misiones»: una fila por misión, una columna por miembro del grupo, con progreso, «Lista» y cruces rojas para las misiones que faltan',
       questMapRing: 'Mapa del mundo con un anillo dorado pulsante alrededor de una misión del grupo',
       questLogTrack: 'Detalles de misión en el registro con el botón «Seguir para el grupo»',
+      procAlerts: 'Aviso de proc: el arte de proc del juego brilla a ambos lados del personaje',
     },
   },
 }

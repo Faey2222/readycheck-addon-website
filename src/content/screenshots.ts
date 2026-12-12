@@ -29,6 +29,7 @@ export const shotIds = [
   'questCompare',
   'questMapRing',
   'questLogTrack',
+  'procAlerts',
 ] as const
 
 export type ShotId = (typeof shotIds)[number]
@@ -56,6 +57,7 @@ export const shotRatio: Record<ShotId, number> = {
   questCompare: 4 / 3,
   questMapRing: 16 / 10,
   questLogTrack: 4 / 3,
+  procAlerts: 16 / 9,
 }
 
 // Images in src/assets/screenshots/, found at build time.

@@ -148,6 +148,21 @@ export const en = {
         shots: ['warningsBuffs', 'warningsConsumables'],
       },
       {
+        id: 'procs',
+        kicker: 'Proc alerts',
+        title: 'Never miss a proc again',
+        soon: true,
+        text:
+          'When a proc worth reacting to comes up, the game’s own proc art glows around your character, in combat too. Abilities that light up after a dodge or parry show for their short window.',
+        bullets: [
+          'Clearcasting, Shadow Trance, Fingers of Frost and more, for every class',
+          'Overpower, Revenge, Riposte, Counterattack and Mongoose Bite after a dodge or parry',
+          'Shamans: Maelstrom Weapon builds up with every stack, shows the number and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
+          'Each proc on or off; place, size, opacity, pulse, countdown and sound adjustable',
+        ],
+        shots: ['procAlerts'],
+      },
+      {
         id: 'loot',
         kicker: 'Loot optimizer',
         title: 'Know what is better before you put it on',
@@ -192,7 +207,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 1.9.0 the options and the wizard wear the panel’s frame with the new emblem.',
+          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 1.9.0 the options open on a start page for your class, wear the panel’s frame with the new emblem like the wizard, and show screenshots of what a setting does.',
           shot: 'options',
         },
         {
@@ -332,6 +347,7 @@ export const en = {
       questCompare: 'Quest comparison window: a row per quest, a column per group member, with progress, “Done” and red crosses for missing quests',
       questMapRing: 'World map with a pulsing golden ring around one of the group’s quests',
       questLogTrack: 'Quest details in the quest log with the “Track for the group” button',
+      procAlerts: 'Proc alert: the game’s proc art glowing on both sides of the character',
     },
   },
 }

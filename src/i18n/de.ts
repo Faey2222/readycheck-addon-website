@@ -148,6 +148,21 @@ export const de: Dict = {
         shots: ['warningsBuffs', 'warningsConsumables'],
       },
       {
+        id: 'procs',
+        kicker: 'Proc-Anzeige',
+        title: 'Verpasse keinen Proc mehr',
+        soon: true,
+        text:
+          'Kommt ein Proc, auf den du reagieren solltest, leuchtet die Proc-Grafik des Spiels um deine Figur, auch im Kampf. Fähigkeiten, die nach Ausweichen oder Parieren aufleuchten, zeigen ihr kurzes Zeitfenster.',
+        bullets: [
+          'Freizaubern, Schattentrance, Eisige Finger und mehr, für alle Klassen',
+          'Überwältigen, Rache, Riposte, Gegenangriff und Mungobiss nach Ausweichen oder Parieren',
+          'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Zahl und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
+          'Jeder Proc einzeln an oder aus; Ort, Größe, Deckkraft, Pulsieren, Countdown und Ton einstellbar',
+        ],
+        shots: ['procAlerts'],
+      },
+      {
         id: 'loot',
         kicker: 'Loot-Optimierer',
         title: 'Wissen, was besser ist, bevor du es anlegst',
@@ -192,7 +207,7 @@ export const de: Dict = {
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 1.9.0 tragen Optionen und Assistent den Rahmen des Panels mit dem neuen Emblem.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 1.9.0 öffnen die Optionen mit einer Startseite für deine Klasse, tragen wie der Assistent den Rahmen des Panels mit dem neuen Emblem und zeigen per Screenshot, was eine Einstellung bewirkt.',
           shot: 'options',
         },
         {
@@ -332,6 +347,7 @@ export const de: Dict = {
       questCompare: 'Fenster „Quest-Abgleich“: eine Zeile pro Quest, eine Spalte pro Mitspieler, mit Fortschritt, „Fertig“ und roten Kreuzen für fehlende Quests',
       questMapRing: 'Weltkarte mit einem pulsierenden goldenen Ring um eine Quest der Gruppe',
       questLogTrack: 'Questdetails im Questlog mit dem Knopf „Für die Gruppe verfolgen“',
+      procAlerts: 'Proc-Anzeige: Die Proc-Grafik des Spiels leuchtet zu beiden Seiten der Figur',
     },
   },
 }
