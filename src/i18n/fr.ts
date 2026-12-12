@@ -69,7 +69,7 @@ export const fr: Dict = {
           'Zone et coordonnées, expérience par heure, horloge et heure du serveur',
           'Pierre de foyer, pistage, courrier, WIM, latence, images par seconde, chronomètre',
           'Un menu des addons qui regroupe tous les boutons de la minicarte',
-          'Avec la 2.0.0 : le jeu de couleurs « Readycheck » en bleu nuit et or pour la barre, ses fenêtres et les options ; « Forever » garde le look bronze',
+          'Le jeu de couleurs « Readycheck » en bleu nuit et or pour la barre, ses fenêtres et les options ; « Forever » garde le look bronze',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -100,9 +100,9 @@ export const fr: Dict = {
           'Un son quand tout le monde a fini, et une note chez le donneur de quête quand quelqu’un l’a déjà rendue',
           'XP du groupe : niveau, barre d’XP, places libres et munitions de chacun',
           'Dans sa propre fenêtre ou à la place des objectifs de quête du jeu',
-          'Avec la 2.0.0 : les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
-          'Avec la 2.0.0 : les quêtes que vous acceptez sont aussitôt partagées avec le groupe quand le jeu le permet ; celles qu’on vous a partagées ne sont pas repartagées',
-          'Avec la 2.0.0 : les objets de quête à utiliser apparaissent devant vos propres quêtes dans la fenêtre du groupe, encadrés comme les autres objets du panneau ; un clic les utilise, avec quantité et temps de recharge',
+          'Les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
+          'Les quêtes que vous acceptez sont aussitôt partagées avec le groupe quand le jeu le permet ; celles qu’on vous a partagées ne sont pas repartagées',
+          'Les objets de quête à utiliser apparaissent devant vos propres quêtes dans la fenêtre du groupe, encadrés comme les autres objets du panneau ; un clic les utilise, avec quantité et temps de recharge',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -110,7 +110,7 @@ export const fr: Dict = {
         id: 'compare',
         kicker: 'Comparaison des quêtes',
         title: 'À qui manque quelle quête dans le groupe',
-        soon: true,
+        isNew: true,
         text:
           'Une nouvelle fenêtre aligne les quêtes du groupe : une ligne par quête, une colonne par membre qui utilise Readycheck, triées par zone. Chaque case indique la progression, « Finie », « Déjà rendue », une croix rouge si la quête manque ou un point d’interrogation tant qu’il n’y a pas de réponse.',
         bullets: [
@@ -125,7 +125,6 @@ export const fr: Dict = {
         id: 'radar',
         kicker: 'Radar ennemi',
         title: 'Voir les ennemis avant qu’ils vous voient',
-        isNew: true,
         text:
           'Les joueurs ennemis proches apparaissent dans une liste compacte avec leur niveau et la couleur de leur classe ; un clic les cible. Des alertes séparées, chacune avec son son et son raccourci, signalent les ennemis camouflés et ceux qui vous ciblent.',
         bullets: [
@@ -142,7 +141,7 @@ export const fr: Dict = {
         text:
           'Buffs de classe manquants, buffs sur le point d’expirer, nourriture, flacons, buffs d’arme, sac de couchage et munitions. Chaque type a son propre son, se tait en ville si vous voulez, et s’affiche où et comme vous le souhaitez.',
         bullets: [
-          'Avec la 2.0.0 : un élément du panneau avec une icône et un nombre rouge, et en dessous la liste de ce qui manque ; les alertes au centre de l’écran, dans le panneau ou aux deux endroits',
+          'Un élément du panneau avec une icône et un nombre rouge, et en dessous la liste de ce qui manque ; les alertes au centre de l’écran, dans le panneau ou aux deux endroits',
           'Un chasseur du groupe à court de munitions ? Tout le monde est prévenu',
           'Un rappel avant la fin du buff du sac de couchage',
         ],
@@ -152,7 +151,7 @@ export const fr: Dict = {
         id: 'procs',
         kicker: 'Alertes de proc',
         title: 'Ne ratez plus aucun proc',
-        soon: true,
+        isNew: true,
         text:
           'Quand un proc utile arrive, l’art de proc du jeu brille autour de votre personnage, aussi en combat et avec le temps restant. Les techniques qui s’allument après une esquive ou une parade s’affichent pendant leur courte fenêtre.',
         bullets: [
@@ -175,8 +174,8 @@ export const fr: Dict = {
           'Un meilleur objet ramassé ? Une fenêtre propose de l’équiper et explique pourquoi',
           'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
           'Profils, pondérations et plafond de toucher réglables, partageables par export',
-          'Avec la 2.0.0 : « Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
-          'Avec la 2.0.0 : en groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
+          '« Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
+          'En groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -191,7 +190,7 @@ export const fr: Dict = {
         },
         {
           title: 'Journal de quêtes',
-          soon: true,
+          isNew: true,
           text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe et la retire avec « Ne plus suivre », les autres la proposent. À côté, « Partager pour le groupe » partage la quête, et les membres utilisant Readycheck l’acceptent aussitôt.',
           shot: 'questLogTrack',
         },
@@ -212,7 +211,7 @@ export const fr: Dict = {
         },
         {
           title: 'Options et assistant',
-          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Avec la 2.0.0, les options s’ouvrent sur une page pour votre classe et montrent en image l’effet d’un réglage. Une courte visite de configuration couvre six thèmes avec des préréglages (Sobre, Recommandé, Tout activé), et après une mise à jour une fenêtre montre d’abord l’essentiel, en images.',
+          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Depuis la 2.0.0, les options s’ouvrent sur une page pour votre classe et montrent en image l’effet d’un réglage. Une courte visite de configuration couvre six thèmes avec des préréglages (Sobre, Recommandé, Tout activé), et après une mise à jour une fenêtre montre d’abord l’essentiel, en images.',
           shot: 'options',
         },
         {

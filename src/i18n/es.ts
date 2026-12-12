@@ -69,7 +69,7 @@ export const es: Dict = {
           'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
           'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
           'Un menú de addons que reúne todos los botones del minimapa',
-          'Con la 2.0.0: el esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
+          'El esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -100,9 +100,9 @@ export const es: Dict = {
           'Un sonido cuando todos han terminado, y una nota junto al que da la misión cuando alguien ya la entregó',
           'PE del grupo: nivel, barra de PE, espacio libre y munición de todos',
           'En su propia ventana o en lugar de los objetivos de misión del juego',
-          'Con la 2.0.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
-          'Con la 2.0.0: las misiones que aceptas se comparten al instante con el grupo cuando el juego lo permite; las que te compartieron no se vuelven a compartir',
-          'Con la 2.0.0: los objetos de misión para usar aparecen delante de tus propias misiones en la ventana del grupo, enmarcados como los demás objetos de la barra; un clic los usa, con cantidad y tiempo de reutilización',
+          'Las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
+          'Las misiones que aceptas se comparten al instante con el grupo cuando el juego lo permite; las que te compartieron no se vuelven a compartir',
+          'Los objetos de misión para usar aparecen delante de tus propias misiones en la ventana del grupo, enmarcados como los demás objetos de la barra; un clic los usa, con cantidad y tiempo de reutilización',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -110,7 +110,7 @@ export const es: Dict = {
         id: 'compare',
         kicker: 'Comparación de misiones',
         title: 'A quién del grupo le falta cada misión',
-        soon: true,
+        isNew: true,
         text:
           'Una nueva ventana pone en fila las misiones del grupo: una fila por misión, una columna por miembro que usa Readycheck, ordenadas por zona. Cada casilla muestra el progreso, «Lista», «Ya entregada», una cruz roja si falta la misión o un signo de interrogación mientras no haya respuesta.',
         bullets: [
@@ -125,7 +125,6 @@ export const es: Dict = {
         id: 'radar',
         kicker: 'Radar de enemigos',
         title: 'Ve a los enemigos antes de que te vean',
-        isNew: true,
         text:
           'Los jugadores enemigos cercanos aparecen en una lista compacta con su nivel y el color de su clase; un clic los selecciona. Avisos propios, cada uno con su sonido y su tecla, informan de enemigos en sigilo y de enemigos que te seleccionan.',
         bullets: [
@@ -142,7 +141,7 @@ export const es: Dict = {
         text:
           'Beneficios de clase que faltan, beneficios a punto de acabar, comida, frascos, beneficios de arma, saco de dormir y munición. Cada tipo tiene su propio sonido, calla en las ciudades si quieres y aparece donde y como tú digas.',
         bullets: [
-          'Con la 2.0.0: un elemento de la barra con icono y un número rojo, y debajo la lista de lo que falta; avisos en el centro de la pantalla, en la barra o en ambos sitios',
+          'Un elemento de la barra con icono y un número rojo, y debajo la lista de lo que falta; avisos en el centro de la pantalla, en la barra o en ambos sitios',
           '¿Un cazador del grupo con poca munición? Todos reciben una nota',
           'Un recordatorio antes de que acabe el beneficio del saco de dormir',
         ],
@@ -152,7 +151,7 @@ export const es: Dict = {
         id: 'procs',
         kicker: 'Avisos de proc',
         title: 'No te pierdas ningún proc',
-        soon: true,
+        isNew: true,
         text:
           'Cuando aparece un proc al que conviene reaccionar, el arte de proc del juego brilla alrededor de tu personaje, también en combate y con el tiempo restante. Las habilidades que se iluminan tras esquivar o parar se muestran durante su breve ventana.',
         bullets: [
@@ -175,8 +174,8 @@ export const es: Dict = {
           '¿Has despojado algo mejor? Una ventana te ofrece equipártelo y explica por qué',
           '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
           'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
-          'Con la 2.0.0: «Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
-          'Con la 2.0.0: en grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los demás no necesitan el addon para ello; solo si el juego no nombra a nadie, Readycheck pregunta a los miembros que lo usan',
+          '«Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
+          'En grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los demás no necesitan el addon para ello; solo si el juego no nombra a nadie, Readycheck pregunta a los miembros que lo usan',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -191,7 +190,7 @@ export const es: Dict = {
         },
         {
           title: 'Registro de misiones',
-          soon: true,
+          isNew: true,
           text: 'Un botón «Seguir para el grupo» en los detalles de misión: el líder añade la misión a la ventana del grupo y la quita con «Dejar de seguir», los demás la proponen. Al lado, «Compartir para el grupo» comparte la misión y los miembros con Readycheck la aceptan al instante.',
           shot: 'questLogTrack',
         },
@@ -212,7 +211,7 @@ export const es: Dict = {
         },
         {
           title: 'Opciones y asistente',
-          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Con la 2.0.0, las opciones se abren en una página para tu clase y muestran con capturas lo que hace cada ajuste. Un breve recorrido de configuración cubre seis temas con ajustes predefinidos (Sencillo, Recomendado, Todo activado), y tras una actualización una ventana muestra primero lo importante, con capturas.',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Desde la 2.0.0, las opciones se abren en una página para tu clase y muestran con capturas lo que hace cada ajuste. Un breve recorrido de configuración cubre seis temas con ajustes predefinidos (Sencillo, Recomendado, Todo activado), y tras una actualización una ventana muestra primero lo importante, con capturas.',
           shot: 'options',
         },
         {

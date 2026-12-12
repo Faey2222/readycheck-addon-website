@@ -70,7 +70,7 @@ export const en = {
           'Zone and coordinates, experience per hour, clock and server time',
           'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
           'An addon menu that collects every minimap button',
-          'Coming in 2.0.0: the colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
+          'The colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -101,9 +101,9 @@ export const en = {
           'A sound when everyone is done, and a note at the quest giver when someone has already turned in',
           'Group XP: everyone’s level, XP bar, free bag slots and ammunition',
           'As its own window or in place of the game’s quest objectives',
-          'Coming in 2.0.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
-          'Coming in 2.0.0: quests you accept are shared with the group at once when the game allows it; quests shared to you are not passed on',
-          'Coming in 2.0.0: quest items to use sit in front of your own quests in the group window, framed like the panel’s other items; a click uses them, with count and cooldown shown',
+          'The group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
+          'Quests you accept are shared with the group at once when the game allows it; quests shared to you are not passed on',
+          'Quest items to use sit in front of your own quests in the group window, framed like the panel’s other items; a click uses them, with count and cooldown shown',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -111,7 +111,7 @@ export const en = {
         id: 'compare',
         kicker: 'Quest comparison',
         title: 'Who in the group lacks which quest',
-        soon: true,
+        isNew: true,
         text:
           'A new window lines up the group’s quests: one row per quest, one column per member using Readycheck, sorted by zone. Each cell shows the progress, “Done”, “Turned in already”, a red cross when the quest is missing, or a question mark while there is no answer.',
         bullets: [
@@ -126,7 +126,6 @@ export const en = {
         id: 'radar',
         kicker: 'Enemy radar',
         title: 'See enemies before they see you',
-        isNew: true,
         text:
           'Enemy players nearby show up in a compact list with level and class colour; a click targets them. Separate warnings, each with its own sound and keybinding, report enemies going into stealth and enemies targeting you.',
         bullets: [
@@ -143,7 +142,7 @@ export const en = {
         text:
           'Missing class buffs, buffs about to run out, food, flasks, weapon buffs, the sleeping bag and ammunition. Each kind has its own sound, stays quiet in cities if you like, and shows up where and how you want.',
         bullets: [
-          'Coming in 2.0.0: a panel element with an icon and a red count, and below it a list of what is missing; warnings then show in the middle of the screen, in the panel or both',
+          'A panel element with an icon and a red count, and below it a list of what is missing; warnings show in the middle of the screen, in the panel or both',
           'A hunter in your group low on ammo? Everyone gets a note',
           'A reminder before the sleeping bag’s buff runs out',
         ],
@@ -153,7 +152,7 @@ export const en = {
         id: 'procs',
         kicker: 'Proc alerts',
         title: 'Never miss a proc again',
-        soon: true,
+        isNew: true,
         text:
           'When a proc worth reacting to comes up, the game’s own proc art glows around your character, in combat too and with the time left. Abilities that light up after a dodge or parry show for their short window.',
         bullets: [
@@ -176,8 +175,8 @@ export const en = {
           'Looted something better? A window offers to equip it and says why',
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
-          'Coming in 2.0.0: “Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your bags (the game’s and Baganator) opens the list',
-          'Coming in 2.0.0: in a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. The others don’t need the addon for that; only when the game names nobody does Readycheck ask the members using it',
+          '“Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your bags (the game’s and Baganator) opens the list',
+          'In a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. The others don’t need the addon for that; only when the game names nobody does Readycheck ask the members using it',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -192,7 +191,7 @@ export const en = {
         },
         {
           title: 'Quest log',
-          soon: true,
+          isNew: true,
           text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window and takes it out again with “Stop group tracking”, everyone else suggests it. Next to it, “Share for the group” shares the quest, and members using Readycheck accept it at once.',
           shot: 'questLogTrack',
         },
@@ -213,7 +212,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. With 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
+          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. Since 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
           shot: 'options',
         },
         {
@@ -284,7 +283,7 @@ export const en = {
       },
       {
         q: 'Did the addon have another name?',
-        a: 'Yes, until now it was called “Forever QoL Panel”. From 2.0.0 its name is “Readycheck – Quality of Life Tools”, Readycheck for short in the chat. Folder, settings and the /fqp command stay the same, so an update keeps everything you have set up.',
+        a: 'Yes, until now it was called “Forever QoL Panel”. Since 2.0.0 its name is “Readycheck – Quality of Life Tools”, Readycheck for short in the chat. Folder, settings and the /fqp command stay the same, so an update keeps everything you have set up.',
       },
       {
         q: 'Do I have to use every feature?',

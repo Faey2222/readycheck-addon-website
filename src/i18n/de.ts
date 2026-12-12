@@ -70,7 +70,7 @@ export const de: Dict = {
           'Zone und Koordinaten, Erfahrung pro Stunde, Uhrzeit und Serverzeit',
           'Ruhestein, Aufspüren, Post, WIM, Latenz, Bildrate, Stoppuhr',
           'Ein Addon-Menü, das alle Minimap-Buttons einsammelt',
-          'Kommt mit 2.0.0: das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
+          'Das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
         ],
         shots: ['panelOptions', 'panelElements'],
       },
@@ -101,9 +101,9 @@ export const de: Dict = {
           'Ein Ton, wenn alle fertig sind, und ein Hinweis beim Questgeber, wenn jemand schon abgegeben hat',
           'EP der Gruppe: Stufe, EP-Leiste, freie Taschenplätze und Munition aller',
           'Als eigenes Fenster oder an der Stelle der Questziele des Spiels',
-          'Kommt mit 2.0.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
-          'Kommt mit 2.0.0: Angenommene Quests werden sofort mit der Gruppe geteilt, wenn das Spiel es zulässt; Quests, die dir geteilt wurden, werden nicht weitergeteilt',
-          'Kommt mit 2.0.0: Quest-Gegenstände zum Benutzen stehen im Gruppenfenster vor deinen eigenen Quests, gerahmt wie die übrigen Gegenstände des Panels; ein Klick benutzt sie, Anzahl und Abklingzeit werden angezeigt',
+          'Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
+          'Angenommene Quests werden sofort mit der Gruppe geteilt, wenn das Spiel es zulässt; Quests, die dir geteilt wurden, werden nicht weitergeteilt',
+          'Quest-Gegenstände zum Benutzen stehen im Gruppenfenster vor deinen eigenen Quests, gerahmt wie die übrigen Gegenstände des Panels; ein Klick benutzt sie, Anzahl und Abklingzeit werden angezeigt',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -111,7 +111,7 @@ export const de: Dict = {
         id: 'compare',
         kicker: 'Quest-Abgleich',
         title: 'Wem in der Gruppe welche Quest fehlt',
-        soon: true,
+        isNew: true,
         text:
           'Ein neues Fenster stellt die Quests der Gruppe nebeneinander: eine Zeile pro Quest, eine Spalte pro Mitspieler mit Readycheck, sortiert nach Zonen. Jede Zelle zeigt den Fortschritt, „Fertig“, „Schon abgegeben“, ein rotes Kreuz, wenn die Quest fehlt, oder ein Fragezeichen, solange keine Antwort da ist.',
         bullets: [
@@ -126,7 +126,6 @@ export const de: Dict = {
         id: 'radar',
         kicker: 'Feindradar',
         title: 'Gegner sehen, bevor sie dich sehen',
-        isNew: true,
         text:
           'Gegnerische Spieler in der Nähe erscheinen in einer kompakten Liste mit Stufe und Klassenfarbe, ein Klick visiert sie an. Eigene Warnungen mit eigenem Ton und eigener Taste melden Gegner in Verstohlenheit und Gegner, die dich anvisieren.',
         bullets: [
@@ -143,7 +142,7 @@ export const de: Dict = {
         text:
           'Fehlende Klassenbuffs, auslaufende Buffs, Essen, Fläschchen, Waffenbuffs, Schlafsack und Munition. Jede Art hat ihren eigenen Ton, schweigt in Städten auf Wunsch und erscheint, wo und wie du willst.',
         bullets: [
-          'Kommt mit 2.0.0: ein Panel-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen dann wahlweise in der Bildschirmmitte, im Panel oder an beiden Orten',
+          'Ein Panel-Element mit Symbol und roter Zahl, darunter klappt die Liste auf, was fehlt; Warnungen wahlweise in der Bildschirmmitte, im Panel oder an beiden Orten',
           'Jäger in der Gruppe knapp an Munition? Alle bekommen einen Hinweis',
           'Erinnerung, bevor der Buff des Schlafsacks ausläuft',
         ],
@@ -153,7 +152,7 @@ export const de: Dict = {
         id: 'procs',
         kicker: 'Proc-Anzeige',
         title: 'Verpasse keinen Proc mehr',
-        soon: true,
+        isNew: true,
         text:
           'Kommt ein Proc, auf den du reagieren solltest, leuchtet die Proc-Grafik des Spiels um deine Figur, auch im Kampf und mit Restzeit. Fähigkeiten, die nach Ausweichen oder Parieren aufleuchten, zeigen ihr kurzes Zeitfenster.',
         bullets: [
@@ -176,8 +175,8 @@ export const de: Dict = {
           'Besseres Teil gelootet? Ein Fenster bietet das Anlegen an und sagt, warum',
           'Taschen voll? Readycheck sagt dir, was sich zu behalten lohnt',
           'Profile, Gewichtungen und Trefferobergrenze anpassbar, teilbar per Export',
-          'Kommt mit 2.0.0: „Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
-          'Kommt mit 2.0.0: In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
+          '„Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
+          'In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -192,7 +191,7 @@ export const de: Dict = {
         },
         {
           title: 'Questlog',
-          soon: true,
+          isNew: true,
           text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf und mit „Nicht mehr verfolgen“ wieder heraus, alle anderen schlagen sie vor. Daneben teilt „Für die Gruppe teilen“ die Quest, und Mitglieder mit Readycheck nehmen sie sofort an.',
           shot: 'questLogTrack',
         },
@@ -213,7 +212,7 @@ export const de: Dict = {
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Mit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Seit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
           shot: 'options',
         },
         {
@@ -284,7 +283,7 @@ export const de: Dict = {
       },
       {
         q: 'Hieß das Addon früher anders?',
-        a: 'Ja, bisher hieß es „Forever QoL Panel“. Ab 2.0.0 heißt es „Readycheck – Quality of Life Tools“, im Chat kurz Readycheck. Ordner, Einstellungen und der Befehl /fqp bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
+        a: 'Ja, bisher hieß es „Forever QoL Panel“. Seit 2.0.0 heißt es „Readycheck – Quality of Life Tools“, im Chat kurz Readycheck. Ordner, Einstellungen und der Befehl /fqp bleiben gleich, ein Update übernimmt also alles, was du eingestellt hast.',
       },
       {
         q: 'Muss ich alle Funktionen nutzen?',

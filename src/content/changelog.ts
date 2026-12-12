@@ -22,8 +22,7 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 export const changelog: ChangelogEntry[] = [
   {
     version: '2.0.0',
-    date: '2026-12-12', // planned; shown only once released
-    upcoming: true,
+    date: '2026-12-12',
     title: {
       en: 'New name, proc alerts, a short setup tour, quest comparison, the group’s quests on the map, ignored loot',
       de: 'Neuer Name, Proc-Anzeige, kurze Einrichtungstour, Quest-Abgleich, Gruppen-Quests auf der Karte, ignorierter Loot',

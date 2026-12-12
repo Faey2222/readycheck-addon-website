@@ -120,11 +120,11 @@ Das ist eine Recherche, keine Rechtsberatung.
 
 ## Veröffentlichen auf GitHub Pages
 
-Noch nichts davon ist passiert – alles erst nach deiner Abnahme.
+Das Repository ist `Faey2222/readycheck-addon-website` (angelegt am 12.12.2026, als `origin` eingetragen).
 
-1. **Repository anlegen**, z. B. `Faey2222/readycheck-website`, und pushen:
+1. **Pushen:**
    ```powershell
-   git remote add origin https://github.com/Faey2222/readycheck-website.git
+   git remote add origin https://github.com/Faey2222/readycheck-addon-website.git
    git push -u origin main
    ```
 2. Auf GitHub: **Settings → Pages → Build and deployment → Source: „GitHub Actions“.** Der Workflow
@@ -138,8 +138,8 @@ Noch nichts davon ist passiert – alles erst nach deiner Abnahme.
    - `CNAME` für `www` auf `faey2222.github.io`
    - Nach der DNS-Prüfung „Enforce HTTPS“ einschalten. Empfohlen: die Domain unter GitHub → Settings → Pages
      → „Verified domains“ verifizieren.
-4. **Ohne eigene Domain** (unter `faey2222.github.io/<repo>/`): `public/CNAME` löschen und im Workflow beim Build
-   `BASE_PATH: /<repo>/` als Umgebungsvariable setzen.
+4. **Ohne eigene Domain** (unter `faey2222.github.io/readycheck-addon-website/`): `public/CNAME` löschen und im Workflow beim Build
+   `BASE_PATH: /readycheck-addon-website/` als Umgebungsvariable setzen. Mit `readycheck.org` ist das nicht nötig.
 
 ## Barrierefreiheit
 
