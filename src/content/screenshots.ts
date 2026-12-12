@@ -25,7 +25,7 @@ export const shotIds = [
   'minimap',
   'options',
   'moveMode',
-  // Coming with 2.0.0; no screenshot yet (see SCREENSHOTS.md). Ratios are guesses until the images exist.
+  // Coming with 2.0.0. procAlerts has its image; the other three have none yet (see SCREENSHOTS.md), their ratios are guesses.
   'questCompare',
   'questMapRing',
   'questLogTrack',
@@ -34,12 +34,12 @@ export const shotIds = [
 
 export type ShotId = (typeof shotIds)[number]
 
-const optionsWindow = 1280 / 976
+const optionsWindow = 1600 / 1232
 
 export const shotRatio: Record<ShotId, number> = {
   panelOptions: optionsWindow,
   panelElements: optionsWindow,
-  xpMinimap: 1600 / 951,
+  xpMinimap: optionsWindow,
   xpRings: 1,
   together: 600 / 780,
   togetherTurnIn: 1055 / 780,
@@ -48,16 +48,16 @@ export const shotRatio: Record<ShotId, number> = {
   warningsConsumables: optionsWindow,
   lootWeights: optionsWindow,
   lootOptimizer: optionsWindow,
-  questMarkers: 1280 / 981,
+  questMarkers: optionsWindow,
   actionButtons: optionsWindow,
-  tooltip: 1280 / 981,
+  tooltip: optionsWindow,
   minimap: optionsWindow,
   options: optionsWindow,
-  moveMode: 1280 / 772,
+  moveMode: 1600 / 1059,
   questCompare: 4 / 3,
   questMapRing: 16 / 10,
   questLogTrack: 4 / 3,
-  procAlerts: 16 / 9,
+  procAlerts: 1440 / 810,
 }
 
 // Images in src/assets/screenshots/, found at build time.

@@ -1,9 +1,9 @@
 """Turn Ben's in-game screenshots into the web images the site uses.
 
-Usage (Python 3 with Pillow):
+Usage (Python 3 with Pillow and numpy):
     python scripts/prepare-screenshots.py [path to the WoW Forever "Screenshots" folder]
 
-Reads the curated shots in <Screenshots>/CurseForge/ plus one full screenshot, and writes WebP files to
+Reads curated shots in <Screenshots>/CurseForge/ and full screenshots from <Screenshots>, and writes WebP files to
 src/assets/screenshots/<id>.webp (one per slot in src/content/screenshots.ts) and src/assets/ingame/.
 Run it again after taking new screenshots; change MAP below when file names change.
 """
@@ -11,6 +11,7 @@ Run it again after taking new screenshots; change MAP below when file names chan
 import sys
 from pathlib import Path
 
+import numpy as np
 from PIL import Image, ImageEnhance, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -20,24 +21,39 @@ FULL = SRC / "WoWScrnShot_112726_195649.jpg"  # Stormwind, panel at the top cent
 OUT = ROOT / "src/assets/screenshots"
 OUT_INGAME = ROOT / "src/assets/ingame"
 
-# slot id -> file in CurseForge/
+# slot id -> file in CurseForge/ (curated crops from 1.8)
 MAP = {
-    "panelOptions": "04-optionen-panel.png",
-    "panelElements": "05-elemente-geld-und-taschen.png",
-    "xpMinimap": "41-ep-leiste-um-die-minimap.png",
     "xpRings": "42-ep-und-ruf-ring-um-die-minimap.png",
     "together": "27-zusammen-questen.png",
     "togetherTurnIn": "28-zusammen-questen-abgabe-hinweis.png",
-    "warningsBuffs": "19-warnungen-buffs.png",
-    "warningsConsumables": "20-warnungen-verbrauchsgueter.png",
-    "lootOptimizer": "16-loot-optimierer.png",
-    "lootWeights": "17-loot-optimierer-bewertung.png",
-    "questMarkers": "38-questmarker.png",
-    "actionButtons": "12-aktionsknoepfe.png",
-    "tooltip": "39-tooltip.png",
-    "minimap": "14-minimap.png",
-    "options": "02-optionen-allgemein.png",
-    "moveMode": "40-verschieben-modus.png",
+}
+
+# 2.0.0 shots: full screenshots (5120 x 2160, German client) taken on 12 Dec 2026.
+DAY = "WoWScrnShot_121226_"
+
+# slot id -> screenshot with the options window open; the window is found and cut out with a small margin
+WINDOW = {
+    "panelOptions": "162850",
+    "panelElements": "162857",
+    "xpMinimap": "163225",
+    "warningsBuffs": "163034",
+    "warningsConsumables": "163036",
+    "lootOptimizer": "162953",
+    "lootWeights": "162957",
+    "questMarkers": "162939",
+    "actionButtons": "162927",
+    "tooltip": "162943",
+    "minimap": "162935",
+    "options": "162839",
+}
+WINDOW_REF = "162850"
+WINDOW_BOX = (1655, 358, 3480, 1763)  # window plus a 15 px margin in the reference shot
+LOGO = (1680, 380, 2000, 470)  # logo and title in the reference shot, used to find the window
+
+# slot id -> (screenshot, crop box, boxes to blur: names of other players)
+SCENES = {
+    "moveMode": ("163112", (1660, 90, 3640, 1400), [(3060, 470, 3180, 515)]),
+    "procAlerts": ("162819", (1820, 640, 3260, 1450), []),
 }
 
 MAX_W = 1600
@@ -49,6 +65,42 @@ def save(im: Image.Image, path: Path, quality: int = 82) -> None:
         im = im.resize((MAX_W, round(im.height * MAX_W / im.width)), Image.LANCZOS)
     im.convert("RGB").save(path, "WEBP", quality=quality, method=6)
     print(f"{path.relative_to(ROOT)}  {im.width}x{im.height}  {path.stat().st_size // 1024} kB")
+
+
+def shot(n: str) -> Image.Image:
+    return Image.open(SRC / f"{DAY}{n}.jpg").convert("RGB")
+
+
+def find_window(im: Image.Image) -> tuple[int, int]:
+    """Offset of the options window against the reference shot (it sits a few px lower on some pages)."""
+    ref = np.asarray(shot(WINDOW_REF).convert("L").crop(LOGO), dtype=np.float32)
+    g = np.asarray(im.convert("L"), dtype=np.float32)
+    best = (1e9, 0, 0)
+    for dy in range(-60, 61, 2):
+        for dx in range(-40, 41, 4):
+            x0, y0 = LOGO[0] + dx, LOGO[1] + dy
+            d = np.abs(g[y0:y0 + ref.shape[0], x0:x0 + ref.shape[1]] - ref).mean()
+            best = min(best, (d, dx, dy))
+    return best[1], best[2]
+
+
+def blur(im: Image.Image, boxes) -> Image.Image:
+    for b in boxes:
+        im.paste(im.crop(b).filter(ImageFilter.GaussianBlur(10)), b[:2])
+    return im
+
+
+def window_shots() -> None:
+    for slot, n in WINDOW.items():
+        im = shot(n)
+        dx, dy = find_window(im)
+        x0, y0, x1, y1 = WINDOW_BOX
+        save(im.crop((x0 + dx, y0 + dy, x1 + dx, y1 + dy)), OUT / f"{slot}.webp")
+
+
+def scenes() -> None:
+    for slot, (n, box, hide) in SCENES.items():
+        save(blur(shot(n), hide).crop(box), OUT / f"{slot}.webp", quality=86)
 
 
 def scene_backdrop(size: tuple[int, int]) -> Image.Image:
@@ -103,10 +155,19 @@ def ingame() -> None:
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     OUT_INGAME.mkdir(parents=True, exist_ok=True)
-    for slot, name in MAP.items():
-        save(Image.open(CF / name), OUT / f"{slot}.webp")
-    radar()
-    ingame()
+    # The 1.8 sources (CurseForge/ and the Stormwind shot) are no longer in the folder; their images stay as they are.
+    if CF.exists():
+        for slot, name in MAP.items():
+            save(Image.open(CF / name), OUT / f"{slot}.webp")
+        radar()
+    else:
+        print(f"skipped {', '.join(MAP)} and radar: {CF} is missing, the existing images stay")
+    if FULL.exists():
+        ingame()
+    else:
+        print(f"skipped the start image: {FULL.name} is missing, the existing image stays")
+    window_shots()
+    scenes()
 
 
 if __name__ == "__main__":
