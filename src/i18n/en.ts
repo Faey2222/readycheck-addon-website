@@ -176,7 +176,7 @@ export const en = {
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
           'Coming in 2.0.0: “Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up and deleted at once. A button on your bags (the game’s and Baganator) opens the list',
-          'Coming in 2.0.0: in a group, a dead enemy’s tooltip lists every member with a tick or a cross for who may loot it (members using Readycheck)',
+          'Coming in 2.0.0: in a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. Other players’ names are known only from members using Readycheck',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },

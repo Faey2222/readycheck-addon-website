@@ -175,7 +175,7 @@ export const es: Dict = {
           '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
           'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
           'Con la 2.0.0: «Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen y se borran al instante. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
-          'Con la 2.0.0: en grupo, la descripción de un enemigo muerto muestra a cada miembro con una marca o una cruz según quién puede saquearlo (miembros con Readycheck)',
+          'Con la 2.0.0: en grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los nombres de otros solo se conocen de miembros con Readycheck',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },

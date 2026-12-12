@@ -40,7 +40,7 @@ export const changelog: ChangelogEntry[] = [
         'Quest comparison: who in the group has which quest, with progress; a click shares a quest with everyone who lacks it',
         'The group’s quests: a golden marker on the world map, tracked in the game with the top one showing its way, shared at once when accepted, and “Track for the group” and “Share for the group” buttons in the quest log',
         'Ignored loot: items on your list stay on the corpse or are deleted at once; in a group, a dead enemy’s tooltip shows who may loot it',
-        'Fixed: “Wanted” quests count as shareable, sturdier group sync, fewer taint errors; “Better gear” offers mail and plate only once learned from the class trainer at level 40',
+        'Fixed: “Wanted” quests count as shareable, sturdier group sync, fewer taint errors, proc art no longer flickers in combat; “Better gear” offers mail and plate only once learned from the class trainer at level 40',
       ],
       de: [
         'Neuer Name und Farbschema „Readycheck“ in Nachtblau und Gold; Einstellungen und /fqp bleiben, wie sie sind',
@@ -49,7 +49,7 @@ export const changelog: ChangelogEntry[] = [
         'Quest-Abgleich: wer in der Gruppe welche Quest hat, mit Fortschritt; ein Klick teilt eine Quest mit allen, denen sie fehlt',
         'Gruppen-Quests: goldene Markierung auf der Weltkarte, im Spiel verfolgt (die oberste zeigt ihren Weg) beim Annehmen sofort geteilt, und die Knöpfe „Für die Gruppe verfolgen“ und „Für die Gruppe teilen“ im Questlog',
         'Ignorierter Loot: Gegenstände auf deiner Liste bleiben beim Gegner liegen oder werden sofort gelöscht; in der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf',
-        'Behoben: „Gesucht“-Quests gelten als teilbar, robustere Gruppen-Synchronisation, weniger Taint-Fehler; „Bessere Ausrüstung“ bietet Schwere Rüstung und Platte erst an, wenn sie mit Stufe 40 beim Klassenlehrer gelernt sind',
+        'Behoben: „Gesucht“-Quests gelten als teilbar, robustere Gruppen-Synchronisation, weniger Taint-Fehler, Proc-Grafiken flackern im Kampf nicht mehr; „Bessere Ausrüstung“ bietet Schwere Rüstung und Platte erst an, wenn sie mit Stufe 40 beim Klassenlehrer gelernt sind',
       ],
       fr: [
         'Nouveau nom et jeu de couleurs « Readycheck » en bleu nuit et or ; les réglages et /fqp restent tels quels',
@@ -58,7 +58,7 @@ export const changelog: ChangelogEntry[] = [
         'Comparaison des quêtes : qui a quelle quête dans le groupe, avec la progression ; un clic partage une quête avec ceux à qui elle manque',
         'Les quêtes du groupe : un repère doré sur la carte du monde, suivies dans le jeu (celle du haut indique son chemin) partagées dès qu’on les accepte, et les boutons « Suivre pour le groupe » et « Partager pour le groupe » dans le journal',
         'Butin ignoré : les objets de votre liste restent sur le cadavre ou sont supprimés aussitôt ; en groupe, l’infobulle d’un ennemi mort montre qui peut le piller',
-        'Corrigé : des quêtes partageables n’apparaissent plus comme non partageables, synchronisation du groupe plus fiable, moins d’erreurs de taint ; « Meilleur équipement » ne propose les mailles et les plaques qu’une fois apprises auprès du maître de classe au niveau 40',
+        'Corrigé : des quêtes partageables n’apparaissent plus comme non partageables, synchronisation du groupe plus fiable, moins d’erreurs de taint, l’art de proc ne clignote plus en combat ; « Meilleur équipement » ne propose les mailles et les plaques qu’une fois apprises auprès du maître de classe au niveau 40',
       ],
       es: [
         'Nuevo nombre y esquema de colores «Readycheck» en azul noche y oro; los ajustes y /fqp siguen igual',
@@ -67,7 +67,7 @@ export const changelog: ChangelogEntry[] = [
         'Comparación de misiones: quién del grupo tiene cada misión, con su progreso; un clic comparte una misión con quienes no la tienen',
         'Las misiones del grupo: un marcador dorado en el mapa del mundo, seguidas en el juego (la de arriba muestra su camino) compartidas al aceptarlas, y los botones «Seguir para el grupo» y «Compartir para el grupo» en el registro',
         'Botín ignorado: los objetos de tu lista se quedan en el cadáver o se borran al instante; en grupo, la descripción de un enemigo muerto muestra quién puede saquearlo',
-        'Corregido: misiones compartibles ya no aparecen como no compartibles, sincronización del grupo más fiable, menos errores de taint; «Mejor equipo» solo ofrece malla y placas una vez aprendidas con el instructor de clase al nivel 40',
+        'Corregido: misiones compartibles ya no aparecen como no compartibles, sincronización del grupo más fiable, menos errores de taint, el arte de proc ya no parpadea en combate; «Mejor equipo» solo ofrece malla y placas una vez aprendidas con el instructor de clase al nivel 40',
       ],
       ru: [
         'Новое имя и цветовая схема «Readycheck» в ночном синем и золоте; ваши настройки и /fqp сохраняются',
@@ -76,7 +76,7 @@ export const changelog: ChangelogEntry[] = [
         'Сравнение заданий: у кого в группе какое задание и с каким прогрессом; щелчок делится заданием со всеми, у кого его нет',
         'Задания группы: золотой маркер на карте мира, отслеживание в игре (верхнее показывает путь) мгновенная передача принятых заданий и кнопки «Отслеживать для группы» и «Поделиться с группой» в журнале',
         'Игнорируемая добыча: предметы из вашего списка остаются на трупе или сразу удаляются; в группе подсказка убитого врага показывает, кто может его обыскать',
-        'Исправлено: задания, которыми можно поделиться, больше не помечаются как недоступные, синхронизация группы надёжнее, меньше ошибок taint; «Лучшее снаряжение» предлагает кольчугу и латы, только когда они изучены у учителя класса на 40-м уровне',
+        'Исправлено: задания, которыми можно поделиться, больше не помечаются как недоступные, синхронизация группы надёжнее, меньше ошибок taint, графика проков больше не мерцает в бою; «Лучшее снаряжение» предлагает кольчугу и латы, только когда они изучены у учителя класса на 40-м уровне',
       ],
       zh: [
         '新名称和“Readycheck”配色方案（夜蓝与金色）；设置和 /fqp 保持不变',
@@ -85,7 +85,7 @@ export const changelog: ChangelogEntry[] = [
         '任务对比：队伍中谁有哪个任务及其进度；点击即可将任务共享给缺少的人',
         '队伍任务：世界地图上的金色标记、在游戏中追踪（最上方的任务显示路线），接受后立即共享，以及任务日志中的“为队伍追踪”和“为队伍共享”按钮',
         '忽略的战利品：列表中的物品留在尸体上或被立即删除；组队时，死亡敌人的鼠标提示会显示谁可以拾取',
-        '修复：可共享的任务不再显示为不可共享，队伍同步更稳定，污染（taint）错误更少；“更好的装备”只有在 40 级向职业训练师学会锁甲和板甲后才会推荐它们',
+        '修复：可共享的任务不再显示为不可共享，队伍同步更稳定，污染（taint）错误更少，触发图案在战斗中不再闪烁；“更好的装备”只有在 40 级向职业训练师学会锁甲和板甲后才会推荐它们',
       ],
     },
   },
