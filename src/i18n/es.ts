@@ -102,6 +102,7 @@ export const es: Dict = {
           'En su propia ventana o en lugar de los objetivos de misión del juego',
           'Con la 2.0.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
           'Con la 2.0.0: las misiones que aceptas se comparten al instante con el grupo cuando el juego lo permite; las que te compartieron no se vuelven a compartir',
+          'Con la 2.0.0: los objetos de misión para usar aparecen a la derecha de tus propias misiones en la ventana del grupo, como en el seguimiento de misiones del juego; un clic los usa, con cantidad y tiempo de reutilización',
         ],
         shots: ['togetherTurnIn', 'together'],
       },

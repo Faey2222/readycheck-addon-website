@@ -102,6 +102,7 @@ export const fr: Dict = {
           'Dans sa propre fenêtre ou à la place des objectifs de quête du jeu',
           'Avec la 2.0.0 : les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
           'Avec la 2.0.0 : les quêtes que vous acceptez sont aussitôt partagées avec le groupe quand le jeu le permet ; celles qu’on vous a partagées ne sont pas repartagées',
+          'Avec la 2.0.0 : les objets de quête à utiliser apparaissent à droite de vos propres quêtes dans la fenêtre du groupe, comme dans le suivi des quêtes du jeu ; un clic les utilise, avec quantité et temps de recharge',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
