@@ -160,7 +160,7 @@ export const de: Dict = {
           'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Restzeit (oder wahlweise die Stapel) und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
           'Ein Ton, sobald ein Proc da ist, auch im Kampf; Waffe des Mahlstroms erklingt erst bei voller Ladung',
           'Eingerichtet als Kacheln, eine pro Proc mit seinem Bild: Ein Klick schaltet ihn an oder aus, der Knopf darunter wählt, wo er erscheint',
-          'Größe, Deckkraft, Pulsieren und Countdown einstellbar',
+          'Größe, Deckkraft, Pulsieren und Countdown einstellbar, die Zahlen auf den Bildern mit eigener Schrift, Farbe und Kontur',
         ],
         shots: ['procAlerts'],
       },

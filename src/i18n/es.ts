@@ -159,7 +159,7 @@ export const es: Dict = {
           'Chamanes: Arma vorágine se construye con cada acumulación, muestra el tiempo restante (o, si quieres, las acumulaciones) y hace brillar Descarga de relámpagos y Cadena de relámpagos con 5',
           'Un sonido en cuanto aparece un proc, también en combate; Arma vorágine solo suena con la carga completa',
           'Se configura con mosaicos, uno por proc con su imagen: un clic lo activa o desactiva, el botón de debajo elige dónde aparece',
-          'Tamaño, opacidad, latido y cuenta atrás ajustables',
+          'Tamaño, opacidad, latido y cuenta atrás ajustables, y los números de las imágenes con fuente, color y contorno a elegir',
         ],
         shots: ['procAlerts'],
       },

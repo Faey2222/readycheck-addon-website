@@ -160,7 +160,7 @@ export const en = {
           'Shamans: Maelstrom Weapon builds up with every stack, shows the time left (or the stacks, if you like) and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
           'A sound the moment a proc is up, in combat too; Maelstrom Weapon only sounds once fully charged',
           'Set up as tiles, one per proc with its picture: a click switches it on or off, the button below picks where it shows',
-          'Size, opacity, pulse and countdown adjustable',
+          'Size, opacity, pulse and countdown adjustable, and the numbers on the pictures in your choice of font, colour and outline',
         ],
         shots: ['procAlerts'],
       },

@@ -159,7 +159,7 @@ export const fr: Dict = {
           'Chamans : Arme du Maelström se construit à chaque cumul, affiche le temps restant (ou, au choix, les cumuls) et fait briller Éclair et Chaîne d’éclairs à 5 cumuls',
           'Un son dès qu’un proc arrive, aussi en combat ; Arme du Maelström ne sonne qu’une fois pleinement chargée',
           'Réglé sous forme de tuiles, une par proc avec son image : un clic l’active ou le désactive, le bouton en dessous choisit où il s’affiche',
-          'Taille, opacité, pulsation et compte à rebours réglables',
+          'Taille, opacité, pulsation et compte à rebours réglables, et les nombres sur les images avec police, couleur et contour au choix',
         ],
         shots: ['procAlerts'],
       },
