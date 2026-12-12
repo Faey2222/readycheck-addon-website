@@ -102,6 +102,7 @@ export const en = {
           'Group XP: everyone’s level, XP bar, free bag slots and ammunition',
           'As its own window or in place of the game’s quest objectives',
           'Coming in 2.0.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
+          'Coming in 2.0.0: quests you accept are shared with the group at once when the game allows it; quests shared to you are not passed on',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -174,6 +175,8 @@ export const en = {
           'Looted something better? A window offers to equip it and says why',
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
+          'Coming in 2.0.0: “Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up and deleted at once. A button on your bags (the game’s and Baganator) opens the list',
+          'Coming in 2.0.0: in a group, a dead enemy’s tooltip lists every member with a tick or a cross for who may loot it (members using Readycheck)',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -189,7 +192,7 @@ export const en = {
         {
           title: 'Quest log',
           soon: true,
-          text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window and takes it out again with “Stop group tracking”, everyone else suggests it. Share with the quest log’s own “Share” button, and the others’ addon accepts the quest for them.',
+          text: 'A “Track for the group” button in the quest details: the group leader puts the quest into the group window and takes it out again with “Stop group tracking”, everyone else suggests it. Next to it, “Share for the group” shares the quest, and members using Readycheck accept it at once.',
           shot: 'questLogTrack',
         },
         {

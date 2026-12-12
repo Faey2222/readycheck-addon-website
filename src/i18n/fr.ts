@@ -101,6 +101,7 @@ export const fr: Dict = {
           'XP du groupe : niveau, barre d’XP, places libres et munitions de chacun',
           'Dans sa propre fenêtre ou à la place des objectifs de quête du jeu',
           'Avec la 2.0.0 : les quêtes du groupe sont suivies dans le jeu, celle du haut devient la quête ciblée et indique son chemin ; le chef les trie avec une flèche, pour tout le groupe',
+          'Avec la 2.0.0 : les quêtes que vous acceptez sont aussitôt partagées avec le groupe quand le jeu le permet ; celles qu’on vous a partagées ne sont pas repartagées',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -173,6 +174,8 @@ export const fr: Dict = {
           'Un meilleur objet ramassé ? Une fenêtre propose de l’équiper et explique pourquoi',
           'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
           'Profils, pondérations et plafond de toucher réglables, partageables par export',
+          'Avec la 2.0.0 : « Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés et supprimés aussitôt. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
+          'Avec la 2.0.0 : en groupe, l’infobulle d’un ennemi mort affiche chaque membre avec une coche ou une croix selon qui peut le piller (membres utilisant Readycheck)',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -188,7 +191,7 @@ export const fr: Dict = {
         {
           title: 'Journal de quêtes',
           soon: true,
-          text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe et la retire avec « Ne plus suivre », les autres la proposent. Partagez avec le bouton « Partager » du journal, et l’addon des autres accepte la quête pour eux.',
+          text: 'Un bouton « Suivre pour le groupe » dans les détails de quête : le chef ajoute la quête à la fenêtre du groupe et la retire avec « Ne plus suivre », les autres la proposent. À côté, « Partager pour le groupe » partage la quête, et les membres utilisant Readycheck l’acceptent aussitôt.',
           shot: 'questLogTrack',
         },
         {

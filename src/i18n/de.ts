@@ -102,6 +102,7 @@ export const de: Dict = {
           'EP der Gruppe: Stufe, EP-Leiste, freie Taschenplätze und Munition aller',
           'Als eigenes Fenster oder an der Stelle der Questziele des Spiels',
           'Kommt mit 2.0.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
+          'Kommt mit 2.0.0: Angenommene Quests werden sofort mit der Gruppe geteilt, wenn das Spiel es zulässt; Quests, die dir geteilt wurden, werden nicht weitergeteilt',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -174,6 +175,8 @@ export const de: Dict = {
           'Besseres Teil gelootet? Ein Fenster bietet das Anlegen an und sagt, warum',
           'Taschen voll? Readycheck sagt dir, was sich zu behalten lohnt',
           'Profile, Gewichtungen und Trefferobergrenze anpassbar, teilbar per Export',
+          'Kommt mit 2.0.0: „Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben und sofort gelöscht. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
+          'Kommt mit 2.0.0: In der Gruppe zeigt der Tooltip eines toten Gegners jedes Mitglied mit Haken oder Kreuz, je nachdem, wer plündern darf (Mitglieder mit Readycheck)',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -189,7 +192,7 @@ export const de: Dict = {
         {
           title: 'Questlog',
           soon: true,
-          text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf und mit „Nicht mehr verfolgen“ wieder heraus, alle anderen schlagen sie vor. Teilst du über den „Teilen“-Knopf des Questlogs, nimmt das Addon der anderen die Quest automatisch an.',
+          text: 'Der Knopf „Für die Gruppe verfolgen“ in den Questdetails: Die Gruppenleitung nimmt die Quest ins Gruppenfenster auf und mit „Nicht mehr verfolgen“ wieder heraus, alle anderen schlagen sie vor. Daneben teilt „Für die Gruppe teilen“ die Quest, und Mitglieder mit Readycheck nehmen sie sofort an.',
           shot: 'questLogTrack',
         },
         {

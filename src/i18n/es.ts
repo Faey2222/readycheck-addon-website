@@ -101,6 +101,7 @@ export const es: Dict = {
           'PE del grupo: nivel, barra de PE, espacio libre y munición de todos',
           'En su propia ventana o en lugar de los objetivos de misión del juego',
           'Con la 2.0.0: las misiones del grupo se siguen en el juego y la de arriba pasa a ser la misión enfocada que muestra su camino; el líder las ordena con una flecha, para todos',
+          'Con la 2.0.0: las misiones que aceptas se comparten al instante con el grupo cuando el juego lo permite; las que te compartieron no se vuelven a compartir',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
@@ -173,6 +174,8 @@ export const es: Dict = {
           '¿Has despojado algo mejor? Una ventana te ofrece equipártelo y explica por qué',
           '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
           'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
+          'Con la 2.0.0: «Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen y se borran al instante. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
+          'Con la 2.0.0: en grupo, la descripción de un enemigo muerto muestra a cada miembro con una marca o una cruz según quién puede saquearlo (miembros con Readycheck)',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
       },
@@ -188,7 +191,7 @@ export const es: Dict = {
         {
           title: 'Registro de misiones',
           soon: true,
-          text: 'Un botón «Seguir para el grupo» en los detalles de misión: el líder añade la misión a la ventana del grupo y la quita con «Dejar de seguir», los demás la proponen. Comparte con el botón «Compartir» del registro y el addon de los demás acepta la misión por ellos.',
+          text: 'Un botón «Seguir para el grupo» en los detalles de misión: el líder añade la misión a la ventana del grupo y la quita con «Dejar de seguir», los demás la proponen. Al lado, «Compartir para el grupo» comparte la misión y los miembros con Readycheck la aceptan al instante.',
           shot: 'questLogTrack',
         },
         {
