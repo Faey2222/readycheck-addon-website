@@ -157,6 +157,7 @@ export const es: Dict = {
           'Claridad mental, Trance de las Sombras, Dedos de escarcha y más, para todas las clases',
           'Abrumar, Revancha, Estocada, Contraataque y Mordedura de mangosta tras esquivar o parar',
           'Chamanes: Arma vorágine se construye con cada acumulación, muestra el tiempo restante (o, si quieres, las acumulaciones) y hace brillar Descarga de relámpagos y Cadena de relámpagos con 5',
+          'Un sonido en cuanto aparece un proc, también en combate; Arma vorágine solo suena con la carga completa',
           'Cada proc se activa por separado; posición, tamaño, opacidad, latido, cuenta atrás y sonido ajustables',
         ],
         shots: ['procAlerts'],

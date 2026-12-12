@@ -158,6 +158,7 @@ export const de: Dict = {
           'Freizaubern, Schattentrance, Eisige Finger und mehr, für alle Klassen',
           'Überwältigen, Rache, Riposte, Gegenangriff und Mungobiss nach Ausweichen oder Parieren',
           'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Restzeit (oder wahlweise die Stapel) und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
+          'Ein Ton, sobald ein Proc da ist, auch im Kampf; Waffe des Mahlstroms erklingt erst bei voller Ladung',
           'Jeder Proc einzeln an oder aus; Ort, Größe, Deckkraft, Pulsieren, Countdown und Ton einstellbar',
         ],
         shots: ['procAlerts'],

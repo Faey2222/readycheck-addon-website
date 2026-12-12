@@ -158,6 +158,7 @@ export const en = {
           'Clearcasting, Shadow Trance, Fingers of Frost and more, for every class',
           'Overpower, Revenge, Riposte, Counterattack and Mongoose Bite after a dodge or parry',
           'Shamans: Maelstrom Weapon builds up with every stack, shows the time left (or the stacks, if you like) and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
+          'A sound the moment a proc is up, in combat too; Maelstrom Weapon only sounds once fully charged',
           'Each proc on or off; place, size, opacity, pulse, countdown and sound adjustable',
         ],
         shots: ['procAlerts'],
