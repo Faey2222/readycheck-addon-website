@@ -174,7 +174,7 @@ export const es: Dict = {
           '¿Has despojado algo mejor? Una ventana te ofrece equipártelo y explica por qué',
           '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
           'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
-          'Con la 2.0.0: «Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen y un botón en la parte superior de la pantalla ofrece borrarlos («Borrar 2x Paño de lino»), nunca lo que ya tenías. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
+          'Con la 2.0.0: «Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
           'Con la 2.0.0: en grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los demás no necesitan el addon para ello; solo si el juego no nombra a nadie, Readycheck pregunta a los miembros que lo usan',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
