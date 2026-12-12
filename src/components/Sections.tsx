@@ -17,6 +17,7 @@ export function Intro() {
       <div className="container intro__grid">
         <Reveal className="intro__head">
           <h2 id="intro-title">{t.intro.title}</h2>
+          <Makers />
         </Reveal>
         <Reveal delay={100} className="intro__body">
           <p>{t.intro.text}</p>
@@ -31,6 +32,24 @@ export function Intro() {
         </Reveal>
       </div>
     </section>
+  )
+}
+
+/** "From the makers of Darkmoon Arcade": a small note with its logo, linking to its CurseForge page. */
+function Makers() {
+  const { t } = useI18n()
+  return (
+    <a className="makers" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
+      <span className="makers__by">{t.makers.by}</span>
+      <img src={darkmoonLogo} alt="Darkmoon Arcade" width="190" height="64" loading="lazy" />
+      <span className="makers__text">
+        {t.makers.text}
+        <span className="makers__cta">
+          {t.makers.cta}
+          <Icon name="external" />
+        </span>
+      </span>
+    </a>
   )
 }
 
@@ -293,30 +312,6 @@ export function Faq() {
             </Reveal>
           ))}
         </div>
-      </div>
-    </section>
-  )
-}
-
-/** "From the makers of Darkmoon Arcade": our other addon, with its logo and a link to CurseForge. */
-export function Makers() {
-  const { t } = useI18n()
-  return (
-    <section id="makers" className="section makers" aria-labelledby="makers-title">
-      <div className="container">
-        <Reveal className="makers__card">
-          <a className="makers__logo" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
-            <img src={darkmoonLogo} alt="Darkmoon Arcade" width="380" height="128" loading="lazy" />
-          </a>
-          <div className="makers__copy">
-            <h2 id="makers-title">{t.makers.title}</h2>
-            <p>{t.makers.text}</p>
-            <a className="btn btn--ghost" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
-              <Icon name="external" />
-              {t.makers.cta}
-            </a>
-          </div>
-        </Reveal>
       </div>
     </section>
   )

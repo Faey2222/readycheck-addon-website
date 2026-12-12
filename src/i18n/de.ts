@@ -290,9 +290,9 @@ export const de: Dict = {
 
 
   makers: {
-    title: 'Von den Machern von Darkmoon Arcade',
-    text: 'Eine wachsende Sammlung liebevoll gemachter Minispiele für lange Flugrouten: Sie öffnet sich beim Abflug, zeigt die restliche Flugzeit und pausiert bei der Landung.',
-    cta: 'Darkmoon Arcade auf CurseForge',
+    by: 'Von den Machern von',
+    text: 'Minispiele für lange Flugrouten',
+    cta: 'auf CurseForge',
   },
   footer: {
     tagline: 'Quality of Life für WoW: Forever.',

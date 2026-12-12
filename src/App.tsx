@@ -1,7 +1,7 @@
 import { I18nProvider, useI18n } from './i18n'
 import { Header } from './components/Header'
 import { Hero } from './components/Hero'
-import { Changelog, Download, Faq, Features, Footer, Intro, Makers } from './components/Sections'
+import { Changelog, Download, Faq, Features, Footer, Intro } from './components/Sections'
 
 function Page() {
   const { t } = useI18n()
@@ -18,7 +18,6 @@ function Page() {
         <Changelog />
         <Download />
         <Faq />
-        <Makers />
       </main>
       <Footer />
     </>

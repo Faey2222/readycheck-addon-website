@@ -290,9 +290,9 @@ export const en = {
 
 
   makers: {
-    title: 'From the makers of Darkmoon Arcade',
-    text: 'A growing collection of polished mini games for long flight paths: it opens on take-off, shows the remaining flight time and pauses when you land.',
-    cta: 'Darkmoon Arcade on CurseForge',
+    by: 'From the makers of',
+    text: 'Mini games for long flight paths',
+    cta: 'on CurseForge',
   },
   footer: {
     tagline: 'Quality of life for WoW: Forever.',
