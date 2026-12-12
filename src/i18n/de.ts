@@ -103,7 +103,7 @@ export const de: Dict = {
           'Als eigenes Fenster oder an der Stelle der Questziele des Spiels',
           'Kommt mit 2.0.0: Die Gruppen-Quests werden im Spiel verfolgt, die oberste wird die fokussierte Quest und zeigt ihren Weg; die Gruppenleitung sortiert sie per Pfeil, für alle',
           'Kommt mit 2.0.0: Angenommene Quests werden sofort mit der Gruppe geteilt, wenn das Spiel es zulässt; Quests, die dir geteilt wurden, werden nicht weitergeteilt',
-          'Kommt mit 2.0.0: Quest-Gegenstände zum Benutzen stehen im Gruppenfenster rechts an deinen eigenen Quests, wie im Questtracker des Spiels; ein Klick benutzt sie, Anzahl und Abklingzeit werden angezeigt',
+          'Kommt mit 2.0.0: Quest-Gegenstände zum Benutzen stehen im Gruppenfenster vor deinen eigenen Quests, gerahmt wie die übrigen Gegenstände des Panels; ein Klick benutzt sie, Anzahl und Abklingzeit werden angezeigt',
         ],
         shots: ['togetherTurnIn', 'together'],
       },

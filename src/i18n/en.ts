@@ -103,7 +103,7 @@ export const en = {
           'As its own window or in place of the game’s quest objectives',
           'Coming in 2.0.0: the group’s quests are tracked in the game, and the top one becomes the focused quest that shows its way; the group leader sorts them with an arrow, for everyone',
           'Coming in 2.0.0: quests you accept are shared with the group at once when the game allows it; quests shared to you are not passed on',
-          'Coming in 2.0.0: quest items to use sit right of your own quests in the group window, as in the game’s quest tracker; a click uses them, with count and cooldown shown',
+          'Coming in 2.0.0: quest items to use sit in front of your own quests in the group window, framed like the panel’s other items; a click uses them, with count and cooldown shown',
         ],
         shots: ['togetherTurnIn', 'together'],
       },
