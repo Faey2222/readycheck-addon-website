@@ -156,7 +156,7 @@ export const fr: Dict = {
         bullets: [
           'Idées claires, Transe de l’ombre, Doigts de givre et d’autres, pour toutes les classes',
           'Fulgurance, Vengeance, Riposte, Contre-attaque et Morsure de la mangouste après une esquive ou une parade',
-          'Chamans : Arme du Maelström se construit à chaque cumul, affiche le nombre et fait briller Éclair et Chaîne d’éclairs à 5 cumuls',
+          'Chamans : Arme du Maelström se construit à chaque cumul, affiche le temps restant (ou, au choix, les cumuls) et fait briller Éclair et Chaîne d’éclairs à 5 cumuls',
           'Chaque proc activable à part ; position, taille, opacité, pulsation, compte à rebours et son réglables',
         ],
         shots: ['procAlerts'],

@@ -157,7 +157,7 @@ export const en = {
         bullets: [
           'Clearcasting, Shadow Trance, Fingers of Frost and more, for every class',
           'Overpower, Revenge, Riposte, Counterattack and Mongoose Bite after a dodge or parry',
-          'Shamans: Maelstrom Weapon builds up with every stack, shows the number and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
+          'Shamans: Maelstrom Weapon builds up with every stack, shows the time left (or the stacks, if you like) and lets Lightning Bolt and Chain Lightning glow at 5 stacks',
           'Each proc on or off; place, size, opacity, pulse, countdown and sound adjustable',
         ],
         shots: ['procAlerts'],

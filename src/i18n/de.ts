@@ -157,7 +157,7 @@ export const de: Dict = {
         bullets: [
           'Freizaubern, Schattentrance, Eisige Finger und mehr, für alle Klassen',
           'Überwältigen, Rache, Riposte, Gegenangriff und Mungobiss nach Ausweichen oder Parieren',
-          'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Zahl und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
+          'Schamanen: Waffe des Mahlstroms baut sich mit jedem Stapel auf, zeigt die Restzeit (oder wahlweise die Stapel) und lässt Blitzschlag und Kettenblitzschlag bei 5 Stapeln leuchten',
           'Jeder Proc einzeln an oder aus; Ort, Größe, Deckkraft, Pulsieren, Countdown und Ton einstellbar',
         ],
         shots: ['procAlerts'],
