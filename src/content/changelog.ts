@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.1.2',
+    date: '2026-12-13',
+    title: {
+      en: 'New characters on the right realm',
+      de: 'Neue Charaktere auf dem richtigen Realm',
+      fr: 'Les nouveaux personnages sur le bon royaume',
+      es: 'Los personajes nuevos en el reino correcto',
+      ru: 'Новые персонажи в правильном мире',
+      zh: '新角色归入正确的服务器',
+    },
+    items: {
+      en: [
+        'Fixed: a new character no longer lands under no realm (the game lately does not tell the realm’s name) and so goes missing from the gold overview and the mail list; Readycheck learns each realm from the characters it already knows, by the server they play on',
+        'A character still under “Realm unknown” gets a button per realm under General › Characters, such as “To PvP”, to put it where it belongs',
+      ],
+      de: [
+        'Behoben: Ein neuer Charakter landet nicht mehr ohne Realm (das Spiel nennt den Realm-Namen zurzeit nicht) und fehlt damit nicht mehr in Gold-Übersicht und Post-Liste; Readycheck lernt jeden Realm über die Server-Nummer der Charaktere, die es schon kennt',
+        'Steht ein Charakter trotzdem unter „Realm unbekannt“, ordnet ihn unter Allgemein › Charaktere ein Knopf je Realm zu, etwa „Zu PvP“',
+      ],
+      fr: [
+        'Corrigé : un nouveau personnage n’arrive plus sans royaume (le jeu n’indique plus son nom en ce moment) et ne manque donc plus dans l’aperçu de l’or ni dans la liste du courrier ; Readycheck apprend chaque royaume grâce au serveur des personnages qu’il connaît déjà',
+        'Un personnage resté sous « Royaume inconnu » reçoit sous Général › Personnages un bouton par royaume, comme « Vers PvP », pour le ranger au bon endroit',
+      ],
+      es: [
+        'Corregido: un personaje nuevo ya no queda sin reino (el juego no indica ahora su nombre) y ya no falta en el resumen de oro ni en la lista del correo; Readycheck aprende cada reino por el servidor de los personajes que ya conoce',
+        'Un personaje que siga en «Reino desconocido» recibe en General › Personajes un botón por reino, como «A PvP», para asignarlo al correcto',
+      ],
+      ru: [
+        'Исправлено: новый персонаж больше не остаётся без мира (игра сейчас не сообщает его название) и не пропадает из обзора золота и списка почты; Readycheck узнаёт каждый мир по серверу уже известных персонажей',
+        'Если персонаж всё же остался в «Мир неизвестен», в разделе «Общие» › «Персонажи» есть кнопка для каждого мира, например «В PvP», чтобы указать нужный',
+      ],
+      zh: [
+        '已修复：新角色不再没有服务器（游戏目前不提供服务器名称），因此不会再从金币总览和邮件列表中消失；Readycheck 会根据已知角色所在的服务器识别每个服务器',
+        '若角色仍显示为“服务器未知”，可在“常规 › 角色”中用每个服务器对应的按钮（如“移至 PvP”）将其归入正确的服务器',
+      ],
+    },
+  },
+  {
     version: '2.1.1',
     date: '2026-12-13',
     title: {
