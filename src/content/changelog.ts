@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.1.1',
+    date: '2026-12-13',
+    title: {
+      en: 'Group numbers kept up to date',
+      de: 'Gruppenzahlen bleiben aktuell',
+      fr: 'Les chiffres du groupe restent à jour',
+      es: 'Las cifras del grupo se mantienen al día',
+      ru: 'Цифры группы снова актуальны',
+      zh: '队伍进度数字保持最新',
+    },
+    items: {
+      en: [
+        'Fixed: in Questing together, the group’s progress numbers no longer stay behind, for the leader and the members alike',
+        'Readycheck keeps to the server’s limit for addon messages, sends only the newest progress of a quest and puts the group’s messages before enemy-radar sightings; a member whose list no longer matches is asked again after half a minute at most',
+      ],
+      de: [
+        'Behoben: In „Zusammen questen“ bleiben die Fortschrittszahlen der Gruppe nicht mehr stehen, beim Leiter wie bei den Mitgliedern',
+        'Readycheck hält das Server-Limit für Addon-Nachrichten ein, sendet je Quest nur den neuesten Fortschritt und schickt Gruppen-Nachrichten vor Feindradar-Sichtungen; passt die Liste eines Mitglieds nicht mehr, wird nach spätestens einer halben Minute neu abgeglichen',
+      ],
+      fr: [
+        'Corrigé : dans Quêtes en groupe, les chiffres de progression du groupe ne restent plus figés, pour le chef comme pour les membres',
+        'Readycheck respecte la limite du serveur pour les messages d’addon, n’envoie que la dernière progression d’une quête et fait passer les messages du groupe avant les repérages du radar ; si la liste d’un membre ne correspond plus, elle est redemandée au bout d’une demi-minute au plus',
+      ],
+      es: [
+        'Corregido: en Misiones en grupo, las cifras de progreso del grupo ya no se quedan atrás, ni para el líder ni para los miembros',
+        'Readycheck respeta el límite del servidor para los mensajes de addon, envía solo el progreso más reciente de cada misión y antepone los mensajes del grupo a los avistamientos del radar; si la lista de un miembro ya no coincide, se vuelve a pedir en medio minuto como máximo',
+      ],
+      ru: [
+        'Исправлено: в «Заданиях вместе» цифры прогресса группы больше не застревают — ни у лидера, ни у участников',
+        'Readycheck соблюдает лимит сервера на сообщения аддонов, отправляет только последний прогресс задания и ставит сообщения группы перед обнаружениями радара; если список участника больше не совпадает, он запрашивается заново не позже чем через полминуты',
+      ],
+      zh: [
+        '已修复：在“组队任务”中，队伍的进度数字不再停滞，队长和队员都是如此',
+        'Readycheck 遵守服务器对插件消息的限制，每个任务只发送最新进度，并让队伍消息优先于敌人雷达发现；若某位队员的列表不再一致，最多半分钟后重新同步',
+      ],
+    },
+  },
+  {
     version: '2.1.0',
     date: '2026-12-13',
     title: {
