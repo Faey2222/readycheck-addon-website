@@ -235,7 +235,7 @@ export const es: Dict = {
         {
           title: 'Emotes rápidos',
           isNew: true,
-          text: 'Emotes con una tecla, en una rueda con el aspecto de la rueda de avisos del juego. Mantén la tecla, apunta a un emote, suelta: listo. Una pulsación corta deja la rueda abierta para un clic; el centro, Esc o un clic derecho cancelan. De 2 a 8 emotes, cada uno entre 27, por defecto Hola, Agradecer, Reír, Sentarse y Adiós. Se abre en el cursor si quieres, tamaño ajustable; la tecla se elige en la página de opciones o en los atajos del juego en AddOns.',
+          text: 'Emotes con una tecla, en una rueda con el aspecto de la rueda de avisos del juego. Mantén la tecla, apunta a un emote, suelta: listo. Una pulsación corta deja la rueda abierta para un clic; el centro, Esc o un clic derecho cancelan. De 2 a 8 emotes, cada uno entre 27, por defecto Hola, Agradecer, Reír, Sentarse y Adiós. Se abre en el cursor si quieres, tamaño ajustable; la tecla se elige en la página de opciones o en los atajos del juego en AddOns. También valen botones del ratón: botón central, botones 4 y 5 o la rueda, también con Ctrl, Alt o Mayús.',
         },
       ],
     },

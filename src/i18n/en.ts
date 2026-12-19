@@ -236,7 +236,7 @@ export const en = {
         {
           title: 'Quick emotes',
           isNew: true,
-          text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns.',
+          text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns. Mouse buttons work too: middle button, buttons 4 and 5 or the wheel, also with Ctrl, Alt or Shift.',
         },
       ],
     },

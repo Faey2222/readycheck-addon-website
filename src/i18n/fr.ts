@@ -235,7 +235,7 @@ export const fr: Dict = {
         {
           title: 'Emotes rapides',
           isNew: true,
-          text: 'Des emotes d’une touche, dans une roue au style de la roue de signalement du jeu. Maintenez la touche, visez une emote, relâchez : c’est fait. Un appui bref laisse la roue ouverte pour un clic ; le centre, Échap ou un clic droit annule. 2 à 8 emotes, chacune parmi 27, par défaut Bonjour, Remercier, Rire, S’asseoir et Au revoir. Ouverture au curseur si vous le voulez, taille réglable ; la touche se règle sur la page d’options ou dans les raccourcis du jeu sous AddOns.',
+          text: 'Des emotes d’une touche, dans une roue au style de la roue de signalement du jeu. Maintenez la touche, visez une emote, relâchez : c’est fait. Un appui bref laisse la roue ouverte pour un clic ; le centre, Échap ou un clic droit annule. 2 à 8 emotes, chacune parmi 27, par défaut Bonjour, Remercier, Rire, S’asseoir et Au revoir. Ouverture au curseur si vous le voulez, taille réglable ; la touche se règle sur la page d’options ou dans les raccourcis du jeu sous AddOns. Les boutons de la souris marchent aussi : bouton du milieu, boutons 4 et 5 ou la molette, aussi avec Ctrl, Alt ou Maj.',
         },
       ],
     },
