@@ -239,7 +239,7 @@ export const en = {
         {
           title: 'Moving in the game’s Edit Mode',
           isNew: true,
-          text: 'Bars set free, warnings, loot text, cast bars, enemy alerts and the roll windows move in the game’s own Edit Mode (Esc → Edit Mode), beside the game’s frames and in their look. A click picks one, and a small window resets its position or opens its settings; with the game’s grid shown and Snap on, they land on the grid.',
+          text: 'Bars set free, warnings, loot text, cast bars, enemy alerts and the roll windows move in the game’s own Edit Mode (Esc → Edit Mode, or the button in Readycheck’s settings), beside the game’s frames and in their look. A click picks one, and a small window resets its position or opens its settings; with the game’s grid shown and Snap on, they land on the grid.',
         },
         {
           title: 'Nameplates',

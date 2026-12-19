@@ -238,7 +238,7 @@ export const fr: Dict = {
         {
           title: 'Déplacement en mode Édition',
           isNew: true,
-          text: 'Barres libérées, alertes, texte de butin, barres d’incantation, alertes du radar et fenêtres de jets se déplacent dans le mode Édition du jeu (Échap → Mode Édition), à côté de ses cadres et dans son style. Un clic en choisit un, une petite fenêtre réinitialise sa position ou ouvre ses réglages ; avec la grille du jeu affichée et l’aimantation active, ils se calent sur la grille.',
+          text: 'Barres libérées, alertes, texte de butin, barres d’incantation, alertes du radar et fenêtres de jets se déplacent dans le mode Édition du jeu (Échap → Mode Édition, ou le bouton dans les réglages de Readycheck), à côté de ses cadres et dans son style. Un clic en choisit un, une petite fenêtre réinitialise sa position ou ouvre ses réglages ; avec la grille du jeu affichée et l’aimantation active, ils se calent sur la grille.',
         },
         {
           title: 'Barres de nom',

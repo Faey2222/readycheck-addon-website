@@ -239,7 +239,7 @@ export const de: Dict = {
         {
           title: 'Verschieben im Bearbeitungsmodus',
           isNew: true,
-          text: 'Frei platzierte Leisten, Warnungen, Loot-Text, Zauberleisten, Gegner-Warnungen des Radars und die Würfelfenster verschiebst du im Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus), neben dessen Rahmen und in seiner Optik. Ein Klick wählt eines aus, ein kleines Fenster setzt die Position zurück oder öffnet die Einstellungen; sind Raster und Einrasten des Spiels an, landen sie auf dem Raster.',
+          text: 'Frei platzierte Leisten, Warnungen, Loot-Text, Zauberleisten, Gegner-Warnungen des Radars und die Würfelfenster verschiebst du im Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus oder der Knopf in den Einstellungen von Readycheck), neben dessen Rahmen und in seiner Optik. Ein Klick wählt eines aus, ein kleines Fenster setzt die Position zurück oder öffnet die Einstellungen; sind Raster und Einrasten des Spiels an, landen sie auf dem Raster.',
         },
         {
           title: 'Namensplaketten',
