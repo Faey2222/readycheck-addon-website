@@ -222,6 +222,16 @@ export const en = {
           text: 'Everything Readycheck puts on screen is moved in one mode, with a grid to snap to.',
           shot: 'moveMode',
         },
+        {
+          title: 'Nameplates',
+          isNew: true,
+          text: 'Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as a “Combo bar” in the game’s look or “Classic”, in combat too, where the game hides the number from addons. After a target switch, the enemy still holding your points shows them fainter (“Points left on another enemy”). Look, above or below the bar, size and spacing are yours to set. The “Nameplates” page with the tabs “Quest markers” and “Combo points” shows a preview of an enemy nameplate with your settings.',
+        },
+        {
+          title: 'Druid mana',
+          isNew: true,
+          text: 'In Cat and Bear Form your mana stays in sight in a third bar of the player frame, in the game’s own art. The bar turns grey (colour of your choice) while the mana is too little for a shift, and a fine line marks the shift cost, read from the game. Works in combat too; the number can be switched off, and the options page shows a preview.',
+        },
       ],
     },
   },

@@ -221,6 +221,16 @@ export const es: Dict = {
           text: 'Todo lo que Readycheck pone en pantalla se mueve en un solo modo, con una cuadrícula para ajustar.',
           shot: 'moveMode',
         },
+        {
+          title: 'Placas de nombre',
+          isNew: true,
+          text: 'Los pícaros, y los druidas en forma felina, ven sus puntos de combo en la barra de salud del objetivo, como «Barra de combo» con el aspecto del juego o «Clásico», también en combate, donde el juego oculta el número a los addons. Tras cambiar de objetivo, el enemigo que conserva tus puntos los muestra más tenues («Puntos en otro enemigo»). Aspecto, encima o debajo de la barra, tamaño y separación son ajustables. La página «Placas de nombre», con las pestañas «Marcadores de misión» y «Puntos de combo», muestra una vista previa de una placa enemiga con tus ajustes.',
+        },
+        {
+          title: 'Maná de druida',
+          isNew: true,
+          text: 'En forma felina y de oso tu maná sigue a la vista en una tercera barra del marco del jugador, con el arte original del juego. La barra se vuelve gris (color a elegir) mientras el maná no alcance para un cambio, y una línea fina marca el coste del cambio de forma, leído del juego. Funciona también en combate; el número se puede ocultar, y la página de opciones muestra una vista previa.',
+        },
       ],
     },
   },

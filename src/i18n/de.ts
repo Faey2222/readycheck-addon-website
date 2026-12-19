@@ -222,6 +222,16 @@ export const de: Dict = {
           text: 'Alles, was Readycheck auf den Bildschirm bringt, verschiebst du in einem Modus, mit Raster zum Einrasten.',
           shot: 'moveMode',
         },
+        {
+          title: 'Namensplaketten',
+          isNew: true,
+          text: 'Schurken und Druiden in Katzengestalt sehen ihre Combo-Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ im Look des Spiels oder „Klassisch“, auch im Kampf, wo das Spiel die Zahl vor Addons verbirgt. Nach einem Zielwechsel zeigt der Gegner, der deine Punkte noch hält, sie blasser an („Punkte auf anderem Gegner“). Aussehen, über oder unter der Leiste, Größe und Abstand stellst du selbst ein. Die Seite „Namensplaketten“ mit den Tabs „Questmarker“ und „Combo-Punkte“ zeigt eine Vorschau einer Gegnerplakette mit deinen Einstellungen.',
+        },
+        {
+          title: 'Druiden-Mana',
+          isNew: true,
+          text: 'In Katzen- und Bärengestalt bleibt dein Mana in einer dritten Leiste des Spielerrahmens sichtbar, in der Originalgrafik des Spiels. Die Leiste wird grau (Farbe wählbar), solange das Mana nicht für einen Wechsel reicht, und eine feine Linie markiert die Gestaltwandel-Kosten, vom Spiel gelesen. Funktioniert auch im Kampf; die Zahl lässt sich abschalten, und die Optionsseite zeigt eine Vorschau.',
+        },
       ],
     },
   },

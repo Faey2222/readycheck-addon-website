@@ -150,10 +150,10 @@ export function Features() {
         <ul className="more-grid">
           {t.features.more.items.map((m, i) => (
             <Reveal as="li" key={m.title} delay={(i % 3) * 90} className="more-card">
-              <Shot id={m.shot as ShotId} />
+              {m.shot && <Shot id={m.shot as ShotId} />}
               <h4>
                 {m.title}
-                <NewBadge isNew={false} soon={'soon' in m && !!m.soon} />
+                <NewBadge isNew={'isNew' in m && !!m.isNew} soon={'soon' in m && !!m.soon} />
               </h4>
               <p>{m.text}</p>
             </Reveal>

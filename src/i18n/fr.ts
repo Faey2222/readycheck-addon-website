@@ -221,6 +221,16 @@ export const fr: Dict = {
           text: 'Tout ce que Readycheck affiche se déplace dans un seul mode, avec une grille pour aimanter.',
           shot: 'moveMode',
         },
+        {
+          title: 'Barres de nom',
+          isNew: true,
+          text: 'Les voleurs, et les druides en forme de félin, voient leurs points de combo sur la barre de vie de leur cible, en « Barre de combo » dans le style du jeu ou en « Classique », aussi en combat, où le jeu cache ce nombre aux addons. Après un changement de cible, l’ennemi qui garde vos points les affiche plus pâles (« Points restés sur un autre ennemi »). Apparence, au-dessus ou sous la barre, taille et espacement se règlent. La page « Barres de nom », avec les onglets « Marqueurs de quête » et « Points de combo », montre un aperçu d’une barre de nom ennemie avec vos réglages.',
+        },
+        {
+          title: 'Mana du druide',
+          isNew: true,
+          text: 'En forme de félin et d’ours, votre mana reste visible dans une troisième barre du cadre du joueur, avec les graphismes d’origine du jeu. La barre devient grise (couleur au choix) tant que le mana ne suffit pas pour un changement, et une fine ligne marque le coût du changement, lu dans le jeu. Fonctionne aussi en combat ; le nombre peut être masqué, et la page d’options montre un aperçu.',
+        },
       ],
     },
   },

@@ -21,6 +21,50 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.2.0',
+    date: '2026-12-19', // TODO: set to the release date
+    title: {
+      en: 'Combo points on nameplates, druid mana in forms',
+      de: 'Combo-Punkte an Namensplaketten, Druiden-Mana in Gestalten',
+      fr: 'Points de combo sur les barres de nom, mana du druide en forme',
+      es: 'Puntos de combo en placas de nombre, maná de druida en forma',
+      ru: 'Приемы в серии на индикаторах, мана друида в облике',
+      zh: '姓名板连击点、德鲁伊变形时的法力',
+    },
+    items: {
+      en: [
+        'Combo points on nameplates: rogues, and druids in Cat Form, see their points at the target’s health bar, as “Combo bar” or “Classic”, in combat too; an enemy still holding your points after a target switch shows them fainter',
+        'Druid mana: in Cat and Bear Form the player frame gets a third bar with your mana, grey while too little for a shift, with a line at the shift cost',
+        'Nameplates in one place: the “Quest markers” page is now “Nameplates”, with the tabs “Quest markers” and “Combo points” and a preview of your settings; the druid mana page has a preview too',
+      ],
+      de: [
+        'Combo-Punkte an Namensplaketten: Schurken und Druiden in Katzengestalt sehen ihre Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ oder „Klassisch“, auch im Kampf; ein Gegner, der nach einem Zielwechsel noch deine Punkte hält, zeigt sie blasser',
+        'Druiden-Mana: In Katzen- und Bärengestalt bekommt der Spielerrahmen eine dritte Leiste mit deinem Mana, grau, solange es nicht für einen Wechsel reicht, mit einer Linie bei den Gestaltwandel-Kosten',
+        'Namensplaketten an einem Ort: Die Seite „Questmarker“ heißt jetzt „Namensplaketten“, mit den Tabs „Questmarker“ und „Combo-Punkte“ und einer Vorschau deiner Einstellungen; auch die Seite für Druiden-Mana hat eine Vorschau',
+      ],
+      fr: [
+        'Points de combo sur les barres de nom : les voleurs, et les druides en forme de félin, voient leurs points sur la barre de vie de la cible, en « Barre de combo » ou « Classique », aussi en combat ; un ennemi qui garde vos points après un changement de cible les affiche plus pâles',
+        'Mana du druide : en forme de félin et d’ours, le cadre du joueur reçoit une troisième barre avec votre mana, grise tant qu’il ne suffit pas pour un changement, avec une ligne au coût du changement',
+        'Les barres de nom réunies : la page « Marqueurs de quête » devient « Barres de nom », avec les onglets « Marqueurs de quête » et « Points de combo » et un aperçu de vos réglages ; la page du mana du druide a aussi un aperçu',
+      ],
+      es: [
+        'Puntos de combo en placas de nombre: los pícaros, y los druidas en forma felina, ven sus puntos en la barra de salud del objetivo, como «Barra de combo» o «Clásico», también en combate; un enemigo que conserva tus puntos tras cambiar de objetivo los muestra más tenues',
+        'Maná de druida: en forma felina y de oso el marco del jugador recibe una tercera barra con tu maná, gris mientras no alcance para un cambio, con una línea en el coste del cambio',
+        'Placas de nombre en un solo lugar: la página «Marcadores de misión» ahora se llama «Placas de nombre», con las pestañas «Marcadores de misión» y «Puntos de combo» y una vista previa de tus ajustes; la página del maná de druida también tiene vista previa',
+      ],
+      ru: [
+        'Приемы в серии на индикаторах: разбойники и друиды в облике кошки видят свои приемы у полосы здоровья цели, как «Панель приемов» или «Классика», в том числе в бою; противник, на котором после смены цели остались ваши приемы, показывает их бледнее',
+        'Мана друида: в облике кошки и медведя рамка игрока получает третью полосу с маной, серую, пока маны мало для смены облика, с линией на стоимости смены облика',
+        'Индикаторы в одном месте: страница «Метки заданий» теперь называется «Индикаторы», с вкладками «Метки заданий» и «Приемы в серии» и предпросмотром ваших настроек; у страницы маны друида тоже есть предпросмотр',
+      ],
+      zh: [
+        '姓名板连击点：盗贼和猎豹形态的德鲁伊可在目标生命条旁看到连击点，可选“连击条”或“经典”，战斗中同样有效；切换目标后仍保留你连击点的敌人会以较淡的样式显示',
+        '德鲁伊法力：在猎豹和熊形态下，玩家头像框新增第三条显示法力，法力不足以变形时为灰色，并有一条线标出变形消耗',
+        '姓名板设置集中一处：“任务标记”页面现名为“姓名板”，含“任务标记”和“连击点”标签及设置预览；德鲁伊法力页面同样提供预览',
+      ],
+    },
+  },
+  {
     version: '2.1.2',
     date: '2026-12-13',
     title: {

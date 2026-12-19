@@ -98,3 +98,12 @@ irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 - **Loot-Fenster** „Besseres Teil gefunden“ mit Begründung.
 - **Tooltip im Spiel** mit Verkaufspreis, Anzahl über alle Charaktere und Entzauberungs-Info.
 - **Questmarker an Namensplaketten** mitten im Questgebiet.
+
+## Für 2.2.0 noch offen
+
+Die Karten „Namensplaketten“ und „Druiden-Mana“ stehen vorerst ohne Bild. Gut wären:
+
+- **Combo-Punkte:** Schurke oder Druide in Katzengestalt im Kampf, Gegner mit Namensplakette und Combo-Punkten an der Lebensleiste (Breite ca. 16:10).
+- **Druiden-Mana:** Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste und der Linie bei den Gestaltwandel-Kosten (eng zugeschnitten).
+
+Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.
