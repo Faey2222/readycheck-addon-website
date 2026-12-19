@@ -321,11 +321,6 @@ export const zh: Dict = {
   },
 
 
-  makers: {
-    by: '同一团队的另一款插件',
-    text: '长途飞行时玩的小游戏',
-    cta: '在 CurseForge 上查看',
-  },
   footer: {
     tagline: 'WoW: Forever 的便利插件。',
     disclaimer:

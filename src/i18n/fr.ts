@@ -333,11 +333,6 @@ export const fr: Dict = {
   },
 
 
-  makers: {
-    by: 'Par les créateurs de',
-    text: 'Des mini-jeux pour les longs trajets en vol',
-    cta: 'sur CurseForge',
-  },
   footer: {
     tagline: 'Quality of life pour WoW: Forever.',
     disclaimer:

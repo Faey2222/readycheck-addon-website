@@ -333,11 +333,6 @@ export const ru: Dict = {
   },
 
 
-  makers: {
-    by: 'От создателей',
-    text: 'Мини-игры для долгих перелётов',
-    cta: 'на CurseForge',
-  },
   footer: {
     tagline: 'Quality of life для WoW: Forever.',
     disclaimer:

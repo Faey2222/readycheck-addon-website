@@ -334,11 +334,6 @@ export const en = {
   },
 
 
-  makers: {
-    by: 'From the makers of',
-    text: 'Mini games for long flight paths',
-    cta: 'on CurseForge',
-  },
   footer: {
     tagline: 'Quality of life for WoW: Forever.',
     disclaimer:

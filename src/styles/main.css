@@ -1165,69 +1165,6 @@ main:focus {
   font-size: 1.14rem;
 }
 
-/* "From the makers of Darkmoon Arcade" below the intro title */
-
-.makers {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  grid-template-areas: 'by by' 'logo text';
-  align-items: center;
-  gap: 0.35rem 1rem;
-  width: fit-content;
-  max-width: 100%;
-  margin-top: 1.8rem;
-  padding: 0.8rem 1.1rem 0.9rem;
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  background: rgba(255, 255, 255, 0.02);
-  color: inherit;
-  text-decoration: none;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
-}
-
-.makers:hover,
-.makers:focus-visible {
-  border-color: rgba(201, 162, 92, 0.45);
-  background: rgba(241, 143, 21, 0.05);
-}
-
-.makers__by {
-  grid-area: by;
-  color: var(--text-3);
-  font-size: 0.78rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.makers img {
-  grid-area: logo;
-  display: block;
-  width: 150px;
-  height: auto;
-}
-
-.makers__text {
-  grid-area: text;
-  color: var(--text-2);
-  font-size: 0.92rem;
-  line-height: 1.4;
-}
-
-.makers__cta {
-  display: flex;
-  align-items: center;
-  gap: 0.3rem;
-  margin-top: 0.15rem;
-  color: var(--gold-1);
-  font-weight: 600;
-}
-
-.makers__cta svg {
-  width: 0.9em;
-  height: 0.9em;
-}
-
 .facts {
   display: grid;
   gap: 0.55rem;

@@ -7,7 +7,6 @@ import { shotRatio, type ShotId } from '../content/screenshots'
 // Raster copy of the SVG (rendered at 3x): Safari draws the SVG's filters at low resolution, so the SVG looks pixelated on iPhones.
 import logo from '../assets/brand/readycheck-raster.webp'
 import checkmark from '../assets/brand/checkmark-raster.webp'
-import darkmoonLogo from '../assets/brand/darkmoon-arcade.webp'
 import { Gem, Icon, Reveal, SectionHead } from './ui'
 import { Shot } from './Shot'
 
@@ -18,7 +17,6 @@ export function Intro() {
       <div className="container intro__grid">
         <Reveal className="intro__head">
           <h2 id="intro-title">{t.intro.title}</h2>
-          <Makers />
         </Reveal>
         <Reveal delay={100} className="intro__body">
           <p>{t.intro.text}</p>
@@ -33,24 +31,6 @@ export function Intro() {
         </Reveal>
       </div>
     </section>
-  )
-}
-
-/** "From the makers of Darkmoon Arcade": a small note with its logo, linking to its CurseForge page. */
-function Makers() {
-  const { t } = useI18n()
-  return (
-    <a className="makers" href={site.links.darkmoonArcade} target="_blank" rel="noopener">
-      <span className="makers__by">{t.makers.by}</span>
-      <img src={darkmoonLogo} alt="Darkmoon Arcade" width="190" height="64" loading="lazy" />
-      <span className="makers__text">
-        {t.makers.text}
-        <span className="makers__cta">
-          {t.makers.cta}
-          <Icon name="external" />
-        </span>
-      </span>
-    </a>
   )
 }
 
