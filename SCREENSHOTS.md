@@ -110,6 +110,12 @@ Formate: Bilder bei den **großen Funktionen** dürfen jedes Seitenverhältnis h
 überlappt das erste unten). Bilder auf den **Karten** unter „Und noch viel mehr“ werden auf **16:10** beschnitten,
 das Wichtige also mittig und mit etwas Rand.
 
+### Schon mit Bild (nichts zu tun)
+
+- `nameplates` (Karte „Namensplaketten“): Combo-Punkte, Bedrohungs-Kästchen 87 % und Questmarker 3/8 an einer Plakette.
+- `quickEmotes` (Karte „Quick-Emotes“): das Rad mit „Lachen“ hervorgehoben.
+- `lootUpgrade` (Loot-Optimierer, 2. Bild): Fenster „Bessere Ausrüstung“ mit Dual-Spec (Verstärkung +38 %, Wiederherstellung +36 %).
+
 ### A. Neue Funktionen ohne Bild (zuerst)
 
 Würfeln (#1, #2) erst mit dem Addon-Stand vom 19.12.2026 abends aufnehmen (gelbes Fragezeichen bei Spielern, die noch wählen; das Würfelfenster des Spiels erscheint nicht mehr zusätzlich; aufgeklappte Listen schieben die anderen Fenster beiseite).
