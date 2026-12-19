@@ -122,6 +122,7 @@ Würfeln (#1, #2) erst mit dem Addon-Stand vom 19.12.2026 abends aufnehmen (gelb
 | 4 | `luaErrors` | Karte „Lua-Fehler“ | Optionen → Allgemein → Lua-Fehler, Tab „Aufgezeichnete Fehler“ mit ein paar Einträgen (Addon-Symbole) und daneben das Fenster „Fehlertext“ mit farbigem Text. Alternativ: das Panel mit rotem Zeichen und aufgeklapptem Feld. |
 | 5 | `druidMana` | Karte „Druiden-Mana“ | Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste (Mana) und der Linie bei den Gestaltwandel-Kosten; eng zugeschnitten reicht, Rand wird ergänzt. |
 | 6 | `editMode` | Karte „Verschieben im Bearbeitungsmodus“ (ersetzt `moveMode`) | Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus) mit Raster an, unsere Rahmen (Warnungen, Loot-Text, Würfelfenster …) neben denen des Spiels, einer davon ausgewählt mit dem kleinen Fenster „Zurücksetzen / Einstellungen“. |
+| 6a | `fishing` | Karte „Angeln“ | Optionen → Automatik → Angeln: Taste und die Schalter „Während des Angelns“. Karte schneidet auf 16:10. |
 
 ### B. Veraltete Bilder (alte Optionen-Aufteilung, altes Optionsfenster)
 

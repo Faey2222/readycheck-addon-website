@@ -267,6 +267,11 @@ export const es: Dict = {
           isNew: true,
           text: 'En «General», el oro de todos tus personajes y un gráfico de cómo creció o menguó: una línea dorada para el total, barras verdes y rojas para el cambio de cada tramo, por horas, días, semanas o meses. Quita personajes uno a uno, o elige «Todos» o «Ninguno»; al pasar el ratón por un tramo aparecen el oro y el cambio. Registrado desde la versión 2.2.0. Un clic izquierdo en «Oro en este reino» u «Oro de la sesión» del panel abre la página.',
         },
+        {
+          title: 'Pesca',
+          isNew: true,
+          text: 'Una tecla a elegir lanza la caña; cuando el corcho chapotea, una segunda pulsación de la misma tecla lo recoge, sin buscarlo ni hacer clic. Mientras pescas, cada una de estas opciones se puede desactivar: sonido más alto (efectos más altos, volumen 20–100 %, música y ambiente apagados, sonido también con el juego en segundo plano), nombres y placas de los PNJ amistosos ocultos mientras los enemigos conservan los suyos, y la captura saqueada al instante aunque el despojo automático del juego esté desactivado. Un rato después del último lanzamiento, o al empezar un combate, todos los ajustes del juego vuelven a ser como antes.',
+        },
       ],
     },
   },

@@ -268,6 +268,11 @@ export const de: Dict = {
           isNew: true,
           text: 'Unter „Allgemein“ das Gold aller Charaktere und ein Diagramm, wie es gewachsen oder geschrumpft ist: eine goldene Linie für den Stand, grüne und rote Balken für die Veränderung je Abschnitt, nach Stunden, Tagen, Wochen oder Monaten. Charaktere lassen sich einzeln abwählen, dazu „Alle“ und „Keine“; beim Draufzeigen auf einen Abschnitt erscheinen Gold und Veränderung. Aufgezeichnet ab Version 2.2.0. Ein Linksklick auf „Gold auf diesem Realm“ oder „Gold dieser Sitzung“ im Panel öffnet die Seite.',
         },
+        {
+          title: 'Angeln',
+          isNew: true,
+          text: 'Eine frei wählbare Taste wirft die Angel aus; platscht der Schwimmer, holt ein zweiter Druck derselben Taste ihn ein, ohne Suchen und Anklicken. Während des Angelns, jeweils abschaltbar: lauterer Ton (Effekte lauter, Lautstärke 20–100 %, Musik und Umgebung aus, Ton auch mit dem Spiel im Hintergrund), Namen und Namensplaketten freundlicher NPCs ausgeblendet, während Gegner ihre behalten, und der Fang sofort geplündert, auch wenn das automatische Plündern des Spiels aus ist. Eine Weile nach dem letzten Auswerfen oder bei Kampfbeginn sind alle Spieleinstellungen wieder wie vorher.',
+        },
       ],
     },
   },

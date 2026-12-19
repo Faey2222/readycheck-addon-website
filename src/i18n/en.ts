@@ -268,6 +268,11 @@ export const en = {
           isNew: true,
           text: 'Under “General”, the gold of all your characters and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on. A left-click on “Gold on this realm” or “Gold this session” in the panel opens the page.',
         },
+        {
+          title: 'Fishing',
+          isNew: true,
+          text: 'A key of your choice casts your line; when the bobber splashes, a second press of the same key reels it in, no searching and clicking. While you fish, each of these can be switched off: louder sound (effects louder, volume 20–100 %, music and ambience off, sound also with the game in the background), names and nameplates of friendly NPCs hidden while enemies keep theirs, and your catch looted at once even with the game’s auto loot off. A while after your last cast, or when combat starts, all game settings are back as before.',
+        },
       ],
     },
   },

@@ -267,6 +267,11 @@ export const fr: Dict = {
           isNew: true,
           text: 'Sous « Général », l’or de tous vos personnages et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0. Un clic gauche sur « Or sur ce royaume » ou « Or de la session » dans le panneau ouvre la page.',
         },
+        {
+          title: 'Pêche',
+          isNew: true,
+          text: 'Une touche au choix lance votre ligne ; quand le bouchon fait plouf, un second appui sur la même touche le ramène, sans chercher ni cliquer. Pendant la pêche, chaque option peut être désactivée : son plus fort (effets plus forts, volume 20–100 %, musique et ambiance coupées, son aussi avec le jeu en arrière-plan), noms et barres de nom des PNJ amicaux masqués tandis que les ennemis gardent les leurs, et votre prise ramassée aussitôt même si le ramassage automatique du jeu est désactivé. Un moment après le dernier lancer, ou dès qu’un combat commence, tous les réglages du jeu redeviennent comme avant.',
+        },
       ],
     },
   },
