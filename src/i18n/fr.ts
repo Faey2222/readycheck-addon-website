@@ -239,6 +239,11 @@ export const fr: Dict = {
           shot: 'quickEmotes',
           text: 'Des emotes d’une touche, dans une roue au style de la roue de signalement du jeu. Maintenez la touche, visez une emote, relâchez : c’est fait. Un appui bref laisse la roue ouverte pour un clic ; le centre, Échap ou un clic droit annule. 2 à 8 emotes, chacune parmi 27, par défaut Bonjour, Remercier, Rire, S’asseoir et Au revoir. Ouverture au curseur si vous le voulez, taille réglable ; la touche se règle sur la page d’options ou dans les raccourcis du jeu sous AddOns. Les boutons de la souris marchent aussi : bouton du milieu, boutons 4 et 5 ou la molette, aussi avec Ctrl, Alt ou Maj. Une fenêtre d’aperçu à côté des options montre la roue telle que réglée.',
         },
+        {
+          title: 'Erreurs Lua',
+          isNew: true,
+          text: 'Chaque erreur Lua est capturée, de Readycheck comme de tous les autres addons, même quand le jeu n’en affiche aucune, ainsi que les actions bloquées par le jeu. Jusqu’à 40 erreurs sont gardées d’une connexion à l’autre, les répétitions sont comptées. Quand il y en a une, un son est joué (au choix, désactivable) et un signe d’alerte rouge et pulsant apparaît quelques secondes au panneau ; un clic ouvre la liste. Elle montre quand, combien de fois, quel addon (Readycheck en évidence) et la première ligne ; un clic affiche le texte complet avec versions et pile d’appels, et un bouton le sélectionne pour le copier et le transmettre à l’auteur de l’addon.',
+        },
       ],
     },
   },

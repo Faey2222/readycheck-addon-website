@@ -107,4 +107,6 @@ Die Karten „Namensplaketten“ (`nameplates`), „Quick-Emotes“ (`quickEmote
 
 - **Optionsfenster (`options`):** Seit 2.2.0 mit Icon-Leiste links und Oberpunkten; das bisherige Bild zeigt noch die alte Liste. Neu aufnehmen, dann auch den Alt-Text `shots.alt.options` anpassen.
 
+- **Lua-Fehler:** die Fehlerliste mit ein paar Einträgen, gern ein Eintrag aufgeklappt (Karten-Bilder 16:10). Keine fremden Spielernamen im Bild.
+
 Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.

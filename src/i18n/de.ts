@@ -240,6 +240,11 @@ export const de: Dict = {
           shot: 'quickEmotes',
           text: 'Emotes auf Knopfdruck, in einem Rad im Look des Ping-Rads des Spiels. Taste halten, auf ein Emote zeigen, loslassen: fertig. Kurz tippen lässt das Rad offen für einen Klick; die Mitte, Esc oder ein Rechtsklick brechen ab. 2 bis 8 Emotes, jedes aus 27 wählbar, als Standard Hallo, Danken, Lachen, Sitzen und Tschüss. Auf Wunsch am Mauszeiger, Größe einstellbar; die Taste setzt du auf der Optionsseite oder in den Tastenbelegungen des Spiels unter AddOns. Auch Maustasten gehen: mittlere Maustaste, Maustaste 4 und 5 oder das Mausrad, auch mit Strg, Alt oder Umschalt. Ein Vorschau-Fenster neben den Optionen zeigt das Rad, wie du es eingestellt hast.',
         },
+        {
+          title: 'Lua-Fehler',
+          isNew: true,
+          text: 'Jeder Lua-Fehler wird eingefangen, von Readycheck und von allen anderen Addons, auch wenn das Spiel selbst keinen anzeigt, dazu vom Spiel blockierte Aktionen. Bis zu 40 Fehler bleiben über Logins hinweg erhalten, gleiche werden gezählt. Tritt einer auf, spielt ein Ton (wählbar, abschaltbar) und am Panel erscheint für ein paar Sekunden ein rotes, pulsierendes Warnzeichen; ein Klick öffnet die Liste. Sie zeigt, wann, wie oft, von welchem Addon (Readycheck hervorgehoben) und die erste Zeile; ein Klick zeigt den ganzen Text samt Versionen und Aufrufliste, und ein Knopf markiert ihn zum Kopieren, zum Weitergeben an den Addon-Autor.',
+        },
       ],
     },
   },

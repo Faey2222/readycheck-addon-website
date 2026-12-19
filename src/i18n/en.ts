@@ -240,6 +240,11 @@ export const en = {
           shot: 'quickEmotes',
           text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns. Mouse buttons work too: middle button, buttons 4 and 5 or the wheel, also with Ctrl, Alt or Shift. A preview window beside the options shows the wheel as set up.',
         },
+        {
+          title: 'Lua errors',
+          isNew: true,
+          text: 'Every Lua error is caught, from Readycheck and from all other addons, even when the game shows none, and so are actions the game blocks. Up to 40 errors are kept across logins, repeats are counted. When one happens, a sound plays (selectable, can be switched off) and a red, pulsing warning sign appears at the panel for a few seconds; a click opens the list. It shows when, how often, which addon (Readycheck highlighted) and the first line; a click shows the full text with versions and call stack, and a button selects it for copying, so you can pass it on to the addon’s author.',
+        },
       ],
     },
   },
