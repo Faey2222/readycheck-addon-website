@@ -180,7 +180,7 @@ export const fr: Dict = {
           '« Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
           'En groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
         ],
-        shots: ['lootWeights', 'lootOptimizer'],
+        shots: ['lootWeights', 'lootUpgrade'],
       },
     ],
     more: {
@@ -225,6 +225,7 @@ export const fr: Dict = {
         {
           title: 'Barres de nom',
           isNew: true,
+          shot: 'nameplates',
           text: 'Trois onglets, chacun avec un aperçu dans le style des barres de nom du jeu : Marqueurs de quête, Points de combo et Menace. Les voleurs, et les druides en forme de félin, voient leurs points de combo sur la barre de vie de la cible, en « Barre de combo » ou « Classique » ; un ennemi qui garde vos points après un changement de cible les affiche plus pâles. Votre menace sur chaque ennemi s’affiche en pourcentage dans une case au style du cadre de niveau, « Jusqu’à l’aggro » ou « Brut », bordée de la couleur de menace du jeu (inversée en tank si vous le voulez) ; elle se remplit avec la menace et clignote à partir d’un seuil. Sous « Couleur quand il est sur vous », la barre de vie d’un ennemi qui est sur vous peut prendre une couleur au choix : violet en avertissement si vous n’êtes pas le tank, vert en tank, pour que les autres ressortent. Les deux fonctionnent aussi en combat, où le jeu cache ces valeurs aux addons.',
         },
         {
@@ -235,6 +236,7 @@ export const fr: Dict = {
         {
           title: 'Emotes rapides',
           isNew: true,
+          shot: 'quickEmotes',
           text: 'Des emotes d’une touche, dans une roue au style de la roue de signalement du jeu. Maintenez la touche, visez une emote, relâchez : c’est fait. Un appui bref laisse la roue ouverte pour un clic ; le centre, Échap ou un clic droit annule. 2 à 8 emotes, chacune parmi 27, par défaut Bonjour, Remercier, Rire, S’asseoir et Au revoir. Ouverture au curseur si vous le voulez, taille réglable ; la touche se règle sur la page d’options ou dans les raccourcis du jeu sous AddOns. Les boutons de la souris marchent aussi : bouton du milieu, boutons 4 et 5 ou la molette, aussi avec Ctrl, Alt ou Maj. Une fenêtre d’aperçu à côté des options montre la roue telle que réglée.',
         },
       ],
@@ -370,6 +372,9 @@ export const fr: Dict = {
       questMapRing: 'Carte du monde avec des anneaux dorés pulsants autour des quêtes du groupe',
       questLogTrack: 'Détails de quête dans le journal avec les boutons de groupe « Suivre » et « Partager » à côté de « Retour »',
       procAlerts: 'Alerte de proc : l’art de proc du jeu brille à côté et au-dessus du personnage, chacun avec le temps restant',
+      nameplates: 'Barre de nom d’un sanglier avec trois points de combo sur cinq, le cadre de niveau, le marqueur de quête 3/8 et la case de menace à 87 %',
+      quickEmotes: 'La roue d’emotes rapides en jeu : Bonjour, Remercier, Rire, S’asseoir et Au revoir, Rire en surbrillance',
+      lootUpgrade: 'La fenêtre d’équipement meilleur avec double spécialisation : Amélioration +38 %, Restauration +36 %, avec la comparaison des caractéristiques',
     },
   },
 }

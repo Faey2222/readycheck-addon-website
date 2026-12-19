@@ -101,9 +101,8 @@ irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 
 ## Für 2.2.0 noch offen
 
-Die Karten „Namensplaketten“ und „Druiden-Mana“ stehen vorerst ohne Bild. Gut wären:
+Die Karten „Namensplaketten“ (`nameplates`), „Quick-Emotes“ (`quickEmotes`) und das Upgrade-Fenster mit Dual-Spec (`lootUpgrade`, zweites Bild beim Loot-Optimierer) haben Bilder. Noch ohne Bild:
 
-- **Combo-Punkte:** Schurke oder Druide in Katzengestalt im Kampf, Gegner mit Namensplakette und Combo-Punkten an der Lebensleiste (Breite ca. 16:10).
-- **Druiden-Mana:** Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste und der Linie bei den Gestaltwandel-Kosten (eng zugeschnitten).
+- **Druiden-Mana:** Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste und der Linie bei den Gestaltwandel-Kosten (eng zugeschnitten, Karten-Bilder werden auf 16:10 beschnitten).
 
 Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.

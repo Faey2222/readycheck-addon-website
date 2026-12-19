@@ -181,7 +181,7 @@ export const de: Dict = {
           '„Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
           'In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
         ],
-        shots: ['lootWeights', 'lootOptimizer'],
+        shots: ['lootWeights', 'lootUpgrade'],
       },
     ],
     more: {
@@ -226,6 +226,7 @@ export const de: Dict = {
         {
           title: 'Namensplaketten',
           isNew: true,
+          shot: 'nameplates',
           text: 'Drei Tabs, jeweils mit Vorschau im Look der Spiel-Plaketten: Questmarker, Combo-Punkte und Bedrohung. Schurken und Druiden in Katzengestalt sehen ihre Combo-Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ oder „Klassisch“; ein Gegner, der nach einem Zielwechsel noch deine Punkte hält, zeigt sie blasser. Deine Bedrohung auf jedem Gegner steht in Prozent in einem Kästchen im Look des Stufenschilds, „Bis zum Ziehen“ oder „Roh“, mit der Bedrohungsfarbe des Spiels am Rand (als Tank wahlweise umgekehrt); es füllt sich mit der Bedrohung und pulsiert ab einer Schwelle. Unter „Farbe, wenn er auf dir ist“ nimmt die Lebensleiste eines Gegners, der auf dir ist, auf Wunsch eine Farbe an: Violett als Warnung, wenn du nicht der Tank bist, Grün als Tank, damit die anderen auffallen. Beides funktioniert auch im Kampf, wo das Spiel diese Werte vor Addons verbirgt.',
         },
         {
@@ -236,6 +237,7 @@ export const de: Dict = {
         {
           title: 'Quick-Emotes',
           isNew: true,
+          shot: 'quickEmotes',
           text: 'Emotes auf Knopfdruck, in einem Rad im Look des Ping-Rads des Spiels. Taste halten, auf ein Emote zeigen, loslassen: fertig. Kurz tippen lässt das Rad offen für einen Klick; die Mitte, Esc oder ein Rechtsklick brechen ab. 2 bis 8 Emotes, jedes aus 27 wählbar, als Standard Hallo, Danken, Lachen, Sitzen und Tschüss. Auf Wunsch am Mauszeiger, Größe einstellbar; die Taste setzt du auf der Optionsseite oder in den Tastenbelegungen des Spiels unter AddOns. Auch Maustasten gehen: mittlere Maustaste, Maustaste 4 und 5 oder das Mausrad, auch mit Strg, Alt oder Umschalt. Ein Vorschau-Fenster neben den Optionen zeigt das Rad, wie du es eingestellt hast.',
         },
       ],
@@ -371,6 +373,9 @@ export const de: Dict = {
       questMapRing: 'Weltkarte mit pulsierenden goldenen Ringen um die Quests der Gruppe',
       questLogTrack: 'Questdetails im Questlog mit den Gruppen-Knöpfen „Verfolgen“ und „Teilen“ neben „Zurück“',
       procAlerts: 'Proc-Anzeige: Die Proc-Grafik des Spiels leuchtet neben und über der Figur, jeweils mit der Restzeit',
+      nameplates: 'Namensplakette eines Wildebers mit drei von fünf Combo-Punkten, Stufenschild, Questmarker 3/8 und Bedrohungs-Kästchen bei 87 %',
+      quickEmotes: 'Das Quick-Emotes-Rad im Spiel: Hallo, Danken, Lachen, Sitzen und Tschüss, „Lachen“ hervorgehoben',
+      lootUpgrade: 'Das Fenster „Bessere Ausrüstung“ mit Dual-Spec: Verstärkung +38 %, Wiederherstellung +36 %, darunter der Wertevergleich',
     },
   },
 }

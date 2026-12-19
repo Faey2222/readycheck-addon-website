@@ -30,6 +30,10 @@ export const shotIds = [
   'questMapRing',
   'questLogTrack',
   'procAlerts',
+  // New with 2.2.0
+  'nameplates',
+  'quickEmotes',
+  'lootUpgrade',
 ] as const
 
 export type ShotId = (typeof shotIds)[number]
@@ -58,6 +62,9 @@ export const shotRatio: Record<ShotId, number> = {
   questMapRing: 1600 / 1106,
   questLogTrack: 990 / 993,
   procAlerts: 1440 / 810,
+  nameplates: 560 / 350,
+  quickEmotes: 640 / 400,
+  lootUpgrade: 825 / 650,
 }
 
 // Images in src/assets/screenshots/, found at build time.

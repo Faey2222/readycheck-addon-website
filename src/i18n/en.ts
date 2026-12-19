@@ -181,7 +181,7 @@ export const en = {
           '“Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your bags (the game’s and Baganator) opens the list',
           'In a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. The others don’t need the addon for that; only when the game names nobody does Readycheck ask the members using it',
         ],
-        shots: ['lootWeights', 'lootOptimizer'],
+        shots: ['lootWeights', 'lootUpgrade'],
       },
     ],
     more: {
@@ -226,6 +226,7 @@ export const en = {
         {
           title: 'Nameplates',
           isNew: true,
+          shot: 'nameplates',
           text: 'Three tabs, each with a preview in the look of the game’s nameplates: Quest markers, Combo points and Threat. Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as “Combo bar” or “Classic”; an enemy still holding your points after a target switch shows them fainter. Your threat on every enemy shows in percent in a box in the look of the level box, “Until you pull” or “Raw”, its rim in the game’s threat colour (reversed for tanks if you like); it fills as threat rises and pulses from a threshold. Under “Colour while it is on you” the health bar of an enemy that is on you can take a colour of your choice: violet as a warning if you are not the tank, green as a tank, so the others stand out. Both work in combat too, where the game hides these values from addons.',
         },
         {
@@ -236,6 +237,7 @@ export const en = {
         {
           title: 'Quick emotes',
           isNew: true,
+          shot: 'quickEmotes',
           text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns. Mouse buttons work too: middle button, buttons 4 and 5 or the wheel, also with Ctrl, Alt or Shift. A preview window beside the options shows the wheel as set up.',
         },
       ],
@@ -371,6 +373,9 @@ export const en = {
       questMapRing: 'World map with pulsing golden rings around the group’s quests',
       questLogTrack: 'Quest details in the quest log with the group buttons “Track” and “Share” next to “Back”',
       procAlerts: 'Proc alert: the game’s proc art glowing beside and above the character, each with the time left',
+      nameplates: 'A boar’s nameplate with three of five combo points, the level box, the quest marker 3/8 and the threat box at 87%',
+      quickEmotes: 'The quick emotes wheel in the game: Hello, Thank, Laugh, Sit and Bye, with Laugh highlighted',
+      lootUpgrade: 'The “Better gear” window with dual spec: Enhancement +38%, Restoration +36%, below the stat comparison',
     },
   },
 }

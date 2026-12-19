@@ -180,7 +180,7 @@ export const es: Dict = {
           '«Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
           'En grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los demás no necesitan el addon para ello; solo si el juego no nombra a nadie, Readycheck pregunta a los miembros que lo usan',
         ],
-        shots: ['lootWeights', 'lootOptimizer'],
+        shots: ['lootWeights', 'lootUpgrade'],
       },
     ],
     more: {
@@ -225,6 +225,7 @@ export const es: Dict = {
         {
           title: 'Placas de nombre',
           isNew: true,
+          shot: 'nameplates',
           text: 'Tres pestañas, cada una con vista previa al estilo de las placas del juego: Marcadores de misión, Puntos de combo y Amenaza. Los pícaros, y los druidas en forma felina, ven sus puntos de combo en la barra de salud del objetivo, como «Barra de combo» o «Clásico»; un enemigo que conserva tus puntos tras cambiar de objetivo los muestra más tenues. Tu amenaza sobre cada enemigo aparece en porcentaje en un recuadro con el aspecto del escudo de nivel, «Hasta atraer» o «Bruto», con el borde en el color de amenaza del juego (invertido como tanque si quieres); se llena con la amenaza y parpadea desde un umbral. En «Color cuando te ataca», la barra de salud de un enemigo que te ataca puede tomar un color a elegir: violeta como aviso si no eres el tanque, verde como tanque, para que destaquen los demás. Ambos funcionan también en combate, donde el juego oculta estos valores a los addons.',
         },
         {
@@ -235,6 +236,7 @@ export const es: Dict = {
         {
           title: 'Emotes rápidos',
           isNew: true,
+          shot: 'quickEmotes',
           text: 'Emotes con una tecla, en una rueda con el aspecto de la rueda de avisos del juego. Mantén la tecla, apunta a un emote, suelta: listo. Una pulsación corta deja la rueda abierta para un clic; el centro, Esc o un clic derecho cancelan. De 2 a 8 emotes, cada uno entre 27, por defecto Hola, Agradecer, Reír, Sentarse y Adiós. Se abre en el cursor si quieres, tamaño ajustable; la tecla se elige en la página de opciones o en los atajos del juego en AddOns. También valen botones del ratón: botón central, botones 4 y 5 o la rueda, también con Ctrl, Alt o Mayús. Una ventana de vista previa junto a las opciones muestra la rueda tal como la configuraste.',
         },
       ],
@@ -370,6 +372,9 @@ export const es: Dict = {
       questMapRing: 'Mapa del mundo con anillos dorados pulsantes alrededor de las misiones del grupo',
       questLogTrack: 'Detalles de misión en el registro con los botones de grupo «Seguir» y «Compartir» junto a «Atrás»',
       procAlerts: 'Aviso de proc: el arte de proc del juego brilla junto al personaje y sobre él, cada uno con el tiempo restante',
+      nameplates: 'Placa de nombre de un jabalí con tres de cinco puntos de combo, el escudo de nivel, el marcador de misión 3/8 y el recuadro de amenaza al 87 %',
+      quickEmotes: 'La rueda de emotes rápidos en el juego: Hola, Agradecer, Reír, Sentarse y Adiós, con Reír resaltado',
+      lootUpgrade: 'La ventana de mejor equipo con especialización doble: Mejora +38 %, Restauración +36 %, con la comparación de atributos',
     },
   },
 }
