@@ -225,7 +225,7 @@ export const de: Dict = {
         {
           title: 'Namensplaketten',
           isNew: true,
-          text: 'Schurken und Druiden in Katzengestalt sehen ihre Combo-Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ im Look des Spiels oder „Klassisch“, auch im Kampf, wo das Spiel die Zahl vor Addons verbirgt. Nach einem Zielwechsel zeigt der Gegner, der deine Punkte noch hält, sie blasser an („Punkte auf anderem Gegner“). Aussehen, über oder unter der Leiste, Größe und Abstand stellst du selbst ein. Die Seite „Namensplaketten“ mit den Tabs „Questmarker“ und „Combo-Punkte“ zeigt eine Vorschau einer Gegnerplakette mit deinen Einstellungen.',
+          text: 'Drei Tabs, jeweils mit Vorschau im Look der Spiel-Plaketten: Questmarker, Combo-Punkte und Bedrohung. Schurken und Druiden in Katzengestalt sehen ihre Combo-Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ oder „Klassisch“; ein Gegner, der nach einem Zielwechsel noch deine Punkte hält, zeigt sie blasser. Deine Bedrohung auf jedem Gegner steht in Prozent in einem Kästchen im Look des Stufenschilds, „Bis zum Ziehen“ oder „Roh“, mit der Bedrohungsfarbe des Spiels am Rand (als Tank wahlweise umgekehrt); es füllt sich mit der Bedrohung und pulsiert ab einer Schwelle. Beides funktioniert auch im Kampf, wo das Spiel diese Werte vor Addons verbirgt.',
         },
         {
           title: 'Druiden-Mana',

@@ -224,7 +224,7 @@ export const es: Dict = {
         {
           title: 'Placas de nombre',
           isNew: true,
-          text: 'Los pícaros, y los druidas en forma felina, ven sus puntos de combo en la barra de salud del objetivo, como «Barra de combo» con el aspecto del juego o «Clásico», también en combate, donde el juego oculta el número a los addons. Tras cambiar de objetivo, el enemigo que conserva tus puntos los muestra más tenues («Puntos en otro enemigo»). Aspecto, encima o debajo de la barra, tamaño y separación son ajustables. La página «Placas de nombre», con las pestañas «Marcadores de misión» y «Puntos de combo», muestra una vista previa de una placa enemiga con tus ajustes.',
+          text: 'Tres pestañas, cada una con vista previa al estilo de las placas del juego: Marcadores de misión, Puntos de combo y Amenaza. Los pícaros, y los druidas en forma felina, ven sus puntos de combo en la barra de salud del objetivo, como «Barra de combo» o «Clásico»; un enemigo que conserva tus puntos tras cambiar de objetivo los muestra más tenues. Tu amenaza sobre cada enemigo aparece en porcentaje en un recuadro con el aspecto del escudo de nivel, «Hasta atraer» o «Bruto», con el borde en el color de amenaza del juego (invertido como tanque si quieres); se llena con la amenaza y parpadea desde un umbral. Ambos funcionan también en combate, donde el juego oculta estos valores a los addons.',
         },
         {
           title: 'Maná de druida',

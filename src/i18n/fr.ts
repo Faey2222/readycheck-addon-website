@@ -224,7 +224,7 @@ export const fr: Dict = {
         {
           title: 'Barres de nom',
           isNew: true,
-          text: 'Les voleurs, et les druides en forme de félin, voient leurs points de combo sur la barre de vie de leur cible, en « Barre de combo » dans le style du jeu ou en « Classique », aussi en combat, où le jeu cache ce nombre aux addons. Après un changement de cible, l’ennemi qui garde vos points les affiche plus pâles (« Points restés sur un autre ennemi »). Apparence, au-dessus ou sous la barre, taille et espacement se règlent. La page « Barres de nom », avec les onglets « Marqueurs de quête » et « Points de combo », montre un aperçu d’une barre de nom ennemie avec vos réglages.',
+          text: 'Trois onglets, chacun avec un aperçu dans le style des barres de nom du jeu : Marqueurs de quête, Points de combo et Menace. Les voleurs, et les druides en forme de félin, voient leurs points de combo sur la barre de vie de la cible, en « Barre de combo » ou « Classique » ; un ennemi qui garde vos points après un changement de cible les affiche plus pâles. Votre menace sur chaque ennemi s’affiche en pourcentage dans une case au style du cadre de niveau, « Jusqu’à l’aggro » ou « Brut », bordée de la couleur de menace du jeu (inversée en tank si vous le voulez) ; elle se remplit avec la menace et clignote à partir d’un seuil. Les deux fonctionnent aussi en combat, où le jeu cache ces valeurs aux addons.',
         },
         {
           title: 'Mana du druide',

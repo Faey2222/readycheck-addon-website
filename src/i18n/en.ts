@@ -225,7 +225,7 @@ export const en = {
         {
           title: 'Nameplates',
           isNew: true,
-          text: 'Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as a “Combo bar” in the game’s look or “Classic”, in combat too, where the game hides the number from addons. After a target switch, the enemy still holding your points shows them fainter (“Points left on another enemy”). Look, above or below the bar, size and spacing are yours to set. The “Nameplates” page with the tabs “Quest markers” and “Combo points” shows a preview of an enemy nameplate with your settings.',
+          text: 'Three tabs, each with a preview in the look of the game’s nameplates: Quest markers, Combo points and Threat. Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as “Combo bar” or “Classic”; an enemy still holding your points after a target switch shows them fainter. Your threat on every enemy shows in percent in a box in the look of the level box, “Until you pull” or “Raw”, its rim in the game’s threat colour (reversed for tanks if you like); it fills as threat rises and pulses from a threshold. Both work in combat too, where the game hides these values from addons.',
         },
         {
           title: 'Druid mana',
