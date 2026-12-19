@@ -237,9 +237,9 @@ export const en = {
           shot: 'options',
         },
         {
-          title: 'Move mode',
-          text: 'Everything Readycheck puts on screen is moved in one mode, with a grid to snap to.',
-          shot: 'moveMode',
+          title: 'Moving in the game’s Edit Mode',
+          isNew: true,
+          text: 'Bars set free, warnings, loot text, cast bars, enemy alerts and the roll windows move in the game’s own Edit Mode (Esc → Edit Mode), beside the game’s frames and in their look. A click picks one, and a small window resets its position or opens its settings; with the game’s grid shown and Snap on, they land on the grid.',
         },
         {
           title: 'Nameplates',

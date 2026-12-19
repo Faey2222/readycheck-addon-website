@@ -237,9 +237,9 @@ export const de: Dict = {
           shot: 'options',
         },
         {
-          title: 'Verschieben-Modus',
-          text: 'Alles, was Readycheck auf den Bildschirm bringt, verschiebst du in einem Modus, mit Raster zum Einrasten.',
-          shot: 'moveMode',
+          title: 'Verschieben im Bearbeitungsmodus',
+          isNew: true,
+          text: 'Frei platzierte Leisten, Warnungen, Loot-Text, Zauberleisten, Gegner-Warnungen des Radars und die Würfelfenster verschiebst du im Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus), neben dessen Rahmen und in seiner Optik. Ein Klick wählt eines aus, ein kleines Fenster setzt die Position zurück oder öffnet die Einstellungen; sind Raster und Einrasten des Spiels an, landen sie auf dem Raster.',
         },
         {
           title: 'Namensplaketten',

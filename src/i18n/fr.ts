@@ -236,9 +236,9 @@ export const fr: Dict = {
           shot: 'options',
         },
         {
-          title: 'Mode déplacement',
-          text: 'Tout ce que Readycheck affiche se déplace dans un seul mode, avec une grille pour aimanter.',
-          shot: 'moveMode',
+          title: 'Déplacement en mode Édition',
+          isNew: true,
+          text: 'Barres libérées, alertes, texte de butin, barres d’incantation, alertes du radar et fenêtres de jets se déplacent dans le mode Édition du jeu (Échap → Mode Édition), à côté de ses cadres et dans son style. Un clic en choisit un, une petite fenêtre réinitialise sa position ou ouvre ses réglages ; avec la grille du jeu affichée et l’aimantation active, ils se calent sur la grille.',
         },
         {
           title: 'Barres de nom',

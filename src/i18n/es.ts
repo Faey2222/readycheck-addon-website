@@ -236,9 +236,9 @@ export const es: Dict = {
           shot: 'options',
         },
         {
-          title: 'Modo mover',
-          text: 'Todo lo que Readycheck pone en pantalla se mueve en un solo modo, con una cuadrícula para ajustar.',
-          shot: 'moveMode',
+          title: 'Mover en el modo de edición',
+          isNew: true,
+          text: 'Las barras liberadas, los avisos, el texto de botín, las barras de lanzamiento, los avisos del radar y las ventanas de tiradas se mueven en el modo de edición del juego (Esc → Modo de edición), junto a sus marcos y con su aspecto. Un clic elige uno y una pequeña ventana restablece su posición o abre sus ajustes; con la cuadrícula del juego visible y el ajuste activado, quedan sobre la cuadrícula.',
         },
         {
           title: 'Placas de nombre',
