@@ -231,12 +231,12 @@ export const de: Dict = {
         {
           title: 'Druiden-Mana',
           isNew: true,
-          text: 'In Katzen- und Bärengestalt bleibt dein Mana in einer dritten Leiste des Spielerrahmens sichtbar, in der Originalgrafik des Spiels. Die Leiste wird grau (Farbe wählbar), solange das Mana nicht für einen Wechsel reicht, und eine feine Linie markiert die Gestaltwandel-Kosten, vom Spiel gelesen. Funktioniert auch im Kampf; die Zahl lässt sich abschalten, und die Optionsseite zeigt eine Vorschau.',
+          text: 'In Katzen- und Bärengestalt bleibt dein Mana in einer dritten Leiste des Spielerrahmens sichtbar, in der Originalgrafik des Spiels. Die Leiste wird grau (Farbe wählbar), solange das Mana nicht für einen Wechsel reicht, und eine feine Linie markiert die Gestaltwandel-Kosten, vom Spiel gelesen. Funktioniert auch im Kampf; die Zahl lässt sich abschalten, und ein Vorschau-Fenster neben den Optionen zeigt jede Änderung sofort.',
         },
         {
           title: 'Quick-Emotes',
           isNew: true,
-          text: 'Emotes auf Knopfdruck, in einem Rad im Look des Ping-Rads des Spiels. Taste halten, auf ein Emote zeigen, loslassen: fertig. Kurz tippen lässt das Rad offen für einen Klick; die Mitte, Esc oder ein Rechtsklick brechen ab. 2 bis 8 Emotes, jedes aus 27 wählbar, als Standard Hallo, Danken, Lachen, Sitzen und Tschüss. Auf Wunsch am Mauszeiger, Größe einstellbar; die Taste setzt du auf der Optionsseite oder in den Tastenbelegungen des Spiels unter AddOns. Auch Maustasten gehen: mittlere Maustaste, Maustaste 4 und 5 oder das Mausrad, auch mit Strg, Alt oder Umschalt.',
+          text: 'Emotes auf Knopfdruck, in einem Rad im Look des Ping-Rads des Spiels. Taste halten, auf ein Emote zeigen, loslassen: fertig. Kurz tippen lässt das Rad offen für einen Klick; die Mitte, Esc oder ein Rechtsklick brechen ab. 2 bis 8 Emotes, jedes aus 27 wählbar, als Standard Hallo, Danken, Lachen, Sitzen und Tschüss. Auf Wunsch am Mauszeiger, Größe einstellbar; die Taste setzt du auf der Optionsseite oder in den Tastenbelegungen des Spiels unter AddOns. Auch Maustasten gehen: mittlere Maustaste, Maustaste 4 und 5 oder das Mausrad, auch mit Strg, Alt oder Umschalt. Ein Vorschau-Fenster neben den Optionen zeigt das Rad, wie du es eingestellt hast.',
         },
       ],
     },

@@ -231,12 +231,12 @@ export const en = {
         {
           title: 'Druid mana',
           isNew: true,
-          text: 'In Cat and Bear Form your mana stays in sight in a third bar of the player frame, in the game’s own art. The bar turns grey (colour of your choice) while the mana is too little for a shift, and a fine line marks the shift cost, read from the game. Works in combat too; the number can be switched off, and the options page shows a preview.',
+          text: 'In Cat and Bear Form your mana stays in sight in a third bar of the player frame, in the game’s own art. The bar turns grey (colour of your choice) while the mana is too little for a shift, and a fine line marks the shift cost, read from the game. Works in combat too; the number can be switched off, and a preview window beside the options shows every change at once.',
         },
         {
           title: 'Quick emotes',
           isNew: true,
-          text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns. Mouse buttons work too: middle button, buttons 4 and 5 or the wheel, also with Ctrl, Alt or Shift.',
+          text: 'Emotes at the touch of a key, in a wheel in the look of the game’s ping wheel. Hold the key, point at an emote, let go: done. A short tap leaves the wheel open for a click; the middle, Esc or a right click cancels. 2 to 8 emotes, each picked from 27, by default Hello, Thank, Laugh, Sit and Bye. Opens at the mouse cursor if you like, size adjustable; the key is set on the options page or in the game’s key bindings under AddOns. Mouse buttons work too: middle button, buttons 4 and 5 or the wheel, also with Ctrl, Alt or Shift. A preview window beside the options shows the wheel as set up.',
         },
       ],
     },
