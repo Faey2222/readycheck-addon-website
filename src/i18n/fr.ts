@@ -214,7 +214,7 @@ export const fr: Dict = {
         },
         {
           title: 'Options et assistant',
-          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Une fine barre d’icônes à gauche regroupe les rubriques (Accueil, Général, Interface, Combat, Automatisation, Groupe, Indications) ; à côté ne figurent que les pages de la rubrique choisie, et chacune retient la dernière page ouverte. La recherche, dans l’en-tête de la fenêtre, couvre tout. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Depuis la 2.0.0, les options s’ouvrent sur une page pour votre classe et montrent en image l’effet d’un réglage. Une courte visite de configuration couvre six thèmes avec des préréglages (Sobre, Recommandé, Tout activé), et après une mise à jour une fenêtre montre d’abord l’essentiel, en images.',
+          text: 'Une fenêtre d’options dans le style du jeu, avec recherche et onglets. Une fine barre d’icônes à gauche regroupe les rubriques (Accueil, Général, Interface, Combat, Butin, Automatisation, Groupe, Indications) ; à côté ne figurent que les pages de la rubrique choisie, et chacune retient la dernière page ouverte. La recherche, dans l’en-tête de la fenêtre, couvre tout. Les nouveaux réglages portent un diamant turquoise, et après chaque mise à jour l’assistant montre les nouveautés. Depuis la 2.0.0, les options s’ouvrent sur une page pour votre classe et montrent en image l’effet d’un réglage. Une courte visite de configuration couvre six thèmes avec des préréglages (Sobre, Recommandé, Tout activé), et après une mise à jour une fenêtre montre d’abord l’essentiel, en images.',
           shot: 'options',
         },
         {
