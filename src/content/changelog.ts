@@ -38,6 +38,7 @@ export const changelog: ChangelogEntry[] = [
         'Druid mana: in Cat and Bear Form the player frame gets a third bar with your mana, grey while too little for a shift, with a line at the shift cost',
         'Nameplates in one place: the “Quest markers” page is now “Nameplates”, with the tabs “Quest markers”, “Combo points” and “Threat” and a preview of your settings; the druid mana page has a preview too',
         'Warnings now show on a mount too (still hidden on a flight path, when dead and with windows open); fixed: “Questing together” hides the game’s quest tracker in a group instead of collapsing it, which ends error messages in the tracker and in edit mode',
+        'Dual spec in the loot optimizer: rates every piece for two specs (automatically from your primary and secondary talents or by hand); the tooltip shows one percentage per spec, the upgrade window shows both, highlights the better spec and opens when the piece is better for at least one',
       ],
       de: [
         'Combo-Punkte an Namensplaketten: Schurken und Druiden in Katzengestalt sehen ihre Punkte an der Lebensleiste des Ziels, als „Combo-Leiste“ oder „Klassisch“, auch im Kampf; ein Gegner, der nach einem Zielwechsel noch deine Punkte hält, zeigt sie blasser',
@@ -45,6 +46,7 @@ export const changelog: ChangelogEntry[] = [
         'Druiden-Mana: In Katzen- und Bärengestalt bekommt der Spielerrahmen eine dritte Leiste mit deinem Mana, grau, solange es nicht für einen Wechsel reicht, mit einer Linie bei den Gestaltwandel-Kosten',
         'Namensplaketten an einem Ort: Die Seite „Questmarker“ heißt jetzt „Namensplaketten“, mit den Tabs „Questmarker“, „Combo-Punkte“ und „Bedrohung“ und einer Vorschau deiner Einstellungen; auch die Seite für Druiden-Mana hat eine Vorschau',
         'Warnungen erscheinen jetzt auch auf dem Reittier (weiter ausgeblendet im Flugpfad, beim Tod und bei offenen Fenstern); behoben: „Zusammen questen“ blendet die Questanzeige des Spiels in der Gruppe aus, statt sie einzuklappen, das beendet Fehlermeldungen im Questtracker und im Bearbeitungsmodus',
+        'Dual-Spec im Loot-Optimierer: bewertet jedes Teil für zwei Specs (automatisch aus primären und sekundären Talenten oder von Hand); der Tooltip zeigt je Spec eine Prozentzahl, das Upgrade-Fenster zeigt beide, hebt den besseren Spec hervor und erscheint, wenn das Teil für mindestens einen besser ist',
       ],
       fr: [
         'Points de combo sur les barres de nom : les voleurs, et les druides en forme de félin, voient leurs points sur la barre de vie de la cible, en « Barre de combo » ou « Classique », aussi en combat ; un ennemi qui garde vos points après un changement de cible les affiche plus pâles',
@@ -52,6 +54,7 @@ export const changelog: ChangelogEntry[] = [
         'Mana du druide : en forme de félin et d’ours, le cadre du joueur reçoit une troisième barre avec votre mana, grise tant qu’il ne suffit pas pour un changement, avec une ligne au coût du changement',
         'Les barres de nom réunies : la page « Marqueurs de quête » devient « Barres de nom », avec les onglets « Marqueurs de quête », « Points de combo » et « Menace » et un aperçu de vos réglages ; la page du mana du druide a aussi un aperçu',
         'Les alertes s’affichent maintenant aussi sur une monture (toujours masquées en vol, mort ou fenêtres ouvertes) ; corrigé : « Quêtes en groupe » masque le suivi des quêtes du jeu en groupe au lieu de le replier, ce qui met fin aux messages d’erreur du suivi et du mode d’édition',
+        'Double spécialisation dans l’optimiseur de butin : chaque pièce est évaluée pour deux spécialisations (automatiquement d’après les talents principaux et secondaires ou à la main) ; l’infobulle montre un pourcentage par spécialisation, la fenêtre d’amélioration montre les deux, met en avant la meilleure et s’ouvre si la pièce est meilleure pour au moins l’une',
       ],
       es: [
         'Puntos de combo en placas de nombre: los pícaros, y los druidas en forma felina, ven sus puntos en la barra de salud del objetivo, como «Barra de combo» o «Clásico», también en combate; un enemigo que conserva tus puntos tras cambiar de objetivo los muestra más tenues',
@@ -59,6 +62,7 @@ export const changelog: ChangelogEntry[] = [
         'Maná de druida: en forma felina y de oso el marco del jugador recibe una tercera barra con tu maná, gris mientras no alcance para un cambio, con una línea en el coste del cambio',
         'Placas de nombre en un solo lugar: la página «Marcadores de misión» ahora se llama «Placas de nombre», con las pestañas «Marcadores de misión», «Puntos de combo» y «Amenaza» y una vista previa de tus ajustes; la página del maná de druida también tiene vista previa',
         'Los avisos ahora aparecen también sobre una montura (siguen ocultos en ruta de vuelo, al morir y con ventanas abiertas); corregido: «Misiones en grupo» oculta el seguimiento de misiones del juego en grupo en lugar de plegarlo, lo que acaba con los mensajes de error del seguimiento y del modo de edición',
+        'Especialización doble en el optimizador de botín: valora cada pieza para dos especializaciones (automáticamente según los talentos principales y secundarios o a mano); la descripción muestra un porcentaje por especialización, la ventana de mejora muestra ambos, resalta la mejor y aparece si la pieza es mejor para al menos una',
       ],
       ru: [
         'Приемы в серии на индикаторах: разбойники и друиды в облике кошки видят свои приемы у полосы здоровья цели, как «Панель приемов» или «Классика», в том числе в бою; противник, на котором после смены цели остались ваши приемы, показывает их бледнее',
@@ -66,6 +70,7 @@ export const changelog: ChangelogEntry[] = [
         'Мана друида: в облике кошки и медведя рамка игрока получает третью полосу с маной, серую, пока маны мало для смены облика, с линией на стоимости смены облика',
         'Индикаторы в одном месте: страница «Метки заданий» теперь называется «Индикаторы», с вкладками «Метки заданий», «Приемы в серии» и «Угроза» и предпросмотром ваших настроек; у страницы маны друида тоже есть предпросмотр',
         'Предупреждения теперь видны и верхом (по-прежнему скрыты в полете, после смерти и при открытых окнах); исправлено: «Задания вместе» в группе скрывает отслеживание заданий игры вместо сворачивания, и ошибки в отслеживании и режиме редактирования больше не появляются',
+        'Двойная специализация в оптимизаторе добычи: каждый предмет оценивается для двух специализаций (автоматически по основным и дополнительным талантам или вручную); подсказка показывает процент для каждой, окно улучшения показывает оба, выделяет лучшую и появляется, если предмет лучше хотя бы для одной',
       ],
       zh: [
         '姓名板连击点：盗贼和猎豹形态的德鲁伊可在目标生命条旁看到连击点，可选“连击条”或“经典”，战斗中同样有效；切换目标后仍保留你连击点的敌人会以较淡的样式显示',
@@ -73,6 +78,7 @@ export const changelog: ChangelogEntry[] = [
         '德鲁伊法力：在猎豹和熊形态下，玩家头像框新增第三条显示法力，法力不足以变形时为灰色，并有一条线标出变形消耗',
         '姓名板设置集中一处：“任务标记”页面现名为“姓名板”，含“任务标记”“连击点”和“威胁”标签及设置预览；德鲁伊法力页面同样提供预览',
         '警告现在骑乘时也会显示（飞行、死亡和打开窗口时仍隐藏）；已修复：“组队任务”在队伍中会隐藏而非折叠游戏的任务追踪，不再出现追踪器和编辑模式中的错误信息',
+        '拾取优化的双天赋：为两个天赋分别评分（按主天赋和副天赋自动选择或手动选择）；提示中每个天赋显示一个百分比，升级窗口显示两者并突出更好的天赋，只要对其中一个更好就会出现',
       ],
     },
   },

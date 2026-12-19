@@ -176,6 +176,7 @@ export const fr: Dict = {
           'Un meilleur objet ramassé ? Une fenêtre propose de l’équiper et explique pourquoi',
           'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
           'Profils, pondérations et plafond de toucher réglables, partageables par export',
+          '« Double spécialisation » : évalue chaque pièce pour deux spécialisations, automatiquement d’après vos talents principaux et secondaires ou avec un profil choisi à la main ; l’infobulle affiche une ligne par spécialisation avec son pourcentage, la fenêtre d’amélioration montre les deux et met en avant celle à qui la pièce apporte le plus',
           '« Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
           'En groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
         ],

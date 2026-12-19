@@ -177,6 +177,7 @@ export const de: Dict = {
           'Besseres Teil gelootet? Ein Fenster bietet das Anlegen an und sagt, warum',
           'Taschen voll? Readycheck sagt dir, was sich zu behalten lohnt',
           'Profile, Gewichtungen und Trefferobergrenze anpassbar, teilbar per Export',
+          '„Dual-Spec“: bewertet jedes Teil für zwei Specs, automatisch aus deinen primären und sekundären Talenten oder mit einem Profil von Hand; der Tooltip zeigt pro Spec eine Zeile mit Prozentzahl, das Upgrade-Fenster zeigt beide und hebt den Spec hervor, für den das Teil mehr bringt',
           '„Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
           'In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
         ],

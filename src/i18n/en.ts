@@ -177,6 +177,7 @@ export const en = {
           'Looted something better? A window offers to equip it and says why',
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
+          '“Dual spec”: rates every piece for two specs, automatically from your primary and secondary talents or with a profile picked by hand; the tooltip shows one line per spec with its percentage, the upgrade window shows both and highlights the spec the piece helps more',
           '“Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your bags (the game’s and Baganator) opens the list',
           'In a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. The others don’t need the addon for that; only when the game names nobody does Readycheck ask the members using it',
         ],
