@@ -233,6 +233,11 @@ export const de: Dict = {
           isNew: true,
           text: 'In Katzen- und Bärengestalt bleibt dein Mana in einer dritten Leiste des Spielerrahmens sichtbar, in der Originalgrafik des Spiels. Die Leiste wird grau (Farbe wählbar), solange das Mana nicht für einen Wechsel reicht, und eine feine Linie markiert die Gestaltwandel-Kosten, vom Spiel gelesen. Funktioniert auch im Kampf; die Zahl lässt sich abschalten, und die Optionsseite zeigt eine Vorschau.',
         },
+        {
+          title: 'Quick-Emotes',
+          isNew: true,
+          text: 'Emotes auf Knopfdruck, in einem Rad im Look des Ping-Rads des Spiels. Taste halten, auf ein Emote zeigen, loslassen: fertig. Kurz tippen lässt das Rad offen für einen Klick; die Mitte, Esc oder ein Rechtsklick brechen ab. 2 bis 8 Emotes, jedes aus 27 wählbar, als Standard Hallo, Danken, Lachen, Sitzen und Tschüss. Auf Wunsch am Mauszeiger, Größe einstellbar; die Taste setzt du auf der Optionsseite oder in den Tastenbelegungen des Spiels unter AddOns.',
+        },
       ],
     },
   },

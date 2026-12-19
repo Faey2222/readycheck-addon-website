@@ -232,6 +232,11 @@ export const es: Dict = {
           isNew: true,
           text: 'En forma felina y de oso tu maná sigue a la vista en una tercera barra del marco del jugador, con el arte original del juego. La barra se vuelve gris (color a elegir) mientras el maná no alcance para un cambio, y una línea fina marca el coste del cambio de forma, leído del juego. Funciona también en combate; el número se puede ocultar, y la página de opciones muestra una vista previa.',
         },
+        {
+          title: 'Emotes rápidos',
+          isNew: true,
+          text: 'Emotes con una tecla, en una rueda con el aspecto de la rueda de avisos del juego. Mantén la tecla, apunta a un emote, suelta: listo. Una pulsación corta deja la rueda abierta para un clic; el centro, Esc o un clic derecho cancelan. De 2 a 8 emotes, cada uno entre 27, por defecto Hola, Agradecer, Reír, Sentarse y Adiós. Se abre en el cursor si quieres, tamaño ajustable; la tecla se elige en la página de opciones o en los atajos del juego en AddOns.',
+        },
       ],
     },
   },

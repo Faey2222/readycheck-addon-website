@@ -232,6 +232,11 @@ export const fr: Dict = {
           isNew: true,
           text: 'En forme de félin et d’ours, votre mana reste visible dans une troisième barre du cadre du joueur, avec les graphismes d’origine du jeu. La barre devient grise (couleur au choix) tant que le mana ne suffit pas pour un changement, et une fine ligne marque le coût du changement, lu dans le jeu. Fonctionne aussi en combat ; le nombre peut être masqué, et la page d’options montre un aperçu.',
         },
+        {
+          title: 'Emotes rapides',
+          isNew: true,
+          text: 'Des emotes d’une touche, dans une roue au style de la roue de signalement du jeu. Maintenez la touche, visez une emote, relâchez : c’est fait. Un appui bref laisse la roue ouverte pour un clic ; le centre, Échap ou un clic droit annule. 2 à 8 emotes, chacune parmi 27, par défaut Bonjour, Remercier, Rire, S’asseoir et Au revoir. Ouverture au curseur si vous le voulez, taille réglable ; la touche se règle sur la page d’options ou dans les raccourcis du jeu sous AddOns.',
+        },
       ],
     },
   },
