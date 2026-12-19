@@ -36,6 +36,8 @@ export function Intro() {
 
 /** Two shots: side by side at equal height when the second is portrait, else the second overlaps the first. */
 function FeatureMedia({ shots }: { shots: ShotId[] }) {
+  // no screenshot yet: the article is laid out as text only (feature--solo)
+  if (shots.length === 0) return null
   if (shots.length === 1) {
     return (
       <Reveal delay={120} className="feature__media">
@@ -97,7 +99,7 @@ export function Features() {
             <article
               key={f.id}
               id={`feature-${f.id}`}
-              className={`feature ${i % 2 ? 'feature--flip' : ''}`}
+              className={`feature ${i % 2 ? 'feature--flip' : ''} ${f.shots.length ? '' : 'feature--solo'}`}
               aria-labelledby={`feature-${f.id}-title`}
             >
               <Reveal className="feature__copy">

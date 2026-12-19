@@ -66,7 +66,7 @@ export const en = {
         text:
           'A thin bar along the top or bottom of the screen, in the game’s own look. Choose its style, rim colour and separators, pick the elements you want and drag them into your order. A right-click reaches everything.',
         bullets: [
-          'Gold and gold this session, with all your characters in the tooltip',
+          'Gold and gold this session; the tooltip shows all your characters and this session: earned, spent and the balance',
           'Bag and material slots, ammunition, soul shards, durability',
           'Zone and coordinates, experience per hour, clock and server time',
           'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
@@ -168,6 +168,24 @@ export const en = {
         shots: ['procAlerts'],
       },
       {
+        id: 'rolls',
+        kicker: 'Loot rolls',
+        title: 'Every roll in view, until the winner is clear',
+        isNew: true,
+        text:
+          'A Need / Greed window of our own for every roll, in a stack, with a list under it: who picked Need (main or off spec), Greed or Pass, their rolls, who is still choosing and who wins.',
+        bullets: [
+          'After your pick the window stays, shrinks to one line or goes; the result stays for 1 to 60 seconds of your choice, then fades, and the stack closes the gap',
+          'The list opens when pointed at, on a click or always, downward, upward, to the left or right; five rows show at a time, the mouse wheel scrolls',
+          'If you like: upgrade % per player with the loot optimizer’s weights (gear read by inspecting), the auction house price, a bind-on-equip mark, wins this run, roll lines hidden in chat and a share button that posts the result in the group chat',
+          'Effects: a 100 pops out in gold with a spinning star, a 1 shakes in red with a skull and sinks away',
+          'Modern or classic look (gold border with a dragon for bind on pickup), size and position of your choice, hidden in combat if you like',
+          'A roll history of the dungeon or raid, grouped by boss, with a search and an example; keys for the last rolls, full lists, the history and the settings',
+          'Test rolls with 5 or 40 players or 4 items at once, and an animated preview beside the settings',
+        ],
+        shots: [],
+      },
+      {
         id: 'loot',
         kicker: 'Loot optimizer',
         title: 'Know what is better before you put it on',
@@ -244,6 +262,11 @@ export const en = {
           title: 'Lua errors',
           isNew: true,
           text: 'Every Lua error is caught, from Readycheck and from all other addons, even when the game shows none, and so are actions the game blocks. Up to 40 errors are kept across logins, repeats are counted. When one happens, a sound plays (by default “Error tone”, selectable, can be switched off) and a red, pulsing sign appears at the panel and a small field slides out, like the enemy radar’s list: the addon’s icon and name and the error’s first line; a click opens the recorded errors, otherwise it disappears after about four seconds. The list (under “General”, tab “Recorded errors”) shows each error with the icon of the addon it came from, when, how often and the first line, ten per page. A click shows the full text with versions and call stack, highlighted for easy reading, in a small “Error text” window beside the options, and a button copies the text for sharing, so you can pass it on to the addon’s author.',
+        },
+        {
+          title: 'Wealth',
+          isNew: true,
+          text: 'Under “General”, the gold of all your characters and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on.',
         },
       ],
     },

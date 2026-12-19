@@ -65,7 +65,7 @@ export const fr: Dict = {
         text:
           'Une fine barre en haut ou en bas de l’écran, dans le style du jeu. Choisissez son style, la couleur de la bordure et les séparateurs, puis les éléments et leur ordre. Un clic droit donne accès à tout.',
         bullets: [
-          'Or et or de la session, avec tous vos personnages dans l’infobulle',
+          'Or et or de la session ; l’infobulle montre tous vos personnages et la session : gagné, dépensé et le bilan',
           'Emplacements de sac et de matériaux, munitions, fragments d’âme, durabilité',
           'Zone et coordonnées, expérience par heure, horloge et heure du serveur',
           'Pierre de foyer, pistage, courrier, WIM, latence, images par seconde, chronomètre',
@@ -167,6 +167,24 @@ export const fr: Dict = {
         shots: ['procAlerts'],
       },
       {
+        id: 'rolls',
+        kicker: 'Jets de butin',
+        title: 'Chaque jet sous les yeux, jusqu’au gagnant',
+        isNew: true,
+        text:
+          'Une fenêtre Besoin / Cupidité à nous pour chaque jet, en pile, avec une liste dessous : qui a choisi Besoin (spé principale ou secondaire), Cupidité ou Passer, les jets, qui choisit encore et qui gagne.',
+        bullets: [
+          'Après votre choix, la fenêtre reste, se réduit à une ligne ou disparaît ; le résultat reste de 1 à 60 secondes au choix, puis s’estompe et la pile se resserre',
+          'La liste s’ouvre au survol, au clic ou toujours, vers le bas, le haut, la gauche ou la droite ; cinq lignes visibles, la molette fait défiler',
+          'Au choix : amélioration en % par joueur avec les pondérations de l’optimiseur de butin (équipement lu par inspection), prix de l’hôtel des ventes, marque « lié quand équipé », gains de cette sortie, lignes de jets masquées dans le chat et un bouton de partage qui annonce le résultat dans le chat de groupe',
+          'Effets : un 100 jaillit en or avec une étoile tournante, un 1 tremble en rouge avec une tête de mort et s’enfonce',
+          'Apparence moderne ou classique (bord doré avec dragon si lié quand ramassé), taille et position libres, masquable en combat',
+          'Historique des jets du donjon ou du raid, groupé par boss, avec recherche et exemple ; raccourcis pour les derniers jets, les listes complètes, l’historique et les réglages',
+          'Jets de test avec 5 ou 40 joueurs ou 4 objets à la fois, et un aperçu animé à côté des réglages',
+        ],
+        shots: [],
+      },
+      {
         id: 'loot',
         kicker: 'Optimiseur de butin',
         title: 'Savoir ce qui est mieux avant de l’équiper',
@@ -243,6 +261,11 @@ export const fr: Dict = {
           title: 'Erreurs Lua',
           isNew: true,
           text: 'Chaque erreur Lua est capturée, de Readycheck comme de tous les autres addons, même quand le jeu n’en affiche aucune, ainsi que les actions bloquées par le jeu. Jusqu’à 40 erreurs sont gardées d’une connexion à l’autre, les répétitions sont comptées. Quand il y en a une, un son est joué (par défaut « Son d’erreur », au choix, désactivable) et un signe rouge pulsant apparaît au panneau et un petit cadre s’ouvre, comme la liste du radar ennemi : icône et nom de l’addon et première ligne de l’erreur ; un clic ouvre les erreurs enregistrées, sinon il disparaît après environ quatre secondes. La liste (sous « Général », onglet « Erreurs enregistrées ») montre chaque erreur avec l’icône de l’addon en cause, le moment, le nombre et la première ligne, dix par page. Un clic affiche le texte complet avec versions et pile d’appels, mis en couleur pour une lecture facile, dans une petite fenêtre « Texte de l’erreur » à côté des options, et un bouton copie le texte pour le partager, par exemple avec l’auteur de l’addon.',
+        },
+        {
+          title: 'Fortune',
+          isNew: true,
+          text: 'Sous « Général », l’or de tous vos personnages et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0.',
         },
       ],
     },

@@ -109,4 +109,7 @@ Die Karten „Namensplaketten“ (`nameplates`), „Quick-Emotes“ (`quickEmote
 
 - **Lua-Fehler:** die Fehlerliste mit ein paar Einträgen, gern ein Eintrag aufgeklappt (Karten-Bilder 16:10). Keine fremden Spielernamen im Bild.
 
+- **Würfeln (wichtig, Highlight von 2.2.0):** ein oder zwei Bilder: der Fenster-Stapel mit aufgeklappter Liste (Bedarf/Gier/Passen, Würfe, Gewinner), gern mit einer goldenen 100; dazu evtl. der Wurfverlauf. Die Hauptfunktion steht bis dahin ohne Bild (Textlayout `feature--solo`); mit Bildern in `shots` der Funktion `rolls` eintragen. Fremde Spielernamen unkenntlich machen oder Testwürfe nehmen.
+- **Vermögen:** die Seite mit Diagramm (Karten-Bilder 16:10).
+
 Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.

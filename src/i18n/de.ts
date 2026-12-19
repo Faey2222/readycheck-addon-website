@@ -66,7 +66,7 @@ export const de: Dict = {
         text:
           'Ein dünnes Panel am oberen oder unteren Bildschirmrand, im Look des Spiels. Stil, Randfarbe und Trenner wählst du selbst, ebenso die Elemente und ihre Reihenfolge. Per Rechtsklick erreichst du alles.',
         bullets: [
-          'Gold und Gold dieser Sitzung, mit allen Charakteren im Tooltip',
+          'Gold und Gold dieser Sitzung; der Tooltip zeigt alle Charaktere und die Sitzung: eingenommen, ausgegeben und die Bilanz',
           'Taschen- und Materialplätze, Munition, Seelensplitter, Haltbarkeit',
           'Zone und Koordinaten, Erfahrung pro Stunde, Uhrzeit und Serverzeit',
           'Ruhestein, Aufspüren, Post, WIM, Latenz, Bildrate, Stoppuhr',
@@ -168,6 +168,24 @@ export const de: Dict = {
         shots: ['procAlerts'],
       },
       {
+        id: 'rolls',
+        kicker: 'Würfeln',
+        title: 'Jeder Wurf im Blick, bis der Gewinner feststeht',
+        isNew: true,
+        text:
+          'Ein eigenes Bedarf-/Gier-Fenster für jeden Wurf, gestapelt, und darunter eine Liste: wer Bedarf (Haupt- oder Nebenspezialisierung), Gier oder Passen gewählt hat, die Würfe, wer noch wählt und wer gewinnt.',
+        bullets: [
+          'Nach deiner Wahl bleibt das Fenster, schrumpft auf eine Zeile oder verschwindet; das Ergebnis bleibt einstellbar 1 bis 60 Sekunden, dann blendet es aus und der Stapel rückt nach',
+          'Die Liste öffnet beim Draufzeigen, per Klick oder immer, nach unten, oben, links oder rechts; fünf Zeilen sind sichtbar, das Mausrad scrollt',
+          'Auf Wunsch: Verbesserung in % je Spieler mit den Gewichten des Loot-Optimierers (Ausrüstung per Betrachten), Auktionshauspreis, Kennzeichnung „Beim Anlegen gebunden“, Gewinne in diesem Lauf, Würfelzeilen im Chat ausblenden und ein Teilen-Knopf, der das Ergebnis in den Gruppenchat schreibt',
+          'Effekte: Eine 100 springt golden mit drehendem Stern heraus, eine 1 wackelt rot mit Totenkopf und versinkt',
+          'Aussehen modern oder klassisch (Goldrand mit Drache bei Seelengebunden), Größe und Position frei, im Kampf ausblendbar',
+          'Wurfverlauf des Dungeons oder Raids, nach Boss gruppiert, mit Suche und Beispiel; Tasten für letzte Würfe, volle Listen, Verlauf und Einstellungen',
+          'Testwürfe mit 5 oder 40 Spielern oder 4 Gegenständen zugleich und eine animierte Vorschau neben den Einstellungen',
+        ],
+        shots: [],
+      },
+      {
         id: 'loot',
         kicker: 'Loot-Optimierer',
         title: 'Wissen, was besser ist, bevor du es anlegst',
@@ -244,6 +262,11 @@ export const de: Dict = {
           title: 'Lua-Fehler',
           isNew: true,
           text: 'Jeder Lua-Fehler wird eingefangen, von Readycheck und von allen anderen Addons, auch wenn das Spiel selbst keinen anzeigt, dazu vom Spiel blockierte Aktionen. Bis zu 40 Fehler bleiben über Logins hinweg erhalten, gleiche werden gezählt. Tritt einer auf, spielt ein Ton (als Standard „Fehlerton“, wählbar, abschaltbar) und am Panel erscheint ein rotes, pulsierendes Zeichen, und ein kleines Feld klappt auf, wie die Liste des Feindradars: Symbol und Name des Addons und die erste Zeile des Fehlers; ein Klick öffnet die aufgezeichneten Fehler, sonst verschwindet es nach etwa vier Sekunden. Die Liste (unter „Allgemein“, Tab „Aufgezeichnete Fehler“) zeigt jeden Fehler mit dem Symbol des verursachenden Addons, wann, wie oft und die erste Zeile, zehn pro Seite. Ein Klick zeigt den ganzen Text samt Versionen und Aufrufliste, farbig hervorgehoben und gut lesbar, in einem kleinen Fenster „Fehlertext“ neben den Optionen, und ein Knopf kopiert den Text zum Teilen, etwa für den Addon-Autor.',
+        },
+        {
+          title: 'Vermögen',
+          isNew: true,
+          text: 'Unter „Allgemein“ das Gold aller Charaktere und ein Diagramm, wie es gewachsen oder geschrumpft ist: eine goldene Linie für den Stand, grüne und rote Balken für die Veränderung je Abschnitt, nach Stunden, Tagen, Wochen oder Monaten. Charaktere lassen sich einzeln abwählen, dazu „Alle“ und „Keine“; beim Draufzeigen auf einen Abschnitt erscheinen Gold und Veränderung. Aufgezeichnet ab Version 2.2.0.',
         },
       ],
     },

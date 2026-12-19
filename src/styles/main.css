@@ -1209,6 +1209,23 @@ main:focus {
   order: 2;
 }
 
+/* a feature without a screenshot yet: text only, the bullets in two columns on wide screens */
+.feature--solo {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.feature--solo .feature__copy {
+  order: 0;
+  max-width: 62rem;
+}
+
+@media (min-width: 1021px) {
+  .feature--solo .bullets {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 2.5rem;
+  }
+}
+
 .feature__text {
   color: var(--text-2);
   font-size: 1.08rem;

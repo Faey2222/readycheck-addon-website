@@ -65,7 +65,7 @@ export const es: Dict = {
         text:
           'Una barra fina en la parte superior o inferior de la pantalla, con el estilo del juego. Elige su estilo, el color del borde y los separadores, los elementos y su orden. Con un clic derecho llegas a todo.',
         bullets: [
-          'Oro y oro de la sesión, con todos tus personajes en la descripción emergente',
+          'Oro y oro de la sesión; la descripción emergente muestra todos tus personajes y la sesión: ganado, gastado y el balance',
           'Espacio en bolsas y de materiales, munición, fragmentos de alma, durabilidad',
           'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
           'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
@@ -167,6 +167,24 @@ export const es: Dict = {
         shots: ['procAlerts'],
       },
       {
+        id: 'rolls',
+        kicker: 'Tiradas de botín',
+        title: 'Cada tirada a la vista, hasta saber quién gana',
+        isNew: true,
+        text:
+          'Una ventana propia de Necesidad / Codicia para cada tirada, apiladas, con una lista debajo: quién eligió Necesidad (especialización principal o secundaria), Codicia o Pasar, las tiradas, quién está eligiendo aún y quién gana.',
+        bullets: [
+          'Tras tu elección la ventana se queda, se reduce a una línea o desaparece; el resultado se mantiene de 1 a 60 segundos a elegir, luego se desvanece y la pila se recoloca',
+          'La lista se abre al pasar el ratón, con un clic o siempre, hacia abajo, arriba, izquierda o derecha; se ven cinco filas y la rueda del ratón desplaza',
+          'Si quieres: mejora en % por jugador con los pesos del optimizador de botín (equipo leído al inspeccionar), precio de subasta, marca de «se liga al equipar», ganados en esta incursión, líneas de tiradas ocultas en el chat y un botón para compartir el resultado en el chat de grupo',
+          'Efectos: un 100 salta dorado con una estrella giratoria, un 1 tiembla en rojo con una calavera y se hunde',
+          'Aspecto moderno o clásico (borde dorado con dragón si se liga al recogerlo), tamaño y posición libres, oculto en combate si quieres',
+          'Historial de tiradas de la mazmorra o banda, agrupado por jefe, con búsqueda y ejemplo; teclas para las últimas tiradas, listas completas, el historial y los ajustes',
+          'Tiradas de prueba con 5 o 40 jugadores o 4 objetos a la vez, y una vista previa animada junto a los ajustes',
+        ],
+        shots: [],
+      },
+      {
         id: 'loot',
         kicker: 'Optimizador de botín',
         title: 'Saber qué es mejor antes de ponértelo',
@@ -243,6 +261,11 @@ export const es: Dict = {
           title: 'Errores Lua',
           isNew: true,
           text: 'Se captura cada error Lua, de Readycheck y de todos los demás addons, aunque el juego no muestre ninguno, y también las acciones que el juego bloquea. Se guardan hasta 40 errores entre sesiones y los repetidos se cuentan. Cuando ocurre uno, suena un sonido (por defecto «Tono de error», a elegir, desactivable) y en el panel aparece una señal roja pulsante y se despliega un pequeño recuadro, como la lista del radar de enemigos: icono y nombre del addon y la primera línea del error; un clic abre los errores registrados, si no desaparece tras unos cuatro segundos. La lista (en «General», pestaña «Errores registrados») muestra cada error con el icono del addon que lo causó, cuándo, cuántas veces y la primera línea, diez por página. Un clic muestra el texto completo con versiones y pila de llamadas, resaltado en color para leerlo fácilmente, en una pequeña ventana «Texto del error» junto a las opciones, y un botón copia el texto para compartirlo, por ejemplo con el autor del addon.',
+        },
+        {
+          title: 'Patrimonio',
+          isNew: true,
+          text: 'En «General», el oro de todos tus personajes y un gráfico de cómo creció o menguó: una línea dorada para el total, barras verdes y rojas para el cambio de cada tramo, por horas, días, semanas o meses. Quita personajes uno a uno, o elige «Todos» o «Ninguno»; al pasar el ratón por un tramo aparecen el oro y el cambio. Registrado desde la versión 2.2.0.',
         },
       ],
     },
