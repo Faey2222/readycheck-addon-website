@@ -215,7 +215,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. Since 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
+          text: 'An options window in the game’s style, with search and tabs. A slim icon bar on the left holds the main sections (Start, General, Interface, Combat, Automation, Group, Notices, More); beside it you see only the pages of the chosen section, and each section remembers the page you last opened. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. Since 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
           shot: 'options',
         },
         {

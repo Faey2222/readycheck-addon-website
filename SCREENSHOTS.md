@@ -105,4 +105,6 @@ Die Karten „Namensplaketten“ (`nameplates`), „Quick-Emotes“ (`quickEmote
 
 - **Druiden-Mana:** Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste und der Linie bei den Gestaltwandel-Kosten (eng zugeschnitten, Karten-Bilder werden auf 16:10 beschnitten).
 
+- **Optionsfenster (`options`):** Seit 2.2.0 mit Icon-Leiste links und Oberpunkten; das bisherige Bild zeigt noch die alte Liste. Neu aufnehmen, dann auch den Alt-Text `shots.alt.options` anpassen.
+
 Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.
