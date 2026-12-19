@@ -179,7 +179,7 @@ export const de: Dict = {
           'Die Liste öffnet beim Draufzeigen, per Klick oder immer, nach unten, oben, links oder rechts; fünf Zeilen sind sichtbar, das Mausrad scrollt',
           'Auf Wunsch: Verbesserung in % je Spieler mit den Gewichten des Loot-Optimierers (Ausrüstung per Betrachten), Auktionshauspreis, Kennzeichnung „Beim Anlegen gebunden“, Gewinne in diesem Lauf, Würfelzeilen im Chat ausblenden und ein Teilen-Knopf, der das Ergebnis in den Gruppenchat schreibt',
           'Effekte: Eine 100 springt golden mit drehendem Stern heraus, eine 1 wackelt rot mit Totenkopf und versinkt',
-          'Aussehen modern oder klassisch (Goldrand mit Drache bei Seelengebunden), Größe und Position frei, im Kampf ausblendbar',
+          'Aussehen modern im Look des Würfelfensters des Spiels (Rand in der Qualitätsfarbe, dünner gelber Timer, bei deinem eigenen Wurf rollen die Würfel des Spiels, dann erscheint deine Zahl, grün, wenn sie vorn liegt, sonst rot) oder klassisch (Goldrand mit Drache bei Seelengebunden); Größe und Position frei, im Kampf ausblendbar',
           'Wurfverlauf des Dungeons oder Raids, nach Boss gruppiert, mit Suche und Beispiel; Tasten für letzte Würfe, volle Listen, Verlauf und Einstellungen',
           'Testwürfe mit 5 oder 40 Spielern oder 4 Gegenständen zugleich und eine animierte Vorschau neben den Einstellungen',
         ],

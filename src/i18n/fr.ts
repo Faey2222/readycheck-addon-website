@@ -178,7 +178,7 @@ export const fr: Dict = {
           'La liste s’ouvre au survol, au clic ou toujours, vers le bas, le haut, la gauche ou la droite ; cinq lignes visibles, la molette fait défiler',
           'Au choix : amélioration en % par joueur avec les pondérations de l’optimiseur de butin (équipement lu par inspection), prix de l’hôtel des ventes, marque « lié quand équipé », gains de cette sortie, lignes de jets masquées dans le chat et un bouton de partage qui annonce le résultat dans le chat de groupe',
           'Effets : un 100 jaillit en or avec une étoile tournante, un 1 tremble en rouge avec une tête de mort et s’enfonce',
-          'Apparence moderne ou classique (bord doré avec dragon si lié quand ramassé), taille et position libres, masquable en combat',
+          'Apparence moderne dans le style de la fenêtre de jets du jeu (bord à la couleur de qualité, fin minuteur jaune, les dés du jeu roulent pour votre propre jet, puis votre nombre s’affiche, en vert s’il mène, sinon en rouge) ou classique (bord doré avec dragon si lié quand ramassé) ; taille et position libres, masquable en combat',
           'Historique des jets du donjon ou du raid, groupé par boss, avec recherche et exemple ; raccourcis pour les derniers jets, les listes complètes, l’historique et les réglages',
           'Jets de test avec 5 ou 40 joueurs ou 4 objets à la fois, et un aperçu animé à côté des réglages',
         ],
