@@ -266,7 +266,7 @@ export const en = {
         {
           title: 'Wealth',
           isNew: true,
-          text: 'Under “General”, the gold of all your characters and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on.',
+          text: 'Under “General”, the gold of all your characters and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on. A left-click on “Gold on this realm” or “Gold this session” in the panel opens the page.',
         },
       ],
     },

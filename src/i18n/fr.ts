@@ -265,7 +265,7 @@ export const fr: Dict = {
         {
           title: 'Fortune',
           isNew: true,
-          text: 'Sous « Général », l’or de tous vos personnages et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0.',
+          text: 'Sous « Général », l’or de tous vos personnages et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0. Un clic gauche sur « Or sur ce royaume » ou « Or de la session » dans le panneau ouvre la page.',
         },
       ],
     },
