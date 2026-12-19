@@ -215,7 +215,7 @@ export const en = {
         },
         {
           title: 'Options & wizard',
-          text: 'An options window in the game’s style, with search and tabs. A slim icon bar on the left holds the main sections (Start, General, Interface, Combat, Automation, Group, Notices, More); beside it you see only the pages of the chosen section, and each section remembers the page you last opened. The search sits in the window’s header and covers everything. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. Since 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
+          text: 'An options window in the game’s style, with search and tabs. A slim icon bar on the left holds the main sections (Start, General, Interface, Combat, Automation, Group, Notices); beside it you see only the pages of the chosen section, and each section remembers the page you last opened. The search sits in the window’s header and covers everything. New settings carry a turquoise diamond, and after each update the wizard shows what came with it. Since 2.0.0 the options open on a start page for your class and show screenshots of what a setting does. A short setup tour covers six topics with presets (Lean, Recommended, Everything on), and after an update a window shows the news first, with screenshots.',
           shot: 'options',
         },
         {
@@ -243,7 +243,7 @@ export const en = {
         {
           title: 'Lua errors',
           isNew: true,
-          text: 'Every Lua error is caught, from Readycheck and from all other addons, even when the game shows none, and so are actions the game blocks. Up to 40 errors are kept across logins, repeats are counted. When one happens, a sound plays (selectable, can be switched off) and a red, pulsing warning sign appears at the panel for a few seconds; a click opens the list. It shows when, how often, which addon (Readycheck highlighted) and the first line; a click shows the full text with versions and call stack, and a button selects it for copying, so you can pass it on to the addon’s author.',
+          text: 'Every Lua error is caught, from Readycheck and from all other addons, even when the game shows none, and so are actions the game blocks. Up to 40 errors are kept across logins, repeats are counted. When one happens, a sound plays (selectable, can be switched off) and a red, pulsing sign appears in the panel left of the pin for about four seconds; a click opens the recorded errors. The list (under “General”, tab “Recorded errors”) shows each error with the icon of the addon it came from, when, how often and the first line. A click shows the full text with versions and call stack, highlighted for easy reading, and a button copies the text for sharing, so you can pass it on to the addon’s author.',
         },
       ],
     },

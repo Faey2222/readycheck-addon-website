@@ -215,7 +215,7 @@ export const de: Dict = {
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Links steht eine schmale Icon-Leiste mit den Oberpunkten (Start, Allgemein, Oberfläche, Kampf, Automatik, Gruppe, Hinweise, Mehr); daneben stehen nur die Seiten des gewählten Oberpunkts, und jeder merkt sich die zuletzt geöffnete Seite. Die Suche oben im Kopf des Fensters durchsucht alles. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Seit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Links steht eine schmale Icon-Leiste mit den Oberpunkten (Start, Allgemein, Oberfläche, Kampf, Automatik, Gruppe, Hinweise); daneben stehen nur die Seiten des gewählten Oberpunkts, und jeder merkt sich die zuletzt geöffnete Seite. Die Suche oben im Kopf des Fensters durchsucht alles. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Seit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
           shot: 'options',
         },
         {
@@ -243,7 +243,7 @@ export const de: Dict = {
         {
           title: 'Lua-Fehler',
           isNew: true,
-          text: 'Jeder Lua-Fehler wird eingefangen, von Readycheck und von allen anderen Addons, auch wenn das Spiel selbst keinen anzeigt, dazu vom Spiel blockierte Aktionen. Bis zu 40 Fehler bleiben über Logins hinweg erhalten, gleiche werden gezählt. Tritt einer auf, spielt ein Ton (wählbar, abschaltbar) und am Panel erscheint für ein paar Sekunden ein rotes, pulsierendes Warnzeichen; ein Klick öffnet die Liste. Sie zeigt, wann, wie oft, von welchem Addon (Readycheck hervorgehoben) und die erste Zeile; ein Klick zeigt den ganzen Text samt Versionen und Aufrufliste, und ein Knopf markiert ihn zum Kopieren, zum Weitergeben an den Addon-Autor.',
+          text: 'Jeder Lua-Fehler wird eingefangen, von Readycheck und von allen anderen Addons, auch wenn das Spiel selbst keinen anzeigt, dazu vom Spiel blockierte Aktionen. Bis zu 40 Fehler bleiben über Logins hinweg erhalten, gleiche werden gezählt. Tritt einer auf, spielt ein Ton (wählbar, abschaltbar) und im Panel links neben dem Pin erscheint für etwa vier Sekunden ein rotes, pulsierendes Zeichen; ein Klick öffnet die aufgezeichneten Fehler. Die Liste (unter „Allgemein“, Tab „Aufgezeichnete Fehler“) zeigt jeden Fehler mit dem Symbol des verursachenden Addons, wann, wie oft und die erste Zeile. Ein Klick zeigt den ganzen Text samt Versionen und Aufrufliste, farbig hervorgehoben und gut lesbar, und ein Knopf kopiert den Text zum Teilen, etwa für den Addon-Autor.',
         },
       ],
     },

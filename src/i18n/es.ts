@@ -214,7 +214,7 @@ export const es: Dict = {
         },
         {
           title: 'Opciones y asistente',
-          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Una barra fina de iconos a la izquierda reúne los apartados (Inicio, General, Interfaz, Combate, Automatización, Grupo, Avisos, Más); al lado solo aparecen las páginas del apartado elegido, y cada uno recuerda la última página abierta. La búsqueda, en la cabecera de la ventana, abarca todo. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Desde la 2.0.0, las opciones se abren en una página para tu clase y muestran con capturas lo que hace cada ajuste. Un breve recorrido de configuración cubre seis temas con ajustes predefinidos (Sencillo, Recomendado, Todo activado), y tras una actualización una ventana muestra primero lo importante, con capturas.',
+          text: 'Una ventana de opciones con el estilo del juego, con búsqueda y pestañas. Una barra fina de iconos a la izquierda reúne los apartados (Inicio, General, Interfaz, Combate, Automatización, Grupo, Avisos); al lado solo aparecen las páginas del apartado elegido, y cada uno recuerda la última página abierta. La búsqueda, en la cabecera de la ventana, abarca todo. Los ajustes nuevos llevan un diamante turquesa, y tras cada actualización el asistente muestra lo que trae. Desde la 2.0.0, las opciones se abren en una página para tu clase y muestran con capturas lo que hace cada ajuste. Un breve recorrido de configuración cubre seis temas con ajustes predefinidos (Sencillo, Recomendado, Todo activado), y tras una actualización una ventana muestra primero lo importante, con capturas.',
           shot: 'options',
         },
         {
@@ -242,7 +242,7 @@ export const es: Dict = {
         {
           title: 'Errores Lua',
           isNew: true,
-          text: 'Se captura cada error Lua, de Readycheck y de todos los demás addons, aunque el juego no muestre ninguno, y también las acciones que el juego bloquea. Se guardan hasta 40 errores entre sesiones y los repetidos se cuentan. Cuando ocurre uno, suena un sonido (a elegir, desactivable) y en el panel aparece unos segundos una señal de aviso roja y pulsante; un clic abre la lista. Muestra cuándo, cuántas veces, qué addon (Readycheck resaltado) y la primera línea; un clic muestra el texto completo con versiones y pila de llamadas, y un botón lo selecciona para copiarlo y pasárselo al autor del addon.',
+          text: 'Se captura cada error Lua, de Readycheck y de todos los demás addons, aunque el juego no muestre ninguno, y también las acciones que el juego bloquea. Se guardan hasta 40 errores entre sesiones y los repetidos se cuentan. Cuando ocurre uno, suena un sonido (a elegir, desactivable) y en el panel, a la izquierda del alfiler, aparece unos cuatro segundos una señal roja pulsante; un clic abre los errores registrados. La lista (en «General», pestaña «Errores registrados») muestra cada error con el icono del addon que lo causó, cuándo, cuántas veces y la primera línea. Un clic muestra el texto completo con versiones y pila de llamadas, resaltado en color para leerlo fácilmente, y un botón copia el texto para compartirlo, por ejemplo con el autor del addon.',
         },
       ],
     },
