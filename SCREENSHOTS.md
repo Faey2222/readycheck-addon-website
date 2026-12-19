@@ -99,17 +99,53 @@ irgendwann Zeit hast, würden diese Aufnahmen die Seite weiter aufwerten:
 - **Tooltip im Spiel** mit Verkaufspreis, Anzahl über alle Charaktere und Entzauberungs-Info.
 - **Questmarker an Namensplaketten** mitten im Questgebiet.
 
-## Für 2.2.0 noch offen
+## Screenshots für 2.2.0
 
-Die Karten „Namensplaketten“ (`nameplates`), „Quick-Emotes“ (`quickEmotes`) und das Upgrade-Fenster mit Dual-Spec (`lootUpgrade`, zweites Bild beim Loot-Optimierer) haben Bilder. Noch ohne Bild:
+Stand 19.12.2026, Branch `release-2.2.0`. Ben nimmt die Bilder im Spiel auf (deutscher Client, gern wie bisher
+5120 × 2160, Dateien einfach im Screenshot-Ordner lassen und die Namen sagen). Zuschneiden, Namen unkenntlich
+machen und Einbauen übernimmt die Website-Session. Für alle Bilder gilt: keine lesbaren Namen fremder Spieler
+(Kelandrik Avornbart darf bleiben), am besten Testwürfe, Ziel-Dummys oder ruhige Ecken.
 
-- **Druiden-Mana:** Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste und der Linie bei den Gestaltwandel-Kosten (eng zugeschnitten, Karten-Bilder werden auf 16:10 beschnitten).
+Formate: Bilder bei den **großen Funktionen** dürfen jedes Seitenverhältnis haben (zwei Bilder: das zweite
+überlappt das erste unten). Bilder auf den **Karten** unter „Und noch viel mehr“ werden auf **16:10** beschnitten,
+das Wichtige also mittig und mit etwas Rand.
 
-- **Optionsfenster (`options`):** Seit 2.2.0 mit Icon-Leiste links und Oberpunkten; das bisherige Bild zeigt noch die alte Liste. Neu aufnehmen, dann auch den Alt-Text `shots.alt.options` anpassen.
+### A. Neue Funktionen ohne Bild (zuerst)
 
-- **Lua-Fehler:** die Fehlerliste mit ein paar Einträgen, gern ein Eintrag aufgeklappt (Karten-Bilder 16:10). Keine fremden Spielernamen im Bild.
+| # | ID / Datei | Wo auf der Seite | Was zu sehen sein soll |
+|---|---|---|---|
+| 1 | `rolls` (1. Bild) | Hauptfunktion „Würfeln“ (Highlight, steht bis dahin ohne Bild) | Testwurf „4 Gegenstände zugleich“ oder „5 Spieler“, **modernes** Aussehen: der Fenster-Stapel, bei einem Fenster die Liste aufgeklappt (Bedarf/Gier/Passen, Würfe, Gewinner), gern mit Verbesserung in % und einer goldenen 100. Nur der Bereich um die Fenster. |
+| 2 | `rollHistory` (2. Bild) | Hauptfunktion „Würfeln“ | Der Wurfverlauf (gern mit „Beispiel“), nach Boss gruppiert. Alternativ das **klassische** Aussehen mit Goldrand und Drache. |
+| 3 | `wealth` | Karte „Vermögen“ | Optionen → Allgemein → Vermögen: Diagramm mit goldener Linie und grünen/roten Balken, Ansicht „Tage“, gern mit Tooltip über einem Abschnitt. Ganzes Optionsfenster mit Vorschau-Fenster ist ok, die Karte schneidet auf 16:10. |
+| 4 | `luaErrors` | Karte „Lua-Fehler“ | Optionen → Allgemein → Lua-Fehler, Tab „Aufgezeichnete Fehler“ mit ein paar Einträgen (Addon-Symbole) und daneben das Fenster „Fehlertext“ mit farbigem Text. Alternativ: das Panel mit rotem Zeichen und aufgeklapptem Feld. |
+| 5 | `druidMana` | Karte „Druiden-Mana“ | Spielerrahmen in Katzen- oder Bärengestalt mit der dritten Leiste (Mana) und der Linie bei den Gestaltwandel-Kosten; eng zugeschnitten reicht, Rand wird ergänzt. |
+| 6 | `editMode` | Karte „Verschieben im Bearbeitungsmodus“ (ersetzt `moveMode`) | Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus) mit Raster an, unsere Rahmen (Warnungen, Loot-Text, Würfelfenster …) neben denen des Spiels, einer davon ausgewählt mit dem kleinen Fenster „Zurücksetzen / Einstellungen“. |
 
-- **Würfeln (wichtig, Highlight von 2.2.0):** ein oder zwei Bilder: der Fenster-Stapel mit aufgeklappter Liste (Bedarf/Gier/Passen, Würfe, Gewinner), gern mit einer goldenen 100; dazu evtl. der Wurfverlauf. Die Hauptfunktion steht bis dahin ohne Bild (Textlayout `feature--solo`); mit Bildern in `shots` der Funktion `rolls` eintragen. Fremde Spielernamen unkenntlich machen oder Testwürfe nehmen.
-- **Vermögen:** die Seite mit Diagramm (Karten-Bilder 16:10).
+### B. Veraltete Bilder (alte Optionen-Aufteilung, altes Optionsfenster)
 
-Dann in `src/content/screenshots.ts` eintragen und den Karten ein `shot` geben.
+Alle Optionsfenster-Bilder zeigen noch das alte Fenster (Liste links, schmaler, „1.8.8 (dev)“ und „Dev-Tools“
+unten). Mit der Release-Version (ohne Dev-Tools) neu aufnehmen, jeweils die gleiche Seite wie bisher, mit dem
+Vorschau-Fenster daneben, wo es eins gibt:
+
+| # | ID / Datei | Wo auf der Seite | Seite im Spiel |
+|---|---|---|---|
+| 7 | `options` | Karte „Optionen & Assistent“ | **Start** („Für deine Klasse“): Wappen und Klassenname, Proc-Kacheln, Klassen-Schalter, Knopf „Neuerungen“; Icon-Leiste links und Suche im Kopf sichtbar |
+| 8 | `panelOptions` | Info-Panel (1. Bild) | Oberfläche → Panel |
+| 9 | `panelElements` | Info-Panel (2. Bild) | Oberfläche → Elemente, Tab „Charakter und Fortschritt“ |
+| 10 | `xpMinimap` | EP-Leiste (1. Bild) | Oberfläche → EP- & Ruf-Leiste |
+| 11 | `warningsBuffs` | Warnungen (1. Bild) | Hinweise → Warnungen, Tab „Buffs“, mit Warnungs-Vorschau |
+| 12 | `warningsConsumables` | Warnungen (2. Bild) | Hinweise → Warnungen, Tab „Verbrauchsgüter“ |
+| 13 | `lootWeights` | Loot-Optimierer (1. Bild) | Beute → Loot-Optimierer, Gewichte (zeigt jetzt auch Rüstungs-/Zauberdurchschlag) |
+| 14 | `actionButtons` | Karte „Aktionsleisten & -knöpfe“ | Kampf → Aktionsknöpfe, mit Vorschau |
+| 15 | `tooltip` | Karte „Tooltips“ | Oberfläche → Tooltip |
+| 16 | `minimap` | Karte „Minimap“ | Oberfläche → Minimap |
+| 17 | `questMarkers` | Karte „Quests & Gameplay“ | Kampf → Namensplaketten, Tab „Questmarker“, mit Vorschau |
+
+Nicht mehr nötig: `moveMode` (eigener Verschiebe-Modus entfällt, die Karte steht ohne Bild bis #6 da ist) und
+`lootOptimizer` (wird nicht mehr gezeigt).
+
+### C. Optional
+
+- `together` / `togetherTurnIn`: nur neu, falls das Fenster „Zusammen questen“ in 2.2.0 anders aussieht (z. B. im
+  Tracker-Look an der Stelle der Ziele des Spiels).
+- `procAlerts`, `radar`, `questCompare`, `questMapRing`, `questLogTrack`, `xpRings`, Startbild: unverändert, bleiben.
