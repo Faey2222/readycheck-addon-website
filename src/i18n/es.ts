@@ -176,7 +176,7 @@ export const es: Dict = {
         bullets: [
           'Tras tu elección la ventana se queda, se reduce a una línea o desaparece; el resultado se mantiene de 1 a 60 segundos a elegir, luego se desvanece y la pila se recoloca',
           'La lista se abre al pasar el ratón, con un clic o siempre, hacia abajo, arriba, izquierda o derecha; se ven cinco filas y la rueda del ratón desplaza',
-          'Si quieres: mejora en % por jugador con los pesos del optimizador de botín (equipo leído al inspeccionar), precio de subasta, marca de «se liga al equipar», ganados en esta incursión, líneas de tiradas ocultas en el chat y un botón para compartir el resultado en el chat de grupo',
+          'Si quieres: mejora en % por jugador con los pesos del optimizador de botín (para su árbol de talentos, talentos y equipo leídos al inspeccionar), precio de subasta, marca de «se liga al equipar», ganados en esta incursión, líneas de tiradas ocultas en el chat y un botón para compartir el resultado en el chat de grupo',
           'Efectos: un 100 salta dorado con una estrella giratoria, un 1 tiembla en rojo con una calavera y se hunde',
           'Aspecto moderno al estilo de la ventana de tiradas del juego (borde del color de calidad, fino temporizador amarillo, en tu propia tirada ruedan los dados del juego y luego aparece tu número, verde si va delante, si no rojo) o clásico (borde dorado con dragón si se liga al recogerlo); tamaño y posición libres, oculto en combate si quieres',
           'Historial de tiradas de la mazmorra o banda, agrupado por jefe, con búsqueda y ejemplo; teclas para las últimas tiradas, listas completas, el historial y los ajustes',

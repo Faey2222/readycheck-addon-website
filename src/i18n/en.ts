@@ -177,7 +177,7 @@ export const en = {
         bullets: [
           'After your pick the window stays, shrinks to one line or goes; the result stays for 1 to 60 seconds of your choice, then fades, and the stack closes the gap',
           'The list opens when pointed at, on a click or always, downward, upward, to the left or right; five rows show at a time, the mouse wheel scrolls',
-          'If you like: upgrade % per player with the loot optimizer’s weights (gear read by inspecting), the auction house price, a bind-on-equip mark, wins this run, roll lines hidden in chat and a share button that posts the result in the group chat',
+          'If you like: upgrade % per player with the loot optimizer’s weights (for their talent tree, talents and gear read by inspecting), the auction house price, a bind-on-equip mark, wins this run, roll lines hidden in chat and a share button that posts the result in the group chat',
           'Effects: a 100 pops out in gold with a spinning star, a 1 shakes in red with a skull and sinks away',
           'Modern look in the style of the game’s own roll window (quality-coloured border, the thin yellow timer, the game’s dice rolling for your own roll, then your number in green if ahead, in red if not) or classic (gold border with a dragon for bind on pickup); size and position of your choice, hidden in combat if you like',
           'A roll history of the dungeon or raid, grouped by boss, with a search and an example; keys for the last rolls, full lists, the history and the settings',
