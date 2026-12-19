@@ -112,6 +112,8 @@ das Wichtige also mittig und mit etwas Rand.
 
 ### A. Neue Funktionen ohne Bild (zuerst)
 
+Würfeln (#1, #2) erst mit dem Addon-Stand vom 19.12.2026 abends aufnehmen (gelbes Fragezeichen bei Spielern, die noch wählen; das Würfelfenster des Spiels erscheint nicht mehr zusätzlich; aufgeklappte Listen schieben die anderen Fenster beiseite).
+
 | # | ID / Datei | Wo auf der Seite | Was zu sehen sein soll |
 |---|---|---|---|
 | 1 | `rolls` (1. Bild) | Hauptfunktion „Würfeln“ (Highlight, steht bis dahin ohne Bild) | Testwurf „4 Gegenstände zugleich“ oder „5 Spieler“, **modernes** Aussehen: der Fenster-Stapel, bei einem Fenster die Liste aufgeklappt (Bedarf/Gier/Passen, Würfe, Gewinner), gern mit Verbesserung in % und einer goldenen 100. Nur der Bereich um die Fenster. |
