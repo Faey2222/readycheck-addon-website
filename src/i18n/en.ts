@@ -226,7 +226,7 @@ export const en = {
         {
           title: 'Nameplates',
           isNew: true,
-          text: 'Three tabs, each with a preview in the look of the game’s nameplates: Quest markers, Combo points and Threat. Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as “Combo bar” or “Classic”; an enemy still holding your points after a target switch shows them fainter. Your threat on every enemy shows in percent in a box in the look of the level box, “Until you pull” or “Raw”, its rim in the game’s threat colour (reversed for tanks if you like); it fills as threat rises and pulses from a threshold. Both work in combat too, where the game hides these values from addons.',
+          text: 'Three tabs, each with a preview in the look of the game’s nameplates: Quest markers, Combo points and Threat. Rogues, and druids in Cat Form, see their combo points at the target’s health bar, as “Combo bar” or “Classic”; an enemy still holding your points after a target switch shows them fainter. Your threat on every enemy shows in percent in a box in the look of the level box, “Until you pull” or “Raw”, its rim in the game’s threat colour (reversed for tanks if you like); it fills as threat rises and pulses from a threshold. Under “Colour while it is on you” the health bar of an enemy that is on you can take a colour of your choice: violet as a warning if you are not the tank, green as a tank, so the others stand out. Both work in combat too, where the game hides these values from addons.',
         },
         {
           title: 'Druid mana',
