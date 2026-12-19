@@ -215,7 +215,7 @@ export const de: Dict = {
         },
         {
           title: 'Optionen & Assistent',
-          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Links steht eine schmale Icon-Leiste mit den Oberpunkten (Start, Allgemein, Oberfläche, Kampf, Automatik, Gruppe, Hinweise, Mehr); daneben stehen nur die Seiten des gewählten Oberpunkts, und jeder merkt sich die zuletzt geöffnete Seite. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Seit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
+          text: 'Ein Optionsfenster im Stil des Spiels, mit Suche und Tabs. Links steht eine schmale Icon-Leiste mit den Oberpunkten (Start, Allgemein, Oberfläche, Kampf, Automatik, Gruppe, Hinweise, Mehr); daneben stehen nur die Seiten des gewählten Oberpunkts, und jeder merkt sich die zuletzt geöffnete Seite. Die Suche oben im Kopf des Fensters durchsucht alles. Neue Einstellungen tragen einen türkisen Diamanten, und nach jedem Update zeigt der Assistent, was dazukam. Seit 2.0.0 öffnen die Optionen mit einer Startseite für deine Klasse und zeigen per Screenshot, was eine Einstellung bewirkt. Eine kurze Einrichtungstour führt durch sechs Themen, mit Vorlagen (Schlicht, Empfohlen, Alles an), und nach einem Update zeigt ein Fenster zuerst das Wichtigste, mit Screenshots.',
           shot: 'options',
         },
         {
