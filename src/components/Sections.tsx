@@ -1,4 +1,4 @@
-import { useState, type CSSProperties } from 'react'
+import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { site } from '../config'
 import { useI18n } from '../i18n'
 import release from '../generated/release.json'
@@ -87,12 +87,75 @@ function NewBadge({ isNew, soon }: { isNew: boolean; soon: boolean }) {
   )
 }
 
+/** Sticky bar of chips under the header while the features scroll by: one per feature and one for the cards; the one in view is marked. */
+function FeatureNav({ items, label }: { items: { id: string; label: string }[]; label: string }) {
+  const [active, setActive] = useState(items[0]?.id)
+  const listRef = useRef<HTMLUListElement>(null)
+
+  useEffect(() => {
+    let frame = 0
+    const update = () => {
+      frame = 0
+      // the last section whose top has passed a line a third down the screen
+      const line = window.innerHeight * 0.35
+      let current = items[0]?.id
+      for (const it of items) {
+        const el = document.getElementById(it.id)
+        if (el && el.getBoundingClientRect().top <= line) current = it.id
+      }
+      setActive(current)
+    }
+    const onScroll = () => {
+      if (!frame) frame = requestAnimationFrame(update)
+    }
+    update()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    window.addEventListener('resize', onScroll)
+    return () => {
+      window.removeEventListener('scroll', onScroll)
+      window.removeEventListener('resize', onScroll)
+      if (frame) cancelAnimationFrame(frame)
+    }
+  }, [items])
+
+  // keep the marked chip in view when the bar scrolls sideways (narrow screens)
+  useEffect(() => {
+    const list = listRef.current
+    const chip = list?.querySelector<HTMLElement>('[aria-current="true"]')
+    if (!list || !chip || list.scrollWidth <= list.clientWidth) return
+    const left = chip.offsetLeft - (list.clientWidth - chip.offsetWidth) / 2
+    list.scrollTo({ left, behavior: 'smooth' })
+  }, [active])
+
+  return (
+    <nav className="fnav" aria-label={label}>
+      <ul className="fnav__list" ref={listRef}>
+        {items.map((it) => (
+          <li key={it.id}>
+            <a href={`#${it.id}`} aria-current={it.id === active ? 'true' : undefined}>
+              {it.label}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  )
+}
+
 export function Features() {
   const { t } = useI18n()
+  const navItems = useMemo(
+    () => [
+      ...t.features.items.map((f) => ({ id: `feature-${f.id}`, label: f.kicker })),
+      { id: 'features-more', label: t.features.navMore },
+    ],
+    [t],
+  )
   return (
     <section id="features" className="section features" aria-labelledby="features-title">
       <div className="container">
         <SectionHead id="features-title" title={t.features.title} lead={t.features.lead} note={t.features.shotsNote} />
+        <FeatureNav items={navItems} label={t.features.navLabel} />
 
         <div className="feature-list">
           {t.features.items.map((f, i) => (
@@ -126,7 +189,7 @@ export function Features() {
           ))}
         </div>
 
-        <Reveal className="more-head">
+        <Reveal className="more-head" id="features-more">
           <h3>{t.features.more.title}</h3>
         </Reveal>
         <ul className="more-grid">

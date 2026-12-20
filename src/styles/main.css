@@ -1189,9 +1189,72 @@ main:focus {
 
 /* ---------- features ---------- */
 
+/* sticky chips under the header: one per feature, the one in view marked */
+.fnav {
+  position: sticky;
+  top: calc(var(--header-h) + env(safe-area-inset-top, 0px));
+  z-index: 40;
+  /* full width like the header, the chips stay in the container */
+  margin: 0 calc(50% - 50vw) clamp(2.5rem, 1.5rem + 3vw, 4rem);
+  padding: 0.6rem calc(50vw - 50%);
+  background: rgba(7, 11, 20, 0.86);
+  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  backdrop-filter: blur(14px) saturate(1.3);
+  border-bottom: 1px solid rgba(201, 162, 90, 0.2);
+}
+
+.fnav__list {
+  display: flex;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 2rem), transparent);
+  mask-image: linear-gradient(90deg, #000 calc(100% - 2rem), transparent);
+}
+
+.fnav__list::-webkit-scrollbar {
+  display: none;
+}
+
+.fnav__list a {
+  display: block;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--text-2);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  text-decoration: none;
+  transition:
+    color 0.2s,
+    border-color 0.2s,
+    background-color 0.2s;
+}
+
+.fnav__list a:hover {
+  color: var(--text);
+  border-color: var(--bronze-line);
+}
+
+.fnav__list a[aria-current='true'] {
+  color: #1a1206;
+  background: var(--gold);
+  border-color: transparent;
+  font-weight: 600;
+}
+
+/* anchors land below the header and the chip bar */
+.feature,
+.more-head {
+  scroll-margin-top: 3.5rem; /* on top of the page's scroll-padding for the header */
+}
+
 .feature-list {
   display: grid;
-  gap: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+  gap: clamp(3.5rem, 2.5rem + 4vw, 6rem);
 }
 
 .feature {
@@ -1427,7 +1490,7 @@ main:focus {
 /* ---------- more grid ---------- */
 
 .more-head {
-  margin-top: clamp(5.5rem, 4rem + 5vw, 9rem);
+  margin-top: clamp(4rem, 3rem + 4vw, 6.5rem);
   padding-top: 2.5rem;
   border-top: 1px solid var(--line);
 }
