@@ -115,6 +115,14 @@ das Wichtige also mittig und mit etwas Rand.
 - `nameplates` (Karte „Namensplaketten“): Combo-Punkte, Bedrohungs-Kästchen 87 % und Questmarker 3/8 an einer Plakette.
 - `quickEmotes` (Karte „Quick-Emotes“): das Rad mit „Lachen“ hervorgehoben.
 - `lootUpgrade` (Loot-Optimierer, 2. Bild): Fenster „Bessere Ausrüstung“ mit Dual-Spec (Verstärkung +38 %, Wiederherstellung +36 %).
+- Aus Bens Aufnahmen vom 20.12.2026 (WoWScrnShot_122026_…):
+  - `rolls` (011057, Würfeln-Optionen mit Vorschau, vorläufig bis #1 da ist)
+  - `wealth` (011612; die Twink-Namen sind unkenntlich gemacht)
+  - `luaErrors` (011703; der Name eines fremden Addons im Pfad ist unkenntlich)
+  - `druidMana` (011433, Optionsseite mit Vorschau, vorläufig bis #5 da ist)
+  - `editMode` (011450; der Layout-Name und die Zeilen eines fremden Addons sind entfernt)
+  - `fishing` (011527)
+  - `warningsBuffs` (011548), `actionButtons` (011830), `questMarkers` (011501)
 
 ### A. Neue Funktionen ohne Bild (zuerst)
 
@@ -152,6 +160,9 @@ Vorschau-Fenster daneben, wo es eins gibt:
 
 Nicht mehr nötig: `moveMode` (eigener Verschiebe-Modus entfällt, die Karte steht ohne Bild bis #6 da ist) und
 `lootOptimizer` (wird nicht mehr gezeigt).
+
+Noch offen aus A: #1 (Fenster-Stapel), #2 (Wurfverlauf), #5 im Spiel (vorläufig Optionsbild), #6 mit ausgewähltem Rahmen (optional).
+Noch offen aus B: #7, #8, #9, #10, #12, #13, #15, #16.
 
 ### C. Optional
 

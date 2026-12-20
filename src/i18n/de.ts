@@ -183,7 +183,7 @@ export const de: Dict = {
           'Wurfverlauf des Dungeons oder Raids, nach Boss gruppiert, mit Suche und Beispiel; Tasten für letzte Würfe, volle Listen, Verlauf und Einstellungen',
           'Testwürfe mit 5 oder 40 Spielern oder 4 Gegenständen zugleich und eine animierte Vorschau neben den Einstellungen',
         ],
-        shots: [],
+        shots: ['rolls'],
       },
       {
         id: 'loot',
@@ -238,6 +238,7 @@ export const de: Dict = {
         },
         {
           title: 'Verschieben im Bearbeitungsmodus',
+          shot: 'editMode',
           isNew: true,
           text: 'Frei platzierte Leisten, Warnungen, Loot-Text, Zauberleisten, Gegner-Warnungen des Radars und die Würfelfenster verschiebst du im Bearbeitungsmodus des Spiels (Esc → Bearbeitungsmodus oder der Knopf in den Einstellungen von Readycheck), neben dessen Rahmen und in seiner Optik. Ein Klick wählt eines aus, ein kleines Fenster setzt die Position zurück oder öffnet die Einstellungen; sind Raster und Einrasten des Spiels an, landen sie auf dem Raster.',
         },
@@ -249,6 +250,7 @@ export const de: Dict = {
         },
         {
           title: 'Druiden-Mana',
+          shot: 'druidMana',
           isNew: true,
           text: 'In Katzen- und Bärengestalt bleibt dein Mana in einer dritten Leiste des Spielerrahmens sichtbar, in der Originalgrafik des Spiels. Die Leiste wird grau (Farbe wählbar), solange das Mana nicht für einen Wechsel reicht, und eine feine Linie markiert die Gestaltwandel-Kosten, vom Spiel gelesen. Funktioniert auch im Kampf; die Zahl lässt sich abschalten, und ein Vorschau-Fenster neben den Optionen zeigt jede Änderung sofort.',
         },
@@ -260,16 +262,19 @@ export const de: Dict = {
         },
         {
           title: 'Lua-Fehler',
+          shot: 'luaErrors',
           isNew: true,
           text: 'Jeder Lua-Fehler wird eingefangen, von Readycheck und von allen anderen Addons, auch wenn das Spiel selbst keinen anzeigt, dazu vom Spiel blockierte Aktionen, sofern kein anderes Addon für Lua-Fehler aktiv ist. Bis zu 40 Fehler bleiben über Logins hinweg erhalten, gleiche werden gezählt. Tritt einer auf, spielt ein Ton (als Standard „Fehlerton“, wählbar, abschaltbar) und am Panel erscheint ein rotes, pulsierendes Zeichen, und ein kleines Feld klappt auf, wie die Liste des Feindradars: Symbol und Name des Addons und die erste Zeile des Fehlers; ein Klick öffnet die aufgezeichneten Fehler, sonst verschwindet es nach etwa vier Sekunden. Die Liste (unter „Allgemein“, Tab „Aufgezeichnete Fehler“) zeigt jeden Fehler mit dem Symbol des verursachenden Addons, wann, wie oft und die erste Zeile, zehn pro Seite. Ein Klick zeigt den ganzen Text samt Versionen und Aufrufliste, farbig hervorgehoben und gut lesbar, in einem kleinen Fenster „Fehlertext“ neben den Optionen, und ein Knopf kopiert den Text zum Teilen, etwa für den Addon-Autor.',
         },
         {
           title: 'Vermögen',
+          shot: 'wealth',
           isNew: true,
           text: 'Unter „Allgemein“ das Gold deiner Charaktere auf diesem Realm (beide Fraktionen) und ein Diagramm, wie es gewachsen oder geschrumpft ist: eine goldene Linie für den Stand, grüne und rote Balken für die Veränderung je Abschnitt, nach Stunden, Tagen, Wochen oder Monaten. Charaktere lassen sich einzeln abwählen, dazu „Alle“ und „Keine“; beim Draufzeigen auf einen Abschnitt erscheinen Gold und Veränderung. Aufgezeichnet ab Version 2.2.0. Ein Linksklick auf „Gold auf diesem Realm“ oder „Gold dieser Sitzung“ im Panel öffnet die Seite.',
         },
         {
           title: 'Angeln',
+          shot: 'fishing',
           isNew: true,
           text: 'Eine frei wählbare Taste wirft die Angel aus; platscht der Schwimmer, holt ein zweiter Druck derselben Taste ihn ein, ohne Suchen und Anklicken. Während des Angelns, jeweils abschaltbar: lauterer Ton (Effekte lauter, Lautstärke 20–100 %, Musik und Umgebung aus, Ton auch mit dem Spiel im Hintergrund), Namen und Namensplaketten freundlicher NPCs ausgeblendet, während Gegner ihre behalten, und der Fang sofort geplündert, auch wenn das automatische Plündern des Spiels aus ist. Eine Weile nach dem letzten Auswerfen oder bei Kampfbeginn sind alle Spieleinstellungen wieder wie vorher.',
         },
@@ -404,6 +409,12 @@ export const de: Dict = {
       nameplates: 'Namensplakette eines Wildebers mit drei von fünf Combo-Punkten, Stufenschild, Questmarker 3/8 und Bedrohungs-Kästchen bei 87 %',
       quickEmotes: 'Das Quick-Emotes-Rad im Spiel: Hallo, Danken, Lachen, Sitzen und Tschüss, „Lachen“ hervorgehoben',
       lootUpgrade: 'Das Fenster „Bessere Ausrüstung“ mit Dual-Spec: Verstärkung +38 %, Wiederherstellung +36 %, darunter der Wertevergleich',
+      rolls: 'Optionsseite „Würfeln“, Tab „Beutefenster“, mit Vorschau: ein Würfelfenster für einen Umhang mit der Liste darunter, wer noch wählt',
+      wealth: 'Optionsseite „Vermögen“: Gold zusammen, Diagramm nach Tagen und die Charaktere auf diesem Realm mit ihrem Gold',
+      luaErrors: 'Lua-Fehler, Tab „Aufgezeichnete Fehler“: ein Eintrag mit dem Symbol des Addons, daneben das Fenster „Fehlertext“ mit dem ganzen Text in Farbe',
+      druidMana: 'Optionsseite „Druiden-Mana“ mit Vorschau: ein Spielerrahmen mit der dritten Leiste, 900 von 3000 Mana',
+      editMode: 'Bearbeitungsmodus des Spiels mit Raster: Warnungen, Loot-Text und Leisten von Readycheck neben den Rahmen des Spiels',
+      fishing: 'Optionsseite „Angeln“: die Taste zum Auswerfen und Einholen und die Schalter für die Zeit beim Angeln',
     },
   },
 }

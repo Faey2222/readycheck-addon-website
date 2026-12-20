@@ -183,7 +183,7 @@ export const en = {
           'A roll history of the dungeon or raid, grouped by boss, with a search and an example; keys for the last rolls, full lists, the history and the settings',
           'Test rolls with 5 or 40 players or 4 items at once, and an animated preview beside the settings',
         ],
-        shots: [],
+        shots: ['rolls'],
       },
       {
         id: 'loot',
@@ -238,6 +238,7 @@ export const en = {
         },
         {
           title: 'Moving in the game’s Edit Mode',
+          shot: 'editMode',
           isNew: true,
           text: 'Bars set free, warnings, loot text, cast bars, enemy alerts and the roll windows move in the game’s own Edit Mode (Esc → Edit Mode, or the button in Readycheck’s settings), beside the game’s frames and in their look. A click picks one, and a small window resets its position or opens its settings; with the game’s grid shown and Snap on, they land on the grid.',
         },
@@ -249,6 +250,7 @@ export const en = {
         },
         {
           title: 'Druid mana',
+          shot: 'druidMana',
           isNew: true,
           text: 'In Cat and Bear Form your mana stays in sight in a third bar of the player frame, in the game’s own art. The bar turns grey (colour of your choice) while the mana is too little for a shift, and a fine line marks the shift cost, read from the game. Works in combat too; the number can be switched off, and a preview window beside the options shows every change at once.',
         },
@@ -260,16 +262,19 @@ export const en = {
         },
         {
           title: 'Lua errors',
+          shot: 'luaErrors',
           isNew: true,
           text: 'Every Lua error is caught, from Readycheck and from all other addons, even when the game shows none, and so are actions the game blocks, as long as no other addon for Lua errors is active. Up to 40 errors are kept across logins, repeats are counted. When one happens, a sound plays (by default “Error tone”, selectable, can be switched off) and a red, pulsing sign appears at the panel and a small field slides out, like the enemy radar’s list: the addon’s icon and name and the error’s first line; a click opens the recorded errors, otherwise it disappears after about four seconds. The list (under “General”, tab “Recorded errors”) shows each error with the icon of the addon it came from, when, how often and the first line, ten per page. A click shows the full text with versions and call stack, highlighted for easy reading, in a small “Error text” window beside the options, and a button copies the text for sharing, so you can pass it on to the addon’s author.',
         },
         {
           title: 'Wealth',
+          shot: 'wealth',
           isNew: true,
           text: 'Under “General”, the gold of your characters on this realm (both factions) and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on. A left-click on “Gold on this realm” or “Gold this session” in the panel opens the page.',
         },
         {
           title: 'Fishing',
+          shot: 'fishing',
           isNew: true,
           text: 'A key of your choice casts your line; when the bobber splashes, a second press of the same key reels it in, no searching and clicking. While you fish, each of these can be switched off: louder sound (effects louder, volume 20–100 %, music and ambience off, sound also with the game in the background), names and nameplates of friendly NPCs hidden while enemies keep theirs, and your catch looted at once even with the game’s auto loot off. A while after your last cast, or when combat starts, all game settings are back as before.',
         },
@@ -404,6 +409,12 @@ export const en = {
       nameplates: 'A boar’s nameplate with three of five combo points, the level box, the quest marker 3/8 and the threat box at 87%',
       quickEmotes: 'The quick emotes wheel in the game: Hello, Thank, Laugh, Sit and Bye, with Laugh highlighted',
       lootUpgrade: 'The “Better gear” window with dual spec: Enhancement +38%, Restoration +36%, below the stat comparison',
+      rolls: 'Options page “Rolls”, tab “Loot window”, with the preview: a roll window for a cloak with the list below, who still chooses',
+      wealth: 'Options page “Wealth”: total gold, a chart by days and the characters on this realm with their gold',
+      luaErrors: 'Lua errors, tab “Recorded errors”: an entry with the addon’s icon, next to it the “Error text” window with the full text in colour',
+      druidMana: 'Options page “Druid mana” with the preview: a player frame with the third bar, 900 of 3000 mana',
+      editMode: 'The game’s Edit Mode with grid: Readycheck’s warnings, loot text and bars next to the game’s frames',
+      fishing: 'Options page “Fishing”: the key to cast and reel in, and the switches for while fishing',
     },
   },
 }

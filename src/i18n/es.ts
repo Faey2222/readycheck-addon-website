@@ -182,7 +182,7 @@ export const es: Dict = {
           'Historial de tiradas de la mazmorra o banda, agrupado por jefe, con búsqueda y ejemplo; teclas para las últimas tiradas, listas completas, el historial y los ajustes',
           'Tiradas de prueba con 5 o 40 jugadores o 4 objetos a la vez, y una vista previa animada junto a los ajustes',
         ],
-        shots: [],
+        shots: ['rolls'],
       },
       {
         id: 'loot',
@@ -237,6 +237,7 @@ export const es: Dict = {
         },
         {
           title: 'Mover en el modo de edición',
+          shot: 'editMode',
           isNew: true,
           text: 'Las barras liberadas, los avisos, el texto de botín, las barras de lanzamiento, los avisos del radar y las ventanas de tiradas se mueven en el modo de edición del juego (Esc → Modo de edición, o el botón en los ajustes de Readycheck), junto a sus marcos y con su aspecto. Un clic elige uno y una pequeña ventana restablece su posición o abre sus ajustes; con la cuadrícula del juego visible y el ajuste activado, quedan sobre la cuadrícula.',
         },
@@ -248,6 +249,7 @@ export const es: Dict = {
         },
         {
           title: 'Maná de druida',
+          shot: 'druidMana',
           isNew: true,
           text: 'En forma felina y de oso tu maná sigue a la vista en una tercera barra del marco del jugador, con el arte original del juego. La barra se vuelve gris (color a elegir) mientras el maná no alcance para un cambio, y una línea fina marca el coste del cambio de forma, leído del juego. Funciona también en combate; el número se puede ocultar, y una ventana de vista previa junto a las opciones muestra cada cambio al instante.',
         },
@@ -259,16 +261,19 @@ export const es: Dict = {
         },
         {
           title: 'Errores Lua',
+          shot: 'luaErrors',
           isNew: true,
           text: 'Se captura cada error Lua, de Readycheck y de todos los demás addons, aunque el juego no muestre ninguno, y también las acciones que el juego bloquea, siempre que no haya otro addon de errores Lua activo. Se guardan hasta 40 errores entre sesiones y los repetidos se cuentan. Cuando ocurre uno, suena un sonido (por defecto «Tono de error», a elegir, desactivable) y en el panel aparece una señal roja pulsante y se despliega un pequeño recuadro, como la lista del radar de enemigos: icono y nombre del addon y la primera línea del error; un clic abre los errores registrados, si no desaparece tras unos cuatro segundos. La lista (en «General», pestaña «Errores registrados») muestra cada error con el icono del addon que lo causó, cuándo, cuántas veces y la primera línea, diez por página. Un clic muestra el texto completo con versiones y pila de llamadas, resaltado en color para leerlo fácilmente, en una pequeña ventana «Texto del error» junto a las opciones, y un botón copia el texto para compartirlo, por ejemplo con el autor del addon.',
         },
         {
           title: 'Patrimonio',
+          shot: 'wealth',
           isNew: true,
           text: 'En «General», el oro de tus personajes en este reino (ambas facciones) y un gráfico de cómo creció o menguó: una línea dorada para el total, barras verdes y rojas para el cambio de cada tramo, por horas, días, semanas o meses. Quita personajes uno a uno, o elige «Todos» o «Ninguno»; al pasar el ratón por un tramo aparecen el oro y el cambio. Registrado desde la versión 2.2.0. Un clic izquierdo en «Oro en este reino» u «Oro de la sesión» del panel abre la página.',
         },
         {
           title: 'Pesca',
+          shot: 'fishing',
           isNew: true,
           text: 'Una tecla a elegir lanza la caña; cuando el corcho chapotea, una segunda pulsación de la misma tecla lo recoge, sin buscarlo ni hacer clic. Mientras pescas, cada una de estas opciones se puede desactivar: sonido más alto (efectos más altos, volumen 20–100 %, música y ambiente apagados, sonido también con el juego en segundo plano), nombres y placas de los PNJ amistosos ocultos mientras los enemigos conservan los suyos, y la captura saqueada al instante aunque el despojo automático del juego esté desactivado. Un rato después del último lanzamiento, o al empezar un combate, todos los ajustes del juego vuelven a ser como antes.',
         },
@@ -403,6 +408,12 @@ export const es: Dict = {
       nameplates: 'Placa de nombre de un jabalí con tres de cinco puntos de combo, el escudo de nivel, el marcador de misión 3/8 y el recuadro de amenaza al 87 %',
       quickEmotes: 'La rueda de emotes rápidos en el juego: Hola, Agradecer, Reír, Sentarse y Adiós, con Reír resaltado',
       lootUpgrade: 'La ventana de mejor equipo con especialización doble: Mejora +38 %, Restauración +36 %, con la comparación de atributos',
+      rolls: 'Página de opciones «Tiradas», pestaña «Ventana de botín», con la vista previa: una ventana de tirada para una capa y la lista de quién aún elige',
+      wealth: 'Página de opciones «Patrimonio»: el oro total, un gráfico por días y los personajes de este reino con su oro',
+      luaErrors: 'Errores Lua, pestaña «Errores registrados»: una entrada con el icono del addon y, al lado, la ventana «Texto del error» con el texto completo en color',
+      druidMana: 'Página de opciones «Maná de druida» con la vista previa: un marco de jugador con la tercera barra, 900 de 3000 de maná',
+      editMode: 'El modo de edición del juego con cuadrícula: avisos, texto de botín y barras de Readycheck junto a los marcos del juego',
+      fishing: 'Página de opciones «Pesca»: la tecla para lanzar y recoger, y los ajustes mientras pescas',
     },
   },
 }

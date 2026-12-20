@@ -34,6 +34,12 @@ export const shotIds = [
   'nameplates',
   'quickEmotes',
   'lootUpgrade',
+  'rolls',
+  'wealth',
+  'luaErrors',
+  'druidMana',
+  'editMode',
+  'fishing',
 ] as const
 
 export type ShotId = (typeof shotIds)[number]
@@ -48,12 +54,12 @@ export const shotRatio: Record<ShotId, number> = {
   together: 600 / 780,
   togetherTurnIn: 1055 / 780,
   radar: 800 / 481,
-  warningsBuffs: optionsWindow,
+  warningsBuffs: 1600 / 817,
   warningsConsumables: optionsWindow,
   lootWeights: optionsWindow,
   lootOptimizer: optionsWindow,
-  questMarkers: optionsWindow,
-  actionButtons: optionsWindow,
+  questMarkers: 1600 / 1000,
+  actionButtons: 1600 / 1000,
   tooltip: optionsWindow,
   minimap: optionsWindow,
   options: optionsWindow,
@@ -65,6 +71,12 @@ export const shotRatio: Record<ShotId, number> = {
   nameplates: 560 / 350,
   quickEmotes: 640 / 400,
   lootUpgrade: 825 / 650,
+  rolls: 1600 / 817,
+  wealth: 1600 / 1138,
+  luaErrors: 1600 / 919,
+  druidMana: 1600 / 1000,
+  editMode: 1600 / 918,
+  fishing: 1600 / 1138,
 }
 
 // Images in src/assets/screenshots/, found at build time.

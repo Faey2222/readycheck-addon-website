@@ -182,7 +182,7 @@ export const fr: Dict = {
           'Historique des jets du donjon ou du raid, groupé par boss, avec recherche et exemple ; raccourcis pour les derniers jets, les listes complètes, l’historique et les réglages',
           'Jets de test avec 5 ou 40 joueurs ou 4 objets à la fois, et un aperçu animé à côté des réglages',
         ],
-        shots: [],
+        shots: ['rolls'],
       },
       {
         id: 'loot',
@@ -237,6 +237,7 @@ export const fr: Dict = {
         },
         {
           title: 'Déplacement en mode Édition',
+          shot: 'editMode',
           isNew: true,
           text: 'Barres libérées, alertes, texte de butin, barres d’incantation, alertes du radar et fenêtres de jets se déplacent dans le mode Édition du jeu (Échap → Mode Édition, ou le bouton dans les réglages de Readycheck), à côté de ses cadres et dans son style. Un clic en choisit un, une petite fenêtre réinitialise sa position ou ouvre ses réglages ; avec la grille du jeu affichée et l’aimantation active, ils se calent sur la grille.',
         },
@@ -248,6 +249,7 @@ export const fr: Dict = {
         },
         {
           title: 'Mana du druide',
+          shot: 'druidMana',
           isNew: true,
           text: 'En forme de félin et d’ours, votre mana reste visible dans une troisième barre du cadre du joueur, avec les graphismes d’origine du jeu. La barre devient grise (couleur au choix) tant que le mana ne suffit pas pour un changement, et une fine ligne marque le coût du changement, lu dans le jeu. Fonctionne aussi en combat ; le nombre peut être masqué, et une fenêtre d’aperçu à côté des options montre chaque changement aussitôt.',
         },
@@ -259,16 +261,19 @@ export const fr: Dict = {
         },
         {
           title: 'Erreurs Lua',
+          shot: 'luaErrors',
           isNew: true,
           text: 'Chaque erreur Lua est capturée, de Readycheck comme de tous les autres addons, même quand le jeu n’en affiche aucune, ainsi que les actions bloquées par le jeu, tant qu’aucun autre addon d’erreurs Lua n’est actif. Jusqu’à 40 erreurs sont gardées d’une connexion à l’autre, les répétitions sont comptées. Quand il y en a une, un son est joué (par défaut « Son d’erreur », au choix, désactivable) et un signe rouge pulsant apparaît au panneau et un petit cadre s’ouvre, comme la liste du radar ennemi : icône et nom de l’addon et première ligne de l’erreur ; un clic ouvre les erreurs enregistrées, sinon il disparaît après environ quatre secondes. La liste (sous « Général », onglet « Erreurs enregistrées ») montre chaque erreur avec l’icône de l’addon en cause, le moment, le nombre et la première ligne, dix par page. Un clic affiche le texte complet avec versions et pile d’appels, mis en couleur pour une lecture facile, dans une petite fenêtre « Texte de l’erreur » à côté des options, et un bouton copie le texte pour le partager, par exemple avec l’auteur de l’addon.',
         },
         {
           title: 'Fortune',
+          shot: 'wealth',
           isNew: true,
           text: 'Sous « Général », l’or de vos personnages sur ce royaume (les deux factions) et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0. Un clic gauche sur « Or sur ce royaume » ou « Or de la session » dans le panneau ouvre la page.',
         },
         {
           title: 'Pêche',
+          shot: 'fishing',
           isNew: true,
           text: 'Une touche au choix lance votre ligne ; quand le bouchon fait plouf, un second appui sur la même touche le ramène, sans chercher ni cliquer. Pendant la pêche, chaque option peut être désactivée : son plus fort (effets plus forts, volume 20–100 %, musique et ambiance coupées, son aussi avec le jeu en arrière-plan), noms et barres de nom des PNJ amicaux masqués tandis que les ennemis gardent les leurs, et votre prise ramassée aussitôt même si le ramassage automatique du jeu est désactivé. Un moment après le dernier lancer, ou dès qu’un combat commence, tous les réglages du jeu redeviennent comme avant.',
         },
@@ -403,6 +408,12 @@ export const fr: Dict = {
       nameplates: 'Barre de nom d’un sanglier avec trois points de combo sur cinq, le cadre de niveau, le marqueur de quête 3/8 et la case de menace à 87 %',
       quickEmotes: 'La roue d’emotes rapides en jeu : Bonjour, Remercier, Rire, S’asseoir et Au revoir, Rire en surbrillance',
       lootUpgrade: 'La fenêtre d’équipement meilleur avec double spécialisation : Amélioration +38 %, Restauration +36 %, avec la comparaison des caractéristiques',
+      rolls: 'Page d’options « Jets », onglet « Fenêtre de butin », avec l’aperçu : une fenêtre de jet pour une cape et la liste de ceux qui choisissent encore',
+      wealth: 'Page d’options « Fortune » : l’or total, un graphique par jours et les personnages de ce royaume avec leur or',
+      luaErrors: 'Erreurs Lua, onglet « Erreurs enregistrées » : une entrée avec l’icône de l’addon, à côté la fenêtre « Texte de l’erreur » avec le texte complet en couleur',
+      druidMana: 'Page d’options « Mana du druide » avec l’aperçu : un cadre de joueur avec la troisième barre, 900 sur 3000 de mana',
+      editMode: 'Le mode Édition du jeu avec la grille : avertissements, texte de butin et barres de Readycheck à côté des cadres du jeu',
+      fishing: 'Page d’options « Pêche » : la touche pour lancer et ramener la ligne, et les réglages pendant la pêche',
     },
   },
 }
