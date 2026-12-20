@@ -68,7 +68,7 @@ export const es: Dict = {
           'Oro y oro de la sesión; la descripción emergente muestra todos tus personajes y la sesión: ganado, gastado y el balance',
           'Espacio en bolsas y de materiales, munición, fragmentos de alma, durabilidad',
           'Zona y coordenadas, experiencia por hora, reloj y hora del servidor',
-          'Piedra de hogar, rastreo, correo, WIM, latencia, fotogramas por segundo, cronómetro',
+          'Piedra de hogar, rastreo, correo, susurros, latencia, fotogramas por segundo, cronómetro',
           'Un menú de addons que reúne todos los botones del minimapa',
           'El esquema de colores «Readycheck» en azul noche y oro para el panel, sus ventanas y las opciones; «Forever» mantiene el aspecto de bronce',
         ],
@@ -132,7 +132,7 @@ export const es: Dict = {
         bullets: [
           'Los enemigos más cercanos arriba; los ya avisados se atenúan pero se pueden seleccionar',
           'Más discreto en campos de batalla, en silencio en ciudades y posadas',
-          'Avistamientos compartidos con el grupo y la hermandad, compatible con Spy',
+          'Avistamientos compartidos con el grupo, la banda y la hermandad, también con jugadores que usan otro radar de enemigos común',
         ],
         shots: ['radar'],
       },
@@ -195,7 +195,7 @@ export const es: Dict = {
           '¿Bolsas llenas? Readycheck te dice qué vale la pena guardar',
           'Perfiles, pesos y tope de golpe ajustables, compartibles por exportación',
           '«Especialización doble»: valora cada pieza para dos especializaciones, automáticamente según tus talentos principales y secundarios o con un perfil elegido a mano; la descripción muestra una línea por especialización con su porcentaje, la ventana de mejora muestra ambos y resalta la especialización a la que más aporta',
-          '«Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tus bolsas (las del juego y Baganator) abre la lista',
+          '«Botín ignorado»: pon objetos en una lista por nombre, ID de objeto o Mayús-clic en tus bolsas. Con el botín automático se quedan en el cadáver o, si lo eliges, se recogen, y una pequeña ventana muestra el objeto con su icono y cantidad, con «Borrar», «Conservar» y «Abrir la lista». «Borrar» solo quita lo recién recogido. Un botón en tu mochila abre la lista',
           'En grupo, la descripción de un enemigo muerto muestra quién puede saquearlo: tu nombre en verde si eres tú y, si no, en rojo quién puede. Los demás no necesitan el addon para ello; solo si el juego no nombra a nadie, Readycheck pregunta a los miembros que lo usan',
         ],
         shots: ['lootWeights', 'lootUpgrade'],
@@ -347,7 +347,7 @@ export const es: Dict = {
       },
       {
         q: '¿Readycheck funciona con otros addons?',
-        a: 'Por lo general, sí. El radar de enemigos comparte avistamientos de forma que Spy los entiende, y el elemento de WIM funciona con WIM 3. Si algo falla, cuéntanoslo en GitHub.',
+        a: 'Por lo general, sí. El radar de enemigos también puede compartir avistamientos en el formato de otros radares de enemigos comunes, y el elemento de susurros funciona con un addon de mensajería común. Si algo falla, cuéntanoslo en GitHub.',
       },
       {
         q: '¿Qué idiomas habla el addon?',

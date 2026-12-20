@@ -68,7 +68,7 @@ export const fr: Dict = {
           'Or et or de la session ; l’infobulle montre tous vos personnages et la session : gagné, dépensé et le bilan',
           'Emplacements de sac et de matériaux, munitions, fragments d’âme, durabilité',
           'Zone et coordonnées, expérience par heure, horloge et heure du serveur',
-          'Pierre de foyer, pistage, courrier, WIM, latence, images par seconde, chronomètre',
+          'Pierre de foyer, pistage, courrier, chuchotements, latence, images par seconde, chronomètre',
           'Un menu des addons qui regroupe tous les boutons de la minicarte',
           'Le jeu de couleurs « Readycheck » en bleu nuit et or pour la barre, ses fenêtres et les options ; « Forever » garde le look bronze',
         ],
@@ -132,7 +132,7 @@ export const fr: Dict = {
         bullets: [
           'Les ennemis les plus proches en haut ; ceux déjà signalés pâlissent mais restent ciblables',
           'Plus discret en champ de bataille, silencieux en ville et dans les auberges',
-          'Repérages partagés avec le groupe et la guilde, compatible avec Spy',
+          'Repérages partagés avec le groupe, le raid et la guilde, aussi avec les joueurs qui utilisent un autre radar ennemi courant',
         ],
         shots: ['radar'],
       },
@@ -195,7 +195,7 @@ export const fr: Dict = {
           'Sacs pleins ? Readycheck vous dit ce qui vaut la peine d’être gardé',
           'Profils, pondérations et plafond de toucher réglables, partageables par export',
           '« Double spécialisation » : évalue chaque pièce pour deux spécialisations, automatiquement d’après vos talents principaux et secondaires ou avec un profil choisi à la main ; l’infobulle affiche une ligne par spécialisation avec son pourcentage, la fenêtre d’amélioration montre les deux et met en avant celle à qui la pièce apporte le plus',
-          '« Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur vos sacs (ceux du jeu et Baganator) ouvre la liste',
+          '« Butin ignoré » : mettez des objets sur une liste par nom, ID d’objet ou Maj-clic dans vos sacs. Avec le butin automatique ils restent sur le cadavre ou, si vous le choisissez, sont ramassés, et une petite fenêtre montre l’objet avec son icône et sa quantité, avec « Supprimer », « Garder » et « Ouvrir la liste ». « Supprimer » n’enlève que ce qui vient d’être ramassé. Un bouton sur votre sac à dos ouvre la liste',
           'En groupe, l’infobulle d’un ennemi mort montre qui peut le piller : votre nom en vert si c’est vous, sinon en rouge qui le peut. Les autres n’ont pas besoin de l’addon pour cela ; ce n’est que si le jeu ne nomme personne que Readycheck interroge les membres qui l’utilisent',
         ],
         shots: ['lootWeights', 'lootUpgrade'],
@@ -347,7 +347,7 @@ export const fr: Dict = {
       },
       {
         q: 'Readycheck fonctionne-t-il avec d’autres addons ?',
-        a: 'En règle générale, oui. Le radar ennemi partage ses repérages d’une façon que Spy comprend, et l’élément WIM fonctionne avec WIM 3. Si quelque chose coince, dites-le-nous sur GitHub.',
+        a: 'En règle générale, oui. Le radar ennemi peut aussi partager ses repérages au format des autres radars ennemis courants, et l’élément des chuchotements fonctionne avec un addon de messagerie courant. Si quelque chose coince, dites-le-nous sur GitHub.',
       },
       {
         q: 'Quelles langues l’addon parle-t-il ?',
