@@ -269,7 +269,7 @@ export const es: Dict = {
           title: 'Patrimonio',
           shot: 'wealth',
           isNew: true,
-          text: 'En «General», el oro de tus personajes en este reino (ambas facciones) y un gráfico de cómo creció o menguó: una línea dorada para el total, barras verdes y rojas para el cambio de cada tramo, por horas, días, semanas o meses. Quita personajes uno a uno, o elige «Todos» o «Ninguno»; al pasar el ratón por un tramo aparecen el oro y el cambio. Registrado desde la versión 2.2.0. Un clic izquierdo en «Oro en este reino» u «Oro de la sesión» del panel abre la página.',
+          text: 'En «General», el oro de tus personajes en este reino (ambas facciones) y un gráfico de cómo creció o menguó: como «Barras», una barra por tramo con el oro de cada personaje apilado en su propio color (el color de clase, un tono más oscuro para un segundo personaje de la misma clase), o como «Líneas», el total como línea dorada con un área suave debajo y cada personaje como línea fina de su color; por horas, días, semanas o meses. El cambio aparece arriba, en «En este periodo». Quita personajes uno a uno, cada uno con su muestra de color, o elige «Todos» o «Ninguno»; al pasar el ratón por un tramo aparecen el oro de cada personaje, el total y el cambio. Registrado desde la versión 2.2.0. Un clic izquierdo en «Oro en este reino» u «Oro de la sesión» del panel abre la página.',
         },
         {
           title: 'Pesca',

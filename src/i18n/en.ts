@@ -270,7 +270,7 @@ export const en = {
           title: 'Wealth',
           shot: 'wealth',
           isNew: true,
-          text: 'Under “General”, the gold of your characters on this realm (both factions) and a chart of how it grew or shrank: a golden line for the total, green and red bars for the change in each step, by hours, days, weeks or months. Leave characters out one by one, or pick “All” or “None”; pointing at a step shows its gold and change. Recorded from version 2.2.0 on. A left-click on “Gold on this realm” or “Gold this session” in the panel opens the page.',
+          text: 'Under “General”, the gold of your characters on this realm (both factions) and a chart of how it grew or shrank: as “Bars”, one bar per step with each character’s gold stacked in their own colour (the class colour, a darker shade for a second character of the same class), or as “Lines”, the total as a golden line with a soft area below and each character as a thin line in their colour; by hours, days, weeks or months. The change stands above under “In this time”. Leave characters out one by one, each with its colour swatch, or pick “All” or “None”; pointing at a step shows each character’s gold, the total and the change. Recorded from version 2.2.0 on. A left-click on “Gold on this realm” or “Gold this session” in the panel opens the page.',
         },
         {
           title: 'Fishing',

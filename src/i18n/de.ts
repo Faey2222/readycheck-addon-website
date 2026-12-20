@@ -270,7 +270,7 @@ export const de: Dict = {
           title: 'Vermögen',
           shot: 'wealth',
           isNew: true,
-          text: 'Unter „Allgemein“ das Gold deiner Charaktere auf diesem Realm (beide Fraktionen) und ein Diagramm, wie es gewachsen oder geschrumpft ist: eine goldene Linie für den Stand, grüne und rote Balken für die Veränderung je Abschnitt, nach Stunden, Tagen, Wochen oder Monaten. Charaktere lassen sich einzeln abwählen, dazu „Alle“ und „Keine“; beim Draufzeigen auf einen Abschnitt erscheinen Gold und Veränderung. Aufgezeichnet ab Version 2.2.0. Ein Linksklick auf „Gold auf diesem Realm“ oder „Gold dieser Sitzung“ im Panel öffnet die Seite.',
+          text: 'Unter „Allgemein“ das Gold deiner Charaktere auf diesem Realm (beide Fraktionen) und ein Diagramm, wie es gewachsen oder geschrumpft ist: als „Balken“ ein Balken je Abschnitt, darin das Gold jedes Charakters gestapelt in seiner eigenen Farbe (die Klassenfarbe, ein zweiter Charakter derselben Klasse in einem dunkleren Ton), oder als „Linien“ die Summe als goldene Linie mit weicher Fläche darunter und jeder Charakter als dünne Linie in seiner Farbe; nach Stunden, Tagen, Wochen oder Monaten. Die Veränderung steht oben bei „In diesem Zeitraum“. Charaktere lassen sich einzeln abwählen, jeder mit seinem Farbfeld, dazu „Alle“ und „Keine“; beim Draufzeigen auf einen Abschnitt erscheinen das Gold jedes Charakters, die Summe und die Veränderung. Aufgezeichnet ab Version 2.2.0. Ein Linksklick auf „Gold auf diesem Realm“ oder „Gold dieser Sitzung“ im Panel öffnet die Seite.',
         },
         {
           title: 'Angeln',

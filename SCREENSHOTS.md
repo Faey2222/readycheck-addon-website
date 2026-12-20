@@ -117,7 +117,7 @@ das Wichtige also mittig und mit etwas Rand.
 - `lootUpgrade` (Loot-Optimierer, 2. Bild): Fenster „Bessere Ausrüstung“ mit Dual-Spec (Verstärkung +38 %, Wiederherstellung +36 %).
 - Aus Bens Aufnahmen vom 20.12.2026 (WoWScrnShot_122026_…):
   - `rolls` (011057, Würfeln-Optionen mit Vorschau, vorläufig bis #1 da ist)
-  - `wealth` (011612; die Twink-Namen sind unkenntlich gemacht)
+  - `wealth` (011612, Twink-Namen unkenntlich; veraltet: mit dem neuen Diagramm (Balken/Linien, Addon 7692b16) neu aufnehmen)
   - `luaErrors` (011703; der Name eines fremden Addons im Pfad ist unkenntlich)
   - `druidMana` (011433, Optionsseite mit Vorschau, vorläufig bis #5 da ist)
   - `editMode` (011450; der Layout-Name und die Zeilen eines fremden Addons sind entfernt)

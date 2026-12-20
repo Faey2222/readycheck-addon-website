@@ -269,7 +269,7 @@ export const fr: Dict = {
           title: 'Fortune',
           shot: 'wealth',
           isNew: true,
-          text: 'Sous « Général », l’or de vos personnages sur ce royaume (les deux factions) et un graphique de son évolution : une ligne dorée pour le total, des barres vertes et rouges pour la variation de chaque période, par heures, jours, semaines ou mois. Retirez des personnages un à un, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or et la variation. Enregistré à partir de la version 2.2.0. Un clic gauche sur « Or sur ce royaume » ou « Or de la session » dans le panneau ouvre la page.',
+          text: 'Sous « Général », l’or de vos personnages sur ce royaume (les deux factions) et un graphique de son évolution : en « Barres », une barre par période où l’or de chaque personnage s’empile dans sa propre couleur (la couleur de classe, un ton plus sombre pour un second personnage de la même classe), ou en « Lignes », le total en ligne dorée avec une zone douce dessous et chaque personnage en fine ligne de sa couleur ; par heures, jours, semaines ou mois. La variation figure plus haut, sous « Sur la période ». Retirez des personnages un à un, chacun avec sa pastille de couleur, ou choisissez « Tous » ou « Aucun » ; au survol d’une période apparaissent l’or de chaque personnage, le total et la variation. Enregistré à partir de la version 2.2.0. Un clic gauche sur « Or sur ce royaume » ou « Or de la session » dans le panneau ouvre la page.',
         },
         {
           title: 'Pêche',
