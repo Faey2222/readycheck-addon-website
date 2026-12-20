@@ -412,7 +412,7 @@ export const es: Dict = {
       wealth: 'Página de opciones «Patrimonio» con el gráfico en barras: el oro de cada personaje apilado en su color, debajo los personajes de este reino con su muestra de color',
       luaErrors: 'Errores Lua, pestaña «Errores registrados»: una entrada con el icono del addon y, al lado, la ventana «Texto del error» con el texto completo en color',
       druidMana: 'Marco del jugador en forma de oso con una tercera barra para el maná, 907 de 907, y una línea fina en el coste del cambio de forma',
-      editMode: 'El modo de edición del juego con cuadrícula: avisos, texto de botín y barras de Readycheck junto a los marcos del juego',
+      editMode: 'El modo de edición del juego con cuadrícula: los avisos de Readycheck seleccionados, al lado la pequeña ventana con «Restablecer posición» y «Ajustes», debajo el texto de botín',
       fishing: 'Página de opciones «Pesca»: la tecla para lanzar y recoger, y los ajustes mientras pescas',
       rollHistory: 'La ventana «Historial de tiradas»: los objetos de una incursión agrupados por jefe, cada uno con su ganador y la hora, con un campo de búsqueda',
     },

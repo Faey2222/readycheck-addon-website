@@ -413,7 +413,7 @@ export const de: Dict = {
       wealth: 'Optionsseite „Vermögen“ mit dem Diagramm als Balken: das Gold jedes Charakters gestapelt in seiner Farbe, darunter die Charaktere auf diesem Realm mit Farbfeld',
       luaErrors: 'Lua-Fehler, Tab „Aufgezeichnete Fehler“: ein Eintrag mit dem Symbol des Addons, daneben das Fenster „Fehlertext“ mit dem ganzen Text in Farbe',
       druidMana: 'Spielerrahmen in Bärengestalt mit einer dritten Leiste für das Mana, 907 von 907, und einer feinen Linie bei den Gestaltwandel-Kosten',
-      editMode: 'Bearbeitungsmodus des Spiels mit Raster: Warnungen, Loot-Text und Leisten von Readycheck neben den Rahmen des Spiels',
+      editMode: 'Bearbeitungsmodus des Spiels mit Raster: die Warnungen von Readycheck ausgewählt, daneben das kleine Fenster mit „Position zurücksetzen“ und „Einstellungen“, darunter der Loot-Text',
       fishing: 'Optionsseite „Angeln“: die Taste zum Auswerfen und Einholen und die Schalter für die Zeit beim Angeln',
       rollHistory: 'Das Fenster „Wurfverlauf“: die Gegenstände eines Laufs nach Boss gruppiert, jeweils mit Gewinner und Uhrzeit, mit Suchfeld',
     },

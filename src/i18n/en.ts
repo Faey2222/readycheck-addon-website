@@ -413,7 +413,7 @@ export const en = {
       wealth: 'Options page “Wealth” with the chart as bars: each character’s gold stacked in its own colour, below the characters on this realm with a colour swatch',
       luaErrors: 'Lua errors, tab “Recorded errors”: an entry with the addon’s icon, next to it the “Error text” window with the full text in colour',
       druidMana: 'Player frame in bear form with a third bar for mana, 907 of 907, and a thin line at the cost of shifting',
-      editMode: 'The game’s Edit Mode with grid: Readycheck’s warnings, loot text and bars next to the game’s frames',
+      editMode: 'The game’s Edit Mode with grid: Readycheck’s warnings selected, next to them the small window with “Reset position” and “Settings”, below the loot text',
       fishing: 'Options page “Fishing”: the key to cast and reel in, and the switches for while fishing',
       rollHistory: 'The “Roll history” window: the items of a run grouped by boss, each with its winner and time, with a search field',
     },

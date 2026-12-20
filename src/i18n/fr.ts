@@ -412,7 +412,7 @@ export const fr: Dict = {
       wealth: 'Page d’options « Fortune » avec le graphique en barres : l’or de chaque personnage empilé dans sa couleur, dessous les personnages de ce royaume avec leur pastille',
       luaErrors: 'Erreurs Lua, onglet « Erreurs enregistrées » : une entrée avec l’icône de l’addon, à côté la fenêtre « Texte de l’erreur » avec le texte complet en couleur',
       druidMana: 'Cadre du joueur en forme d’ours avec une troisième barre pour le mana, 907 sur 907, et une fine ligne au coût du changement de forme',
-      editMode: 'Le mode Édition du jeu avec la grille : avertissements, texte de butin et barres de Readycheck à côté des cadres du jeu',
+      editMode: 'Le mode Édition du jeu avec la grille : les avertissements de Readycheck sélectionnés, à côté la petite fenêtre avec « Réinitialiser la position » et « Réglages », dessous le texte de butin',
       fishing: 'Page d’options « Pêche » : la touche pour lancer et ramener la ligne, et les réglages pendant la pêche',
       rollHistory: 'La fenêtre « Historique des jets » : les objets d’une sortie regroupés par boss, chacun avec son gagnant et l’heure, avec un champ de recherche',
     },

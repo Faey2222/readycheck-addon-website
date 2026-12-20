@@ -163,7 +163,9 @@ Nicht mehr nötig: `moveMode` (eigener Verschiebe-Modus entfällt, die Karte ste
 
 Zweite Runde 20.12.2026 (012404–012942): `rolls` (Würfelfenster mit Liste), `rollHistory`, `druidMana` (im Spiel, Name unkenntlich), `wealth` (Balken), `options` (Startseite), `panelOptions`, `panelElements`, `xpMinimap`, `warningsConsumables`, `minimap`, `tooltip`.
 
-Noch offen: #13 `lootWeights` (Beute > Loot-Optimierer, Gewichte). Optional: `wealth` neu, wenn ein paar Tage Daten da sind; `editMode` mit ausgewähltem Rahmen.
+Dritte Runde 20.12.2026: `lootWeights` (013304), `wealth` (013631, Balken nach Monaten, Twink-Namen unkenntlich), `editMode` (013432, Warnungen ausgewählt mit kleinem Fenster).
+
+Noch offen: nichts.
 
 ### C. Optional
 

@@ -57,7 +57,7 @@ export const shotRatio: Record<ShotId, number> = {
   radar: 800 / 481,
   warningsBuffs: 1600 / 817,
   warningsConsumables: 1600 / 818,
-  lootWeights: optionsWindow,
+  lootWeights: 1600 / 1147,
   lootOptimizer: optionsWindow,
   questMarkers: 1600 / 1000,
   actionButtons: 1600 / 1000,
@@ -77,7 +77,7 @@ export const shotRatio: Record<ShotId, number> = {
   luaErrors: 1600 / 919,
   rollHistory: 765 / 825,
   druidMana: 720 / 450,
-  editMode: 1600 / 918,
+  editMode: 1600 / 1001,
   fishing: 1600 / 1138,
 }
 
