@@ -69,7 +69,7 @@ export const en = {
           'Gold and gold this session, with all your characters in the tooltip',
           'Bag and material slots, ammunition, soul shards, durability',
           'Zone and coordinates, experience per hour, clock and server time',
-          'Hearthstone, tracking, mail, WIM, latency, frame rate, stopwatch',
+          'Hearthstone, tracking, mail, whispers, latency, frame rate, stopwatch',
           'An addon menu that collects every minimap button',
           'The colour scheme “Readycheck” in night blue and gold for the panel, its windows and the options; “Forever” keeps the bronze look',
         ],
@@ -133,7 +133,7 @@ export const en = {
         bullets: [
           'Nearest enemies on top; reported ones fade but can still be targeted',
           'Quieter in battlegrounds, silent in cities and inns',
-          'Sightings shared with your group and guild, compatible with Spy',
+          'Sightings shared with your group, raid and guild, also with players who use another common enemy radar',
         ],
         shots: ['radar'],
       },
@@ -177,7 +177,7 @@ export const en = {
           'Looted something better? A window offers to equip it and says why',
           'Bags full? Readycheck tells you what is worth keeping',
           'Profiles, weights and hit cap adjustable, shareable by export',
-          '“Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your bags (the game’s and Baganator) opens the list',
+          '“Ignored loot”: put items on a list by name, item ID or shift-click in your bags. With auto loot they stay on the corpse, or, if you choose, are picked up, and a small window shows the item with its icon and count, with “Delete”, “Keep” and “Open the list”. “Delete” removes only what was just looted. A button on your backpack opens the list',
           'In a group, a dead enemy’s tooltip shows who may loot it: your name in green if it is you, otherwise in red whoever may. The others don’t need the addon for that; only when the game names nobody does Readycheck ask the members using it',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
@@ -297,7 +297,7 @@ export const en = {
       },
       {
         q: 'Does Readycheck work with other addons?',
-        a: 'As a rule, yes. The enemy radar shares sightings in a way Spy understands, and the WIM element works with WIM 3. If something breaks, tell us on GitHub.',
+        a: 'As a rule, yes. The enemy radar can also share sightings in the format other common enemy radars use, and the whispers element works with a common messenger addon. If something breaks, tell us on GitHub.',
       },
       {
         q: 'Which languages does the addon speak?',

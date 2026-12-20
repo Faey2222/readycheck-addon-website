@@ -69,7 +69,7 @@ export const de: Dict = {
           'Gold und Gold dieser Sitzung, mit allen Charakteren im Tooltip',
           'Taschen- und Materialplätze, Munition, Seelensplitter, Haltbarkeit',
           'Zone und Koordinaten, Erfahrung pro Stunde, Uhrzeit und Serverzeit',
-          'Ruhestein, Aufspüren, Post, WIM, Latenz, Bildrate, Stoppuhr',
+          'Ruhestein, Aufspüren, Post, Flüsternachrichten, Latenz, Bildrate, Stoppuhr',
           'Ein Addon-Menü, das alle Minimap-Buttons einsammelt',
           'Das Farbschema „Readycheck“ in Nachtblau und Gold für Panel, Fenster und Optionen; „Forever“ bleibt der Bronze-Look',
         ],
@@ -133,7 +133,7 @@ export const de: Dict = {
         bullets: [
           'Die nächsten Gegner stehen oben, gemeldete werden blass und bleiben anvisierbar',
           'Leiser in Schlachtfeldern, ruhig in Städten und Gasthäusern',
-          'Sichtungen werden mit Gruppe und Gilde geteilt, kompatibel mit Spy',
+          'Sichtungen werden mit Gruppe, Schlachtzug und Gilde geteilt, auch mit Spielern, die ein anderes verbreitetes Feindradar nutzen',
         ],
         shots: ['radar'],
       },
@@ -177,7 +177,7 @@ export const de: Dict = {
           'Besseres Teil gelootet? Ein Fenster bietet das Anlegen an und sagt, warum',
           'Taschen voll? Readycheck sagt dir, was sich zu behalten lohnt',
           'Profile, Gewichtungen und Trefferobergrenze anpassbar, teilbar per Export',
-          '„Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an der Tasche (des Spiels und von Baganator) öffnet die Liste',
+          '„Ignorierter Loot“: Gegenstände per Name, Item-ID oder Umschalt-Klick in der Tasche auf eine Liste setzen. Beim automatischen Plündern bleiben sie beim Gegner liegen oder werden auf Wunsch aufgehoben, und ein kleines Fenster zeigt den Gegenstand mit Symbol und Anzahl, mit „Löschen“, „Behalten“ und „Liste öffnen“. „Löschen“ entfernt nur das gerade Geplünderte. Ein Knopf an deinem Rucksack öffnet die Liste',
           'In der Gruppe zeigt der Tooltip eines toten Gegners, wer plündern darf: dein Name in Grün, wenn du es bist, sonst in Rot, wer darf. Die anderen brauchen dafür kein Addon; nur wenn das Spiel niemanden nennt, fragt Readycheck die Mitglieder, die es nutzen',
         ],
         shots: ['lootWeights', 'lootOptimizer'],
@@ -297,7 +297,7 @@ export const de: Dict = {
       },
       {
         q: 'Verträgt sich Readycheck mit anderen Addons?',
-        a: 'In aller Regel ja. Das Feindradar teilt Sichtungen so, dass Spy sie versteht, und das WIM-Element arbeitet mit WIM 3 zusammen. Wenn etwas hakt, melde es auf GitHub.',
+        a: 'In aller Regel ja. Das Feindradar teilt Sichtungen auf Wunsch auch im Format anderer verbreiteter Feindradare, und das Element für Flüsternachrichten arbeitet mit einem verbreiteten Messenger-Addon zusammen. Wenn etwas hakt, melde es auf GitHub.',
       },
       {
         q: 'In welchen Sprachen gibt es das Addon?',
