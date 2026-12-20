@@ -161,8 +161,9 @@ Vorschau-Fenster daneben, wo es eins gibt:
 Nicht mehr nötig: `moveMode` (eigener Verschiebe-Modus entfällt, die Karte steht ohne Bild bis #6 da ist) und
 `lootOptimizer` (wird nicht mehr gezeigt).
 
-Noch offen aus A: #1 (Fenster-Stapel), #2 (Wurfverlauf), #5 im Spiel (vorläufig Optionsbild), #6 mit ausgewähltem Rahmen (optional).
-Noch offen aus B: #7, #8, #9, #10, #12, #13, #15, #16.
+Zweite Runde 20.12.2026 (012404–012942): `rolls` (Würfelfenster mit Liste), `rollHistory`, `druidMana` (im Spiel, Name unkenntlich), `wealth` (Balken), `options` (Startseite), `panelOptions`, `panelElements`, `xpMinimap`, `warningsConsumables`, `minimap`, `tooltip`.
+
+Noch offen: #13 `lootWeights` (Beute > Loot-Optimierer, Gewichte). Optional: `wealth` neu, wenn ein paar Tage Daten da sind; `editMode` mit ausgewähltem Rahmen.
 
 ### C. Optional
 
