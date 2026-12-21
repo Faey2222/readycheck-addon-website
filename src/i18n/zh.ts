@@ -212,7 +212,7 @@ export const zh: Dict = {
           title: '在编辑模式中移动',
           shot: 'editMode',
           isNew: true,
-          text: '在游戏的编辑模式中移动 Readycheck 的所有框体，可对齐网格。',
+          text: '在游戏的编辑模式中移动 Readycheck 的所有框体，可对齐网格。一个小窗口显示当前哪些可以移动。',
         },
         {
           title: '姓名板',

@@ -219,7 +219,7 @@ export const de: Dict = {
           title: 'Verschieben im Bearbeitungsmodus',
           shot: 'editMode',
           isNew: true,
-          text: 'Alle Rahmen von Readycheck verschiebst du im Bearbeitungsmodus des Spiels, auf Wunsch am Raster.',
+          text: 'Alle Rahmen von Readycheck verschiebst du im Bearbeitungsmodus des Spiels, auf Wunsch am Raster. Ein kleines Fenster zeigt, was sich gerade verschieben lässt.',
         },
         {
           title: 'Namensplaketten',

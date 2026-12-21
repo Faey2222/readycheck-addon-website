@@ -218,7 +218,7 @@ export const es: Dict = {
           title: 'Mover en el modo de edición',
           shot: 'editMode',
           isNew: true,
-          text: 'Mueve todos los marcos de Readycheck en el modo de edición del juego, en la cuadrícula si quieres.',
+          text: 'Mueve todos los marcos de Readycheck en el modo de edición del juego, en la cuadrícula si quieres. Una pequeña ventana muestra qué se puede mover.',
         },
         {
           title: 'Placas de nombre',

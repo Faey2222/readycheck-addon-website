@@ -218,7 +218,7 @@ export const fr: Dict = {
           title: 'Déplacement en mode Édition',
           shot: 'editMode',
           isNew: true,
-          text: 'Déplacez tous les cadres de Readycheck dans le mode Édition du jeu, sur la grille si vous voulez.',
+          text: 'Déplacez tous les cadres de Readycheck dans le mode Édition du jeu, sur la grille si vous voulez. Une petite fenêtre montre ce qui peut être déplacé.',
         },
         {
           title: 'Barres de nom',

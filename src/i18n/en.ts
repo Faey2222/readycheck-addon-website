@@ -219,7 +219,7 @@ export const en = {
           title: 'Moving in the game’s Edit Mode',
           shot: 'editMode',
           isNew: true,
-          text: 'Move all of Readycheck’s frames in the game’s own Edit Mode, on the grid if you like.',
+          text: 'Move all of Readycheck’s frames in the game’s own Edit Mode, on the grid if you like. A small window shows what can be moved right now.',
         },
         {
           title: 'Nameplates',

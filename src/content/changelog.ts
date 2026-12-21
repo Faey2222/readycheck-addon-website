@@ -21,6 +21,62 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.3.0',
+    date: '2026-12-21',
+    title: {
+      en: 'What can be moved, combo points below the cast bar',
+      de: 'Was sich verschieben lässt, Combo-Punkte unter der Zauberleiste',
+      fr: 'Ce qui se déplace, points de combo sous la barre d’incantation',
+      es: 'Qué se puede mover, puntos de combo bajo la barra de lanzamiento',
+      ru: 'Что можно переместить, приёмы серии под полосой заклинаний',
+      zh: '哪些可以移动，连击点位于施法条下方',
+    },
+    items: {
+      en: [
+        'Edit Mode: a small window lists what can be moved, says why if not, and changes place or on/off right there',
+        'Upgrade % per player in loot rolls is now on by default',
+        'Combo points sit just below the enemy’s cast bar; the nameplate preview shows the cast bar too',
+        'Fixed: roll windows can always be moved in Edit Mode, before the first roll too',
+        'Fixed: characters with the same first name no longer share their data',
+      ],
+      de: [
+        'Bearbeitungsmodus: ein kleines Fenster zeigt, was sich verschieben lässt, nennt sonst den Grund und ändert Platz oder An/Aus direkt dort',
+        'Verbesserung in % je Spieler beim Würfeln ist jetzt standardmäßig an',
+        'Combo-Punkte sitzen direkt unter der Zauberleiste des Gegners; die Vorschau zeigt die Zauberleiste mit',
+        'Behoben: Würfelfenster lassen sich im Bearbeitungsmodus immer verschieben, auch vor dem ersten Wurf',
+        'Behoben: Charaktere mit gleichem Vornamen teilen sich keine Daten mehr',
+      ],
+      fr: [
+        'Mode Édition : une petite fenêtre liste ce qui se déplace, dit pourquoi sinon, et change l’emplacement ou l’activation sur place',
+        'L’amélioration en % par joueur dans les jets de butin est activée par défaut',
+        'Les points de combo sont juste sous la barre d’incantation de l’ennemi ; l’aperçu la montre aussi',
+        'Corrigé : les fenêtres de jet se déplacent toujours en mode Édition, même avant le premier jet',
+        'Corrigé : deux personnages au même prénom ne partagent plus leurs données',
+      ],
+      es: [
+        'Modo de edición: una pequeña ventana muestra qué se puede mover, explica por qué si no, y cambia el lugar o lo activa allí mismo',
+        'La mejora en % por jugador en las tiradas de botín está activada por defecto',
+        'Los puntos de combo quedan justo bajo la barra de lanzamiento del enemigo; la vista previa también la muestra',
+        'Corregido: las ventanas de tirada siempre se pueden mover en el modo de edición, también antes de la primera tirada',
+        'Corregido: los personajes con el mismo nombre ya no comparten datos',
+      ],
+      ru: [
+        'Режим редактирования: небольшое окно показывает, что можно переместить, иначе называет причину, и прямо там меняет место или включает элемент',
+        'Улучшение в % для каждого игрока при розыгрыше теперь включено по умолчанию',
+        'Приёмы серии теперь прямо под полосой заклинаний врага; предпросмотр показывает и её',
+        'Исправлено: окна розыгрыша всегда можно переместить в режиме редактирования, даже до первого броска',
+        'Исправлено: персонажи с одинаковым именем больше не делят данные',
+      ],
+      zh: [
+        '编辑模式：一个小窗口列出哪些可以移动，不可移动时说明原因，并可直接更改位置或开关',
+        '掷骰时每位玩家的提升百分比现已默认开启',
+        '连击点位于敌人施法条正下方；姓名板预览也会显示施法条',
+        '已修复：掷骰窗口在编辑模式中始终可以移动，即使还没有掷过骰',
+        '已修复：同名角色不再共享数据',
+      ],
+    },
+  },
+  {
     version: '2.2.0',
     date: '2026-12-20',
     title: {
