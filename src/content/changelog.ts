@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.1',
+    date: '2026-12-22',
+    title: {
+      en: 'Using items from your bags',
+      de: 'Gegenstände aus den Taschen benutzen',
+      fr: 'Utiliser les objets de vos sacs',
+      es: 'Usar objetos de tus bolsas',
+      ru: 'Предметы из сумок снова используются',
+      zh: '使用背包中的物品',
+    },
+    items: {
+      en: [
+        'Fixed: after opening bags with a click on the panel, the game could refuse to use items from them. The panel now opens them through the game’s bag buttons; in combat, bags open only with their key',
+        'Fixed: grey items are sold only through the merchant’s sell-junk button',
+      ],
+      de: [
+        'Behoben: Nach dem Öffnen der Taschen per Klick im Panel konnte das Spiel das Benutzen von Gegenständen daraus verweigern. Das Panel öffnet sie jetzt über die Taschenknöpfe des Spiels; im Kampf gehen sie nur über ihre Taste auf',
+        'Behoben: Graue Gegenstände werden nur noch über den Plunder-Verkauf des Händlers verkauft',
+      ],
+      fr: [
+        'Corrigé : après l’ouverture des sacs d’un clic sur le panneau, le jeu pouvait refuser l’utilisation de leurs objets. Le panneau les ouvre désormais par les boutons de sac du jeu ; en combat, ils ne s’ouvrent qu’avec leur touche',
+        'Corrigé : les objets gris ne sont vendus que par le bouton de vente des camelotes du marchand',
+      ],
+      es: [
+        'Corregido: tras abrir las bolsas con un clic en el panel, el juego podía impedir usar sus objetos. El panel las abre ahora con los botones de bolsa del juego; en combate solo se abren con su tecla',
+        'Corregido: los objetos grises solo se venden con el botón de vender basura del comerciante',
+      ],
+      ru: [
+        'Исправлено: после открытия сумок щелчком по панели игра могла не давать использовать предметы из них. Теперь панель открывает их через кнопки сумок игры; в бою сумки открываются только своей клавишей',
+        'Исправлено: серые предметы продаются только кнопкой продажи хлама у торговца',
+      ],
+      zh: [
+        '已修复：在面板上点击打开背包后，游戏可能拒绝使用其中的物品。面板现在通过游戏的背包按钮打开背包；战斗中只能用其按键打开',
+        '已修复：灰色物品只通过商人的出售垃圾功能出售',
+      ],
+    },
+  },
+  {
     version: '2.4.0',
     date: '2026-12-22',
     title: {
