@@ -21,6 +21,38 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.2',
+    date: '2026-12-22',
+    title: {
+      en: 'Right-click works again in groups',
+      de: 'Rechtsklick in Gruppen wieder zuverlässig',
+      fr: 'Le clic droit refonctionne en groupe',
+      es: 'El clic derecho vuelve a funcionar en grupo',
+      ru: 'Правый клик в группе снова работает',
+      zh: '队伍中右键恢复正常',
+    },
+    items: {
+      en: [
+        'Fixed: in groups, right-clicks in the lower middle of the screen could stop working (no looting, no turning the camera), a little more with every loot roll, until a /reload. Affected 2.2.0 to 2.4.1',
+      ],
+      de: [
+        'Behoben: In Gruppen konnten Rechtsklicks in der unteren Bildschirmmitte ausfallen (kein Looten, kein Drehen der Kamera), mit jedem Beutewurf etwas mehr, bis zu einem /reload. Betraf 2.2.0 bis 2.4.1',
+      ],
+      fr: [
+        'Corrigé : en groupe, les clics droits en bas au centre de l’écran pouvaient ne plus marcher (pas de butin, pas de rotation de la caméra), un peu plus à chaque jet de butin, jusqu’à un /reload. Concernait 2.2.0 à 2.4.1',
+      ],
+      es: [
+        'Corregido: en grupo, los clics derechos en la parte inferior central de la pantalla podían dejar de funcionar (sin despojar, sin girar la cámara), un poco más con cada tirada de botín, hasta un /reload. Afectaba de 2.2.0 a 2.4.1',
+      ],
+      ru: [
+        'Исправлено: в группе правый клик внизу по центру экрана мог переставать работать (нельзя собрать добычу или повернуть камеру), всё сильнее с каждым розыгрышем добычи, до /reload. Затрагивало версии 2.2.0–2.4.1',
+      ],
+      zh: [
+        '已修复：在队伍中，屏幕下方中部的右键点击可能失效（无法拾取、无法转动镜头），每次拾取掷骰后更严重，直到 /reload。影响 2.2.0 至 2.4.1',
+      ],
+    },
+  },
+  {
     version: '2.4.1',
     date: '2026-12-22',
     title: {
