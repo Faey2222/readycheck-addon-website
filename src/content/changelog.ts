@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.0',
+    date: '2026-12-22',
+    title: {
+      en: 'The pet’s level at its bar',
+      de: 'Die Stufe des Begleiters an seiner Leiste',
+      fr: 'Le niveau du familier sur sa barre',
+      es: 'El nivel de la mascota en su barra',
+      ru: 'Уровень питомца на его полосе',
+      zh: '宠物等级显示在宠物条上',
+    },
+    items: {
+      en: [
+        'Hunters: the pet bar shows your pet’s level, beside or on the bar, or off',
+        '“Abandoned together” is no longer beta',
+      ],
+      de: [
+        'Jäger: die Begleiter-Leiste zeigt die Stufe des Begleiters, neben oder auf der Leiste oder aus',
+        '„Gemeinsam abbrechen“ ist keine Beta mehr',
+      ],
+      fr: [
+        'Chasseurs : la barre du familier affiche son niveau, à côté ou sur la barre, ou désactivé',
+        '« Abandonner ensemble » n’est plus en bêta',
+      ],
+      es: [
+        'Cazadores: la barra de mascota muestra su nivel, junto a la barra, sobre ella o desactivado',
+        '«Abandonar juntos» ya no está en beta',
+      ],
+      ru: [
+        'Охотники: полоса питомца показывает его уровень — рядом с полосой, на ней или выключено',
+        '«Отменять вместе» больше не бета',
+      ],
+      zh: [
+        '猎人：宠物条显示宠物等级，可在条旁、条上或关闭',
+        '“一起放弃”不再是测试版',
+      ],
+    },
+  },
+  {
     version: '2.3.0',
     date: '2026-12-21',
     title: {

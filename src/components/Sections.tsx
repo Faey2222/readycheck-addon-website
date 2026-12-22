@@ -173,7 +173,8 @@ export function Features() {
                 <h3 id={`feature-${f.id}-title`}>{f.title}</h3>
                 <p className="feature__text">{f.text}</p>
                 <ul className="bullets">
-                  {f.bullets.map((b) =>
+                  {/* a bullet may be { text, beta: true } to carry the beta badge */}
+                  {(f.bullets as (string | { text: string; beta?: boolean })[]).map((b) =>
                     typeof b === 'string' ? (
                       <li key={b}>{b}</li>
                     ) : (
