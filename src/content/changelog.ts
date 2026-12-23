@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.5',
+    date: '2026-12-23',
+    title: {
+      en: 'Right-clicking items in your bags',
+      de: 'Rechtsklick auf Gegenstände in den Taschen',
+      fr: 'Clic droit sur les objets de vos sacs',
+      es: 'Clic derecho en los objetos de tus bolsas',
+      ru: 'Правый клик по предметам в сумках',
+      zh: '右键使用背包中的物品',
+    },
+    items: {
+      en: [
+        'Fixed: items in your bags, such as quest items or recipes, sometimes could not be used with a right-click, at times with “Action forbidden: UNKNOWN()”. Readycheck no longer calls any of the game’s bag functions. This very likely also covers the recipe issue known since 2.4.3',
+        'Still seeing it with 2.4.5? Please send the report from Options > Lua errors',
+      ],
+      de: [
+        'Behoben: Gegenstände in den Taschen, etwa Questgegenstände oder Rezepte, ließen sich teils nicht per Rechtsklick benutzen, manchmal mit „Aktion verboten: UNKNOWN()“. Readycheck ruft keine Taschenfunktionen des Spiels mehr auf. Das betrifft sehr wahrscheinlich auch das seit 2.4.3 bekannte Problem beim Rezeptlernen',
+        'Tritt der Fehler mit 2.4.5 noch auf? Dann bitte den Bericht aus Optionen > Lua-Fehler schicken',
+      ],
+      fr: [
+        'Corrigé : les objets de vos sacs, comme les objets de quête ou les recettes, ne s’utilisaient parfois pas d’un clic droit, parfois avec « Action interdite : UNKNOWN() ». Readycheck n’appelle plus aucune fonction de sac du jeu. Cela couvre très probablement aussi le problème des recettes connu depuis la 2.4.3',
+        'Toujours le problème avec la 2.4.5 ? Envoyez le rapport depuis Options > Erreurs Lua',
+      ],
+      es: [
+        'Corregido: los objetos de las bolsas, como objetos de misión o recetas, a veces no se podían usar con clic derecho, a veces con «Acción prohibida: UNKNOWN()». Readycheck ya no llama a ninguna función de bolsas del juego. Muy probablemente esto también cubre el problema de las recetas conocido desde la 2.4.3',
+        '¿Sigue pasando con la 2.4.5? Envía el informe desde Opciones > Errores Lua',
+      ],
+      ru: [
+        'Исправлено: предметы в сумках, например квестовые или рецепты, иногда не использовались правым кликом, порой с «Действие запрещено: UNKNOWN()». Readycheck больше не вызывает функции сумок игры. Скорее всего, это касается и проблемы с рецептами, известной с 2.4.3',
+        'Ошибка осталась в 2.4.5? Пришлите отчёт из Настройки > Ошибки Lua',
+      ],
+      zh: [
+        '已修复：背包中的物品（如任务物品或配方）有时无法右键使用，有时会出现“操作被禁止：UNKNOWN()”。Readycheck 不再调用游戏的任何背包函数。这很可能也解决了自 2.4.3 起已知的学习配方问题',
+        '2.4.5 中仍然出现？请从 选项 > Lua 错误 发送报告',
+      ],
+    },
+  },
+  {
     version: '2.4.4',
     date: '2026-12-23',
     title: {
