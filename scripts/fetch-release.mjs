@@ -11,9 +11,9 @@ const repo = process.env.ADDON_REPO ?? 'Faey2222/Forever-QoL-Panel'
 
 // Used only when GitHub cannot be reached and no earlier result exists.
 const fallback = {
-  version: '2.4.3',
-  tag: 'v2.4.3',
-  publishedAt: '2026-12-23T12:44:55Z',
+  version: '2.4.4',
+  tag: 'v2.4.4',
+  publishedAt: '2026-12-23T15:48:49Z',
   url: `https://github.com/${repo}/releases/latest`,
   zipUrl: null,
   zipSize: null,

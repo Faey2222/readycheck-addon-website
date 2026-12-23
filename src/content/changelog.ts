@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.4',
+    date: '2026-12-23',
+    title: {
+      en: 'A loot-roll window error fixed',
+      de: 'Ein Fehler im Würfelfenster behoben',
+      fr: 'Une erreur de la fenêtre de jet corrigée',
+      es: 'Corregido un error de la ventana de tiradas',
+      ru: 'Исправлена ошибка окна розыгрыша',
+      zh: '修复掷骰窗口的一个错误',
+    },
+    items: {
+      en: [
+        'Fixed: a Lua error in the loot-roll window when a player changed gear while the game kept their ID hidden. Until it is shown, only that player’s upgrade percentage is missing',
+        'Still a known issue: learning a recipe from your bags can show “Action forbidden: UNKNOWN()”',
+      ],
+      de: [
+        'Behoben: ein Lua-Fehler im Würfelfenster, wenn ein Spieler Ausrüstung wechselte, während das Spiel seine ID verborgen hielt. Solange sie verborgen ist, fehlt bei diesem Spieler nur die Upgrade-Prozentangabe',
+        'Weiterhin bekanntes Problem: Beim Lernen eines Rezepts aus der Tasche kann „Aktion verboten: UNKNOWN()“ erscheinen',
+      ],
+      fr: [
+        'Corrigé : une erreur Lua dans la fenêtre de jet quand un joueur changeait d’équipement pendant que le jeu masquait son identifiant. Tant qu’il reste masqué, seul le pourcentage d’amélioration de ce joueur manque',
+        'Toujours un problème connu : apprendre une recette depuis vos sacs peut afficher « Action interdite : UNKNOWN() »',
+      ],
+      es: [
+        'Corregido: un error Lua en la ventana de tiradas cuando un jugador cambiaba de equipo mientras el juego ocultaba su ID. Mientras siga oculto, solo falta el porcentaje de mejora de ese jugador',
+        'Sigue siendo un problema conocido: aprender una receta desde las bolsas puede mostrar «Acción prohibida: UNKNOWN()»',
+      ],
+      ru: [
+        'Исправлено: ошибка Lua в окне розыгрыша, когда игрок менял снаряжение, а игра скрывала его ID. Пока ID скрыт, у этого игрока не показывается только процент улучшения',
+        'Всё ещё известная проблема: при изучении рецепта из сумки может появиться «Действие запрещено: UNKNOWN()»',
+      ],
+      zh: [
+        '已修复：当游戏隐藏某玩家的 ID 时该玩家更换装备，掷骰窗口会出现 Lua 错误。ID 隐藏期间，只是缺少该玩家的提升百分比',
+        '仍是已知问题：从背包学习配方时可能出现“操作被禁止：UNKNOWN()”',
+      ],
+    },
+  },
+  {
     version: '2.4.3',
     date: '2026-12-23',
     title: {
