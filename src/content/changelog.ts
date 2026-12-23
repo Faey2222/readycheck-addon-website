@@ -21,6 +21,44 @@ export function inLang<T>(v: PerLang<T>, lang: Lang): T {
 
 export const changelog: ChangelogEntry[] = [
   {
+    version: '2.4.3',
+    date: '2026-12-23',
+    title: {
+      en: 'Clearer blocked-action errors',
+      de: 'Verständlichere Fehler bei blockierten Aktionen',
+      fr: 'Erreurs d’action bloquée plus claires',
+      es: 'Errores de acción bloqueada más claros',
+      ru: 'Понятнее ошибки заблокированных действий',
+      zh: '更清楚的操作被阻止错误',
+    },
+    items: {
+      en: [
+        'Improved: “Action forbidden” and “Action blocked” entries in the error list (Options > Lua errors) now show the calls that led to them and which game values on bags and confirmation windows an addon changed. Before, they often said only “UNKNOWN()”',
+        'Known issue: learning a recipe from your bags can show “Action forbidden: UNKNOWN()”. The cause is still being looked for',
+      ],
+      de: [
+        'Verbessert: Einträge „Aktion verboten“ und „Aktion blockiert“ in der Fehlerliste (Optionen > Lua-Fehler) zeigen jetzt die Aufrufe, die dazu geführt haben, und welche Werte des Spiels an Taschen und Bestätigungsfenstern ein Addon verändert hat. Bisher stand dort oft nur „UNKNOWN()“',
+        'Bekanntes Problem: Beim Lernen eines Rezepts aus der Tasche kann „Aktion verboten: UNKNOWN()“ erscheinen. Die Ursache wird noch gesucht',
+      ],
+      fr: [
+        'Amélioré : les entrées « Action interdite » et « Action bloquée » de la liste d’erreurs (Options > Erreurs Lua) montrent désormais les appels qui y ont mené et les valeurs du jeu des sacs et fenêtres de confirmation qu’un addon a modifiées. Avant, on n’y lisait souvent que « UNKNOWN() »',
+        'Problème connu : apprendre une recette depuis vos sacs peut afficher « Action interdite : UNKNOWN() ». La cause est encore recherchée',
+      ],
+      es: [
+        'Mejorado: las entradas «Acción prohibida» y «Acción bloqueada» de la lista de errores (Opciones > Errores Lua) muestran ahora las llamadas que las causaron y qué valores del juego en bolsas y ventanas de confirmación cambió un addon. Antes solían decir solo «UNKNOWN()»',
+        'Problema conocido: aprender una receta desde las bolsas puede mostrar «Acción prohibida: UNKNOWN()». Aún se busca la causa',
+      ],
+      ru: [
+        'Улучшено: записи «Действие запрещено» и «Действие заблокировано» в списке ошибок (Настройки > Ошибки Lua) теперь показывают вызовы, которые к ним привели, и какие значения игры у сумок и окон подтверждения изменил аддон. Раньше там часто было только «UNKNOWN()»',
+        'Известная проблема: при изучении рецепта из сумки может появиться «Действие запрещено: UNKNOWN()». Причину ещё ищем',
+      ],
+      zh: [
+        '改进：错误列表（选项 > Lua 错误）中的“操作被禁止”和“操作被阻止”条目现在会显示导致它们的调用，以及某个插件改动了背包和确认窗口上的哪些游戏数值。以前往往只显示“UNKNOWN()”',
+        '已知问题：从背包学习配方时可能出现“操作被禁止：UNKNOWN()”。原因仍在查找中',
+      ],
+    },
+  },
+  {
     version: '2.4.2',
     date: '2026-12-22',
     title: {
